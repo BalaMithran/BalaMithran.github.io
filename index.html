@@ -2,462 +2,728 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mithran Bala — Founding AI Engineer</title>
-<meta name="description" content="Founding AI Engineer. Built 6 production AI systems at strevAI serving 200+ enterprises including Uber and MGM Resorts. LangGraph, CrewAI, RAG, NL2BI. IIT Madras.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mithran Bala · Senior AI Engineer</title>
+<meta name="description" content="Senior AI Engineer building multi-agent systems that hold up in production. EPAM; previously founding AI engineer at Revnue. M.Tech in AI at IIT Madras, researching memory for LLM agents.">
+<link rel="canonical" href="https://balamithran.github.io/">
+<meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C1F22" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://balamithran.github.io/">
+<meta property="og:title" content="Mithran Bala · Senior AI Engineer">
+<meta property="og:description" content="I build AI agents that hold up in production, and research how they remember.">
+<meta property="og:image" content="https://balamithran.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C1F22'/%3E%3Crect x='14' y='14' width='36' height='36' rx='9' fill='none' stroke='%233BE07A' stroke-width='4'/%3E%3Ccircle cx='42' cy='22' r='3.5' fill='%233BE07A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mithran Bala","jobTitle":"Senior AI Engineer","url":"https://balamithran.github.io/","email":"mailto:mithranbala123@gmail.com","worksFor":{"@type":"Organization","name":"EPAM Systems"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"IIT Madras"},{"@type":"CollegeOrUniversity","name":"Velammal Engineering College"}],"sameAs":["https://github.com/BalaMithran","https://linkedin.com/in/mithran-bala123","https://medium.com/@mithranbala123","https://pypi.org/project/nl2bi/"]}
+</script>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --bg:#080b0f;
-  --surface:#0e1117;
-  --accent:#00c896;
-  --accent-dim:rgba(0,200,150,0.1);
-  --text:#e6edf3;
-  --muted:#6e7681;
-  --border:#21262d;
-  --mono:'JetBrains Mono',monospace;
-  --sans:'Inter',sans-serif;
-  --display:'Bebas Neue',sans-serif;
+  --paper:#F4F1EA; --card:#FBFAF6; --ink:#1C1F22; --muted:#585C63; --line:#DDD7CB;
+  --green:#0A7342; --amber:#9A5800;
+  /* chalkboard: fixed in both themes, like the videos */
+  --board:#1C1F22; --board-hi:#272B30; --chalk:#ECEBE4; --cdim:#8A9099; --cline:#3A4046;
+  --machine:#3BE07A; --human:#FFB547; --reject:#FF5D5D; --classB:#5AA9FF;
+  --serif:'Fraunces',Georgia,serif; --sans:'IBM Plex Sans',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace; --hand:'Caveat',cursive;
+  --wrap:1120px; --radius:14px;
 }
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.7;overflow-x:hidden}
-
-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(8,11,15,0.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 3rem;height:52px;display:flex;align-items:center;justify-content:space-between}
-.nav-logo{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:0.05em}
-.nav-links{display:flex;gap:2rem;list-style:none}
-.nav-links a{font-family:var(--mono);font-size:12px;color:var(--muted);text-decoration:none;letter-spacing:0.08em;transition:color 0.2s}
-.nav-links a:hover{color:var(--accent)}
-.nav-cta{font-family:var(--mono);font-size:12px;color:var(--accent);text-decoration:none;border:1px solid var(--accent);padding:6px 16px;letter-spacing:0.05em;transition:all 0.2s}
-.nav-cta:hover{background:var(--accent-dim)}
-
-.hero{min-height:100vh;display:flex;align-items:center;padding:0 3rem;padding-top:52px;max-width:1400px;margin:0 auto}
-.hero-inner{width:100%}
-.hero-prompt{font-family:var(--mono);font-size:14px;color:var(--accent);margin-bottom:1.5rem;display:flex;align-items:center;gap:8px}
-.cursor{display:inline-block;width:10px;height:18px;background:var(--accent);animation:blink 1s step-end infinite;vertical-align:middle}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
-.hero-name{font-family:var(--display);font-size:clamp(72px,10vw,140px);line-height:0.92;letter-spacing:0.02em;margin-bottom:2rem}
-.hero-role{font-family:var(--mono);font-size:15px;color:var(--muted);margin-bottom:3rem;max-width:600px;line-height:1.9}
-.hero-role span{color:var(--text)}
-.hero-stats{display:grid;grid-template-columns:repeat(3,auto);gap:0;border:1px solid var(--border);width:fit-content;margin-bottom:3rem}
-.stat{padding:1.25rem 2rem;border-right:1px solid var(--border)}
-.stat:last-child{border-right:none}
-.stat-val{font-family:var(--display);font-size:36px;color:var(--accent);letter-spacing:0.02em;display:block}
-.stat-label{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;display:block;margin-top:2px}
-.hero-actions{display:flex;gap:1rem}
-.btn{font-family:var(--mono);font-size:13px;text-decoration:none;padding:12px 28px;letter-spacing:0.08em;transition:all 0.2s;display:inline-block;cursor:pointer}
-.btn-primary{background:var(--accent);color:#080b0f;font-weight:600}
-.btn-primary:hover{opacity:0.85}
-.btn-secondary{border:1px solid var(--border);color:var(--text)}
-.btn-secondary:hover{border-color:var(--accent);color:var(--accent)}
-
-.wrap{padding:6rem 3rem;max-width:1400px;margin:0 auto}
-.section-label{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:0.15em;text-transform:uppercase;margin-bottom:1rem;display:flex;align-items:center;gap:12px}
-.section-label::after{content:'';flex:1;height:1px;background:var(--border)}
-.section-title{font-family:var(--display);font-size:clamp(42px,5vw,72px);line-height:1;margin-bottom:3rem;letter-spacing:0.02em}
-
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:start}
-.about-text p{color:var(--muted);font-size:17px;line-height:1.9;margin-bottom:1.5rem}
-.about-text p strong{color:var(--text);font-weight:500}
-.about-nums{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border)}
-.about-num{background:var(--bg);padding:2rem 1.5rem}
-.about-num-val{font-family:var(--display);font-size:48px;color:var(--accent);display:block;line-height:1}
-.about-num-label{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-top:8px;display:block}
-
-.exp-item{border-left:1px solid var(--border);padding-left:2rem;margin-bottom:3.5rem;position:relative}
-.exp-item::before{content:'';position:absolute;left:-5px;top:6px;width:9px;height:9px;background:var(--accent);border-radius:50%}
-.exp-header{display:flex;justify-content:space-between;align-items:start;margin-bottom:0.75rem;gap:2rem;flex-wrap:wrap}
-.exp-title{font-family:var(--mono);font-size:15px;color:var(--text);font-weight:600}
-.exp-company{font-family:var(--mono);font-size:13px;color:var(--accent);margin-top:4px}
-.exp-date{font-family:var(--mono);font-size:12px;color:var(--muted);padding:4px 12px;border:1px solid var(--border);flex-shrink:0;white-space:nowrap}
-.exp-desc{color:var(--muted);font-size:15px;margin-bottom:1.25rem;line-height:1.8}
-.exp-bullets{list-style:none}
-.exp-bullets li{font-size:14px;color:var(--muted);padding:6px 0 6px 1.5rem;position:relative;line-height:1.7;border-bottom:1px solid rgba(33,38,45,0.6)}
-.exp-bullets li:last-child{border-bottom:none}
-.exp-bullets li::before{content:'▸';position:absolute;left:0;color:var(--accent);font-size:12px}
-.exp-bullets li strong{color:var(--text);font-weight:500}
-
-.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1px;background:var(--border)}
-.project-card{background:var(--bg);padding:2.5rem;transition:background 0.2s}
-.project-card:hover{background:var(--surface)}
-.project-num{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:0.15em;margin-bottom:1rem}
-.project-name{font-family:var(--display);font-size:32px;letter-spacing:0.03em;margin-bottom:0.75rem;line-height:1}
-.project-desc{font-size:14px;color:var(--muted);line-height:1.8;margin-bottom:1.5rem}
-.project-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1.5rem}
-.tag{font-family:var(--mono);font-size:11px;color:var(--muted);border:1px solid var(--border);padding:4px 10px;letter-spacing:0.05em}
-.project-links{display:flex;gap:1rem}
-.project-link{font-family:var(--mono);font-size:12px;color:var(--accent);text-decoration:none;letter-spacing:0.05em;border-bottom:1px solid transparent;transition:border-color 0.2s}
-.project-link:hover{border-bottom-color:var(--accent)}
-
-.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--border)}
-.skill-group{background:var(--bg);padding:2rem}
-.skill-group-title{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:0.15em;text-transform:uppercase;margin-bottom:1.25rem;padding-bottom:1rem;border-bottom:1px solid var(--border)}
-.skill-tags{display:flex;flex-wrap:wrap;gap:8px}
-.skill-tag{font-family:var(--mono);font-size:12px;color:var(--muted);background:var(--surface);padding:6px 12px;letter-spacing:0.04em;border:1px solid transparent;transition:all 0.2s;cursor:default}
-.skill-tag:hover{color:var(--accent);border-color:var(--accent-dim)}
-
-.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:var(--border)}
-.blog-card{background:var(--bg);padding:2rem;text-decoration:none;display:block;transition:background 0.2s}
-.blog-card:hover{background:var(--surface)}
-.blog-card:hover .blog-title{color:var(--accent)}
-.blog-meta{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:0.08em;margin-bottom:1rem}
-.blog-title{font-size:15px;font-weight:500;color:var(--text);line-height:1.5;margin-bottom:0.75rem;transition:color 0.2s}
-.blog-excerpt{font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:1.25rem}
-.blog-tags{display:flex;flex-wrap:wrap;gap:6px}
-.blog-tag{font-family:var(--mono);font-size:10px;color:var(--muted);border:1px solid var(--border);padding:3px 8px;letter-spacing:0.06em}
-
-.ach-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--border)}
-.ach-card{background:var(--bg);padding:2rem;border-top:2px solid transparent;transition:all 0.2s}
-.ach-card:hover{background:var(--surface);border-top-color:var(--accent)}
-.ach-val{font-family:var(--display);font-size:48px;color:var(--accent);display:block;line-height:1;margin-bottom:0.5rem}
-.ach-title{font-size:14px;font-weight:500;color:var(--text);margin-bottom:0.25rem}
-.ach-sub{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:0.04em}
-
-.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--border);margin-top:3rem}
-.contact-card{background:var(--bg);padding:2rem;text-decoration:none;display:block;transition:background 0.2s}
-.contact-card:hover{background:var(--surface)}
-.contact-label{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:0.15em;text-transform:uppercase;margin-bottom:0.5rem;display:block}
-.contact-val{font-family:var(--mono);font-size:13px;color:var(--accent)}
-
-.divider{border:none;border-top:1px solid var(--border);margin:0 3rem}
-
-footer{padding:2rem 3rem;max-width:1400px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
-.footer-text{font-family:var(--mono);font-size:12px;color:var(--muted)}
-.footer-links{display:flex;gap:1.5rem}
-.footer-links a{font-family:var(--mono);font-size:12px;color:var(--muted);text-decoration:none;transition:color 0.2s}
-.footer-links a:hover{color:var(--accent)}
-
-@media(max-width:900px){
-  nav{padding:0 1.5rem}
-  .hero{padding:0 1.5rem;padding-top:52px}
-  .wrap{padding:4rem 1.5rem}
-  .divider{margin:0 1.5rem}
-  .about-grid{grid-template-columns:1fr;gap:3rem}
-  .hero-stats{grid-template-columns:repeat(3,1fr);width:100%}
-  .stat{padding:1rem}
-  footer{padding:2rem 1.5rem}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#1C1F22; --card:#22262A; --ink:#ECEBE4; --muted:#A2A8B0; --line:#33383D; --green:#3BE07A; --amber:#FFB547; --board:#22262A; --board-hi:#2B3035}
 }
-@media(max-width:640px){
-  .nav-links{display:none}
-  .hero-stats{grid-template-columns:1fr 1fr}
-  .stat:nth-child(3){grid-column:span 2}
-  .hero-actions{flex-direction:column}
-  .btn{text-align:center}
-  .exp-header{flex-direction:column;gap:0.5rem}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,video,svg{display:block;max-width:100%}
+img{height:auto}
+::selection{background:var(--machine);color:#0d1a12}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 14px;border-radius:8px;z-index:99}
+.skip:focus{left:12px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+section{padding:96px 0 0;scroll-margin-top:64px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.scrolled{border-bottom-color:var(--line)}
+.bar{display:flex;align-items:center;gap:28px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 16px/1 var(--sans);letter-spacing:-.01em}
+.mark{width:22px;height:22px;flex:none}
+nav{display:flex;gap:22px;margin-left:auto}
+nav a{font:500 14px/1 var(--sans);color:var(--muted);text-decoration:none;padding:6px 0}
+nav a:hover,nav a[aria-current]{color:var(--ink)}
+nav a{position:relative}
+nav a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:var(--green)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:500 14px/1 var(--sans);text-decoration:none;padding:11px 18px;border-radius:999px;border:1px solid var(--line);transition:background .15s,border-color .15s,transform .15s}
+.btn:hover{border-color:var(--ink)}
+.btn.solid{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.solid:hover{transform:translateY(-1px)}
+.bar .btn{padding:9px 15px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:72px 0 24px}
+.eyebrow{font:500 13px/1.4 var(--mono);color:var(--green);letter-spacing:.02em;margin-bottom:22px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:12px;height:12px;border:1.5px solid currentColor;border-radius:3.5px;flex:none;background:radial-gradient(circle at 75% 25%,currentColor 1.6px,transparent 2px)}
+h1{font:500 clamp(2.4rem,4.7vw,4.15rem)/1.05 var(--serif);letter-spacing:-.016em;font-variation-settings:"opsz" 144}
+h1 em{font-style:italic;color:var(--green)}
+.lede{font-size:18.5px;color:var(--muted);max-width:36em;margin:26px 0 32px}
+.lede strong{color:var(--ink);font-weight:500}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+
+/* chalkboard panel */
+.board{position:relative;background:radial-gradient(ellipse 80% 70% at 50% 40%,var(--board-hi),var(--board) 75%);border-radius:var(--radius);color:var(--chalk);overflow:hidden;overflow:clip;box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 18px 40px -24px rgba(28,31,34,.55)}
+@media (prefers-color-scheme:dark){.board{box-shadow:0 0 0 1px var(--cline)}}
+.board svg text{font-family:var(--mono)}
+.board .hand{font-family:var(--hand)}
+.s-chalk{stroke:var(--chalk)} .s-dim{stroke:var(--cdim)} .s-m{stroke:var(--machine)} .s-h{stroke:var(--human)}
+.f-chalk{fill:var(--chalk)} .f-dim{fill:var(--cdim)} .f-m{fill:var(--machine)} .f-h{fill:var(--human)} .f-r{fill:var(--reject)}
+.board svg path,.board svg line{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.rough{filter:url(#rough)}
+
+/* hero drawing animation */
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .9s cubic-bezier(.6,.05,.3,1) forwards;animation-delay:var(--d,0s)}
+.fade{opacity:0;animation:fade .6s ease forwards;animation-delay:var(--d,0s)}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{to{opacity:1}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}.fade{animation:none;opacity:1}.pulse{animation:none}html{scroll-behavior:auto}}
+/* figures further down draw themselves when scrolled into view (.reveal is added by JS, never for reduced motion) */
+.reveal .draw{animation-play-state:paused}
+.reveal.on .draw{animation-play-state:running}
+.reveal svg>text,.reveal svg>g:not(.rough),.reveal svg>circle{opacity:0;transition:opacity .7s .5s}
+.reveal.on svg>text,.reveal.on svg>g:not(.rough),.reveal.on svg>circle{opacity:1}
+.reveal .b i{transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.7,.2,1) .2s}
+.reveal.on .b i{transform:none}
+.reveal .b:nth-of-type(2) i{transition-delay:.35s} .reveal .b:nth-of-type(3) i{transition-delay:.5s} .reveal .b:nth-of-type(4) i{transition-delay:.65s}
+
+/* section heads */
+.kicker{font:500 13px/1.4 var(--mono);color:var(--green);display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.kicker::before{content:"";width:12px;height:12px;border:1.5px solid currentColor;border-radius:3.5px;flex:none;background:radial-gradient(circle at 75% 25%,currentColor 1.6px,transparent 2px)}
+h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.1 var(--serif);letter-spacing:-.02em;margin-bottom:14px}
+.sub{color:var(--muted);max-width:40em;margin-bottom:44px}
+h3{font:500 1.5rem/1.2 var(--serif);letter-spacing:-.015em}
+.note{font:600 1.45rem/1 var(--hand);color:var(--amber);display:inline-block;transform:rotate(-4deg);margin-left:10px;white-space:nowrap}
+
+/* experience */
+.role{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:34px 0;border-top:1px solid var(--line)}
+.role:last-child{border-bottom:1px solid var(--line)}
+.when{font:400 13.5px/1.6 var(--mono);color:var(--muted)}
+.when b{display:block;color:var(--ink);font-weight:500}
+.role h3{margin-bottom:4px}
+.role .org{font-weight:500;margin-bottom:14px;color:var(--ink)}
+.org span{color:var(--muted);font-weight:400}
+.role p{color:var(--muted);margin-bottom:14px;max-width:44em}
+ul.points{list-style:none;display:grid;gap:10px;max-width:46em}
+ul.points li{position:relative;padding-left:22px;color:var(--muted)}
+ul.points li::before{content:"";position:absolute;left:2px;top:.78em;width:10px;height:2px;border-radius:2px;background:var(--green)}
+ul.points strong{color:var(--ink);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{font:500 12.5px/1 var(--mono);padding:7px 10px;border-radius:7px;background:var(--card);border:1px solid var(--line)}
+.chip b{color:var(--green);font-weight:500}
+
+/* project cards */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:56px 40px}
+.card .board{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+.card .board svg{width:100%;height:100%}
+.meta{font:400 12.5px/1.4 var(--mono);color:var(--muted);margin-bottom:8px}
+.card h3{margin-bottom:6px}
+.tagline{font:italic 400 1.08rem/1.4 var(--serif);margin-bottom:10px}
+.card>p{color:var(--muted);font-size:16px}
+.card>.meta,.feature .meta{font:400 12.5px/1.4 var(--mono);color:var(--muted)}
+.card>.tagline{font:italic 400 1.08rem/1.4 var(--serif);color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px}
+.links a{font:500 13.5px/1 var(--mono);color:var(--green);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:3px}
+.links a:hover{border-bottom-color:currentColor}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-bottom:64px}
+.feature .board{aspect-ratio:auto;padding:30px 30px 26px;margin:0}
+.feature p{color:var(--muted)}
+.feature p+p{margin-top:12px}
+.feature .quote{font:italic 400 1.2rem/1.4 var(--serif);color:var(--ink);border-left:2px solid var(--green);padding-left:14px;margin:16px 0}
+
+/* things inside boards */
+.term{width:100%;padding:26px 24px;font:400 13px/1.75 var(--mono);white-space:pre;overflow:hidden}
+.term .p{color:var(--cdim)} .term .c{color:var(--chalk)} .term .m{color:var(--machine)} .term .h{color:var(--human)} .term .d{color:var(--cdim)}
+.ba{width:100%;padding:24px;display:grid;gap:14px;font:400 14px/1.6 var(--sans)}
+.ba .lbl{font:500 11.5px/1 var(--mono);color:var(--cdim);margin-bottom:6px;letter-spacing:.04em}
+.ba .say{background:rgba(255,255,255,.04);border:1px solid var(--cline);border-radius:10px;padding:12px 14px;color:var(--chalk)}
+.ba code{font:400 12.5px var(--mono)}
+.ba .lnk{color:var(--machine);text-decoration:underline;text-underline-offset:3px;font:400 12.5px var(--mono)}
+.bars{display:grid;gap:12px;width:100%}
+.bars h4{font:500 12px/1.4 var(--mono);color:var(--cdim);letter-spacing:.03em;margin-bottom:4px}
+.b{display:grid;grid-template-columns:150px 1fr 48px;gap:12px;align-items:center;font:400 13px/1.3 var(--mono);color:var(--chalk)}
+.b i{display:block;height:14px;border-radius:4px;background:repeating-linear-gradient(115deg,var(--cdim) 0 2px,transparent 2px 6px);border:1.5px solid var(--cdim);width:calc(var(--v)*1%)}
+.b.m i{border-color:var(--machine);background:repeating-linear-gradient(115deg,var(--machine) 0 2px,transparent 2px 6px)}
+.b.h i{border-color:var(--human);background:repeating-linear-gradient(115deg,var(--human) 0 2px,transparent 2px 6px)}
+.b.m b{color:var(--machine)} .b.h b{color:var(--human)}
+.b b{font-weight:500;text-align:right}
+.board .cap{font:400 11.5px/1.55 var(--mono);color:var(--cdim);margin-top:6px}
+.boardpad{width:100%;padding:26px 26px 22px}
+
+/* making */
+.vid .board{aspect-ratio:16/9;margin-bottom:18px}
+.vid video{width:100%;height:100%;object-fit:cover}
+.shot{padding:28px 28px 0;align-items:flex-end!important}
+.shot img{border-radius:10px 10px 0 0;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.writing{list-style:none;border-top:1px solid var(--line)}
+.writing li{border-bottom:1px solid var(--line)}
+.writing a{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;padding:15px 0;text-decoration:none}
+.writing a:hover .t{color:var(--green)}
+.writing .t{font:500 1.05rem/1.35 var(--serif);transition:color .15s}
+.writing .d{font:400 12.5px/1 var(--mono);color:var(--muted);white-space:nowrap}
+
+/* toolbox + credentials */
+.two{display:grid;grid-template-columns:1.2fr .8fr;gap:56px}
+.tools{display:grid;gap:18px}
+.tools div{display:grid;grid-template-columns:170px 1fr;gap:18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.tools dt{font:500 13px/1.6 var(--mono);color:var(--green)}
+.tools dd{color:var(--muted);font-size:15.5px}
+.creds{list-style:none;display:grid;gap:18px}
+.creds li{display:grid;gap:2px}
+.creds b{font-weight:500}
+.creds span{color:var(--muted);font-size:15px}
+.creds .score{font:500 12.5px/1 var(--mono);color:var(--green)}
+
+/* archive */
+.archive{list-style:none;border-top:1px solid var(--line)}
+.archive li{border-bottom:1px solid var(--line)}
+.archive a{display:grid;grid-template-columns:260px 1fr 60px;gap:20px;padding:13px 0;text-decoration:none;align-items:baseline}
+.archive a:hover .n{color:var(--green)}
+.archive .n{font-weight:500;transition:color .15s}
+.archive .x{color:var(--muted);font-size:15px}
+.archive .y{font:400 12.5px/1 var(--mono);color:var(--muted);text-align:right}
+
+/* contact */
+.contact{padding:120px 0 40px}
+.contact h2{font-size:clamp(2.2rem,5vw,3.6rem);max-width:14em}
+.mail{display:inline-block;font:500 clamp(1.25rem,2.6vw,1.9rem)/1.2 var(--serif);color:var(--green);text-decoration:none;border-bottom:2px solid currentColor;margin:22px 0 30px;word-break:break-all}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font:400 13px/1.6 var(--mono);color:var(--muted);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+@media (max-width:960px){
+  .hero,.feature,.two{grid-template-columns:1fr;gap:40px}
+  .hero{padding-top:40px}
+  .grid{grid-template-columns:1fr;gap:56px}
+}
+@media (max-width:720px){
+  body{font-size:16.5px}
+  .wrap{padding:0 20px}
+  .bar{flex-wrap:wrap;height:auto;padding:12px 0 0;gap:12px 20px}
+  nav{order:3;width:100%;margin:0;overflow-x:auto;padding-bottom:10px;gap:20px;scrollbar-width:none}
+  .bar .btn{margin-left:auto}
+  section{padding-top:72px;scroll-margin-top:100px}
+  .role{grid-template-columns:1fr;gap:10px}
+  .tools div{grid-template-columns:1fr;gap:4px}
+  .archive a{grid-template-columns:1fr auto;gap:4px 16px}
+  .archive .x{grid-column:1/-1;grid-row:2}
+  .b{grid-template-columns:110px 1fr 42px;font-size:12px}
+  .term{font-size:11px;padding:20px 16px}
+  .feature .board{padding:22px 18px}
 }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav>
-  <div class="nav-logo">$ mithran_bala</div>
-  <ul class="nav-links">
-    <li><a href="#about">about</a></li>
-    <li><a href="#experience">experience</a></li>
-    <li><a href="#projects">projects</a></li>
-    <li><a href="#skills">skills</a></li>
-    <li><a href="#contact">contact</a></li>
-  </ul>
-  <a href="https://github.com/BalaMithran" target="_blank" class="nav-cta">github ↗</a>
-</nav>
+<!-- shared SVG filter: a slight wobble so lines look drawn in chalk -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter>
+</svg>
 
-<div class="hero">
-  <div class="hero-inner">
-    <div class="hero-prompt">
-      <span>$ whoami</span>
-      <span class="cursor"></span>
-    </div>
-    <div class="hero-name">MITHRAN<br>BALA</div>
-    <div class="hero-role">
-      <span>Founding AI Engineer</span> · strevAI · IIT Madras<br>
-      Built 6 production AI systems. Sole AI engineer for 4 years.<br>
-      Clients include <span>Uber, MGM Resorts</span> and 200+ enterprises.
-    </div>
-    <div class="hero-stats">
-      <div class="stat">
-        <span class="stat-val">200+</span>
-        <span class="stat-label">Enterprise Clients</span>
-      </div>
-      <div class="stat">
-        <span class="stat-val">$60K</span>
-        <span class="stat-label">Annual BI Cost Saved</span>
-      </div>
-      <div class="stat">
-        <span class="stat-val">10x</span>
-        <span class="stat-label">Latency Improvement</span>
-      </div>
-    </div>
-    <div class="hero-actions">
-      <a href="#experience" class="btn btn-primary">view work</a>
-      <a href="mailto:mithranbala123@gmail.com" class="btn btn-secondary">get in touch</a>
-    </div>
+<header id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Mithran Bala, back to top">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16.5" cy="7.5" r="1.8" fill="var(--green)"/></svg>
+      Mithran Bala
+    </a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#making">Making</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn solid" href="assets/MithranBala_Resume.pdf" target="_blank" rel="noopener">Résumé ↓</a>
   </div>
-</div>
+</header>
 
-<hr class="divider">
-
-<div class="wrap" id="about">
-  <div class="section-label">01_ about</div>
-  <div class="section-title">WHO I AM</div>
-  <div class="about-grid">
-    <div class="about-text">
-      <p>I'm a <strong>Founding AI Engineer</strong> at Revnue (strevAI) — the only AI engineer on the team for 4 years. I designed, built, and shipped every AI feature on the platform from scratch. Our clients include <strong>Uber, MGM Resorts, and Wesco</strong>.</p>
-      <p>My work spans <strong>multi-agent orchestration</strong> (LangGraph, CrewAI), <strong>NL2BI systems</strong> that replaced AWS QuickSight Q saving $60K/year, <strong>multimodal RAG</strong> with Cohere reranking, a <strong>rule-based + LLM-as-judge anomaly engine</strong>, and an <strong>MCP server</strong> exposing the full platform API to AI agents.</p>
-      <p>Currently pursuing <strong>M.Tech in AI at IIT Madras</strong>. I publish open-source tools on PyPI and GitHub, and write on Medium.</p>
-    </div>
-    <div class="about-nums">
-      <div class="about-num">
-        <span class="about-num-val">6</span>
-        <span class="about-num-label">AI Systems Shipped</span>
-      </div>
-      <div class="about-num">
-        <span class="about-num-val">50%</span>
-        <span class="about-num-label">Onboarding Time Reduced</span>
-      </div>
-      <div class="about-num">
-        <span class="about-num-val">48</span>
-        <span class="about-num-label">Anomaly Detectors</span>
-      </div>
-      <div class="about-num">
-        <span class="about-num-val">5+</span>
-        <span class="about-num-label">Years Experience</span>
-      </div>
-    </div>
-  </div>
-</div>
-
-<hr class="divider">
-
-<div class="wrap" id="experience">
-  <div class="section-label">02_ experience</div>
-  <div class="section-title">WHERE I'VE WORKED</div>
-
-  <div class="exp-item">
-    <div class="exp-header">
-      <div>
-        <div class="exp-title">Founding AI Engineer</div>
-        <div class="exp-company">Revnue / strevAI — Emeryville, CA (Remote)</div>
-      </div>
-      <div class="exp-date">Sep 2022 – Present</div>
-    </div>
-    <p class="exp-desc">Sole AI engineer for 4 years — designed, built, and shipped the entire StrevAI intelligence layer serving 200+ enterprises including Uber, MGM Resorts, and Wesco.</p>
-    <ul class="exp-bullets">
-      <li><strong>strevLLM (NL2BI):</strong> Production NL2BI platform replacing AWS QuickSight Q — saving <strong>$60K/year</strong>. Custom QueryRouter classifying intent into 10 types, each with a dedicated handler, query caching, multi-turn session memory, SQL validation, and per-request cost/latency observability.</li>
-      <li><strong>Document Intelligence:</strong> Multimodal RAG on AWS Bedrock + pgvector supporting images, CSVs, PDFs, Word, and Excel with type-aware chunking. SentenceTransformer embeddings + metadata-filtered search, re-ranked with Cohere Rerank across <strong>100K+ documents</strong>.</li>
-      <li><strong>AI Auto Mapping Template:</strong> 6-stage LangGraph supervisor pipeline — detects entity types, semantically maps CSV columns to schema fields, resolves foreign keys, writes in dependency order. <strong>Cut onboarding time by 50%</strong> across 100K+ record pipelines.</li>
-      <li><strong>AI Metadata Extraction:</strong> Celery async pre-compute cache on Azure Document Intelligence + GPT-4o. Fires on upload, caches per-tenant. <strong>Latency: 30–120s → 868ms</strong> on cache hit.</li>
-      <li><strong>Anomaly Operations Center:</strong> Rule-based + LLM-as-judge pipeline (Celery, Django signals, GPT-4o-mini) — <strong>200+ anomalies flagged daily</strong>, ~100 actioned/day. Full status lifecycle with audit logging. Led 2 AI interns.</li>
-      <li><strong>Asset Failure Prediction:</strong> XGBoost model on asset age, maintenance history, warranty status — surfacing failure probability scores and SHAP explanations into dashboards.</li>
-      <li><strong>Platform:</strong> Shipped Strev's public REST API v2 (developer.strev.ai) and Strev MCP Server exposing all endpoints as MCP tools. Led 5 engineers across AI feature delivery.</li>
-    </ul>
-  </div>
-
-  <div class="exp-item">
-    <div class="exp-header">
-      <div>
-        <div class="exp-title">Software Engineer</div>
-        <div class="exp-company">Kaar Technologies — Chennai, India</div>
-      </div>
-      <div class="exp-date">2020 – 2022</div>
-    </div>
-    <p class="exp-desc">Built ML and conversational AI systems integrated into enterprise SAP workflows.</p>
-    <ul class="exp-bullets">
-      <li>Deployed predictive maintenance ML models achieving <strong>92% accuracy</strong> in equipment failure detection into SAP Plant Maintenance workflows on SAP Cloud Foundry.</li>
-      <li>Built enterprise conversational AI agents for a major tourism attraction in Saudi Arabia and AI-powered support assistants across SAP ecosystems.</li>
-    </ul>
-  </div>
-</div>
-
-<hr class="divider">
-
-<div class="wrap" id="projects">
-  <div class="section-label">03_ projects</div>
-  <div class="section-title">OPEN SOURCE</div>
-  <div class="projects-grid">
-    <div class="project-card">
-      <div class="project-num">01_</div>
-      <div class="project-name">NL2BI</div>
-      <p class="project-desc">Agentic NL-to-SQL framework — natural language to business intelligence across any SQL database. Multi-agent LangGraph pipeline with self-correction loops, short + long-term memory, and read-only guardrails. Published on PyPI.</p>
-      <div class="project-tags">
-        <span class="tag">LangGraph</span><span class="tag">OpenAI</span><span class="tag">ChromaDB</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span>
-      </div>
-      <div class="project-links">
-        <a href="https://github.com/BalaMithran/nl2bi" target="_blank" class="project-link">github ↗</a>
-        <a href="https://pypi.org/project/nl2bi" target="_blank" class="project-link">pypi ↗</a>
-      </div>
-    </div>
-    <div class="project-card">
-      <div class="project-num">02_</div>
-      <div class="project-name">ADAPTIVE-K MOE</div>
-      <p class="project-desc">Research: entropy-based adaptive-k routing in sparse Mixture-of-Experts Transformers. 4.93M-parameter decoder built from scratch. Theoretical analysis predicted compute collapse before experiments ran — confirmed. IIT Madras.</p>
-      <div class="project-tags">
-        <span class="tag">PyTorch</span><span class="tag">WikiText-2</span><span class="tag">MoE</span><span class="tag">IIT Madras</span>
-      </div>
-      <div class="project-links">
-        <a href="https://github.com/BalaMithran/adaptive-k-moe-transformer" target="_blank" class="project-link">github ↗</a>
-      </div>
-    </div>
-    <div class="project-card">
-      <div class="project-num">03_</div>
-      <div class="project-name">STREV MCP</div>
-      <p class="project-desc">MCP server exposing Strev's full REST API as tools — enabling Claude, Cursor, and any MCP-compatible AI agent to CRUD enterprise asset, contract, license, and supplier data programmatically.</p>
-      <div class="project-tags">
-        <span class="tag">MCP</span><span class="tag">Python</span><span class="tag">OAuth 2.0</span><span class="tag">REST</span>
-      </div>
-      <div class="project-links">
-        <a href="https://developer.strev.ai" target="_blank" class="project-link">api docs ↗</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<hr class="divider">
-
-<div class="wrap" id="skills">
-  <div class="section-label">04_ skills</div>
-  <div class="section-title">TECH STACK</div>
-  <div class="skills-grid">
-    <div class="skill-group">
-      <div class="skill-group-title">agentic AI &amp; orchestration</div>
-      <div class="skill-tags">
-        <span class="skill-tag">LangGraph</span><span class="skill-tag">LangChain</span><span class="skill-tag">CrewAI</span><span class="skill-tag">AutoGen</span><span class="skill-tag">MCP</span><span class="skill-tag">ReAct</span><span class="skill-tag">Function Calling</span><span class="skill-tag">Prompt Engineering</span>
-      </div>
-    </div>
-    <div class="skill-group">
-      <div class="skill-group-title">RAG &amp; retrieval</div>
-      <div class="skill-tags">
-        <span class="skill-tag">pgvector</span><span class="skill-tag">ChromaDB</span><span class="skill-tag">FAISS</span><span class="skill-tag">Cohere Rerank</span><span class="skill-tag">SentenceTransformers</span><span class="skill-tag">Hybrid Retrieval</span><span class="skill-tag">PEFT / LoRA</span>
-      </div>
-    </div>
-    <div class="skill-group">
-      <div class="skill-group-title">backend &amp; data</div>
-      <div class="skill-tags">
-        <span class="skill-tag">Python</span><span class="skill-tag">FastAPI</span><span class="skill-tag">Django</span><span class="skill-tag">PostgreSQL</span><span class="skill-tag">Celery</span><span class="skill-tag">Redis</span><span class="skill-tag">Docker</span><span class="skill-tag">REST APIs</span>
-      </div>
-    </div>
-    <div class="skill-group">
-      <div class="skill-group-title">cloud &amp; AI services</div>
-      <div class="skill-tags">
-        <span class="skill-tag">AWS Bedrock</span><span class="skill-tag">AWS Textract</span><span class="skill-tag">AWS S3 / EC2</span><span class="skill-tag">Azure OpenAI</span><span class="skill-tag">Azure Doc Intelligence</span><span class="skill-tag">LangSmith</span><span class="skill-tag">OpenTelemetry</span>
-      </div>
-    </div>
-  </div>
-</div>
-
-<hr class="divider">
-
+<main id="main">
 <div class="wrap">
-  <div class="section-label">05_ impact</div>
-  <div class="section-title">BY THE NUMBERS</div>
-  <div class="ach-grid">
-    <div class="ach-card">
-      <span class="ach-val">$60K</span>
-      <div class="ach-title">Annual BI Cost Saved</div>
-      <div class="ach-sub">strevLLM replacing AWS QuickSight Q</div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <p class="eyebrow">Senior AI Engineer · Chennai, India</p>
+      <h1>I build AI agents that hold up in production, and research how they <em>remember</em>.</h1>
+      <p class="lede">I'm a <strong>Senior Software Engineer (GenAI) at EPAM</strong>, co-leading four engineers on a multi-agent system that writes tax rules. Before that I spent four years as the <strong>founding AI engineer at Revnue</strong>, shipping six production AI features. On the side I'm doing an <strong>M.Tech in AI at IIT Madras</strong>, with a thesis on memory for LLM agents.</p>
+      <div class="actions">
+        <a class="btn solid" href="assets/MithranBala_Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+        <a class="btn" href="mailto:mithranbala123@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/BalaMithran" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn" href="https://linkedin.com/in/mithran-bala123" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
     </div>
-    <div class="ach-card">
-      <span class="ach-val">868ms</span>
-      <div class="ach-title">From 30–120 Seconds</div>
-      <div class="ach-sub">AI metadata extraction on cache hit</div>
-    </div>
-    <div class="ach-card">
-      <span class="ach-val">200+</span>
-      <div class="ach-title">Enterprise Clients</div>
-      <div class="ach-sub">Including Uber &amp; MGM Resorts</div>
-    </div>
-    <div class="ach-card">
-      <span class="ach-val">50%</span>
-      <div class="ach-title">Faster Onboarding</div>
-      <div class="ach-sub">Across 100K+ record pipelines</div>
-    </div>
-    <div class="ach-card">
-      <span class="ach-val">200+</span>
-      <div class="ach-title">Anomalies Flagged Daily</div>
-      <div class="ach-sub">48 detectors across 6 modules</div>
-    </div>
-    <div class="ach-card">
-      <span class="ach-val">99.9%</span>
-      <div class="ach-title">Data Accuracy</div>
-      <div class="ach-sub">Enterprise ingestion pipelines</div>
-    </div>
+
+    <figure class="board" aria-label="Sketch: an agent loops through observe, think and act, while a layered memory below feeds it only what each step needs">
+      <svg viewBox="0 0 560 460" role="img" aria-hidden="true">
+        <g class="rough">
+          <!-- loop -->
+          <path class="s-dim draw" pathLength="1" style="--d:1.5s" d="M480 122 C480 22 80 22 80 122"/>
+          <path class="s-dim draw" pathLength="1" style="--d:2.3s" d="M74 114 L80 122 L86 114"/>
+          <!-- input / output -->
+          <path class="s-chalk draw" pathLength="1" style="--d:.8s" d="M100 140 H202"/>
+          <path class="s-chalk draw" pathLength="1" style="--d:1.1s" d="M194 134 L202 140 L194 146"/>
+          <path class="s-m draw" pathLength="1" style="--d:1.1s" d="M358 140 H458"/>
+          <path class="s-m draw" pathLength="1" style="--d:1.4s" d="M450 134 L458 140 L450 146"/>
+          <!-- the box -->
+          <path class="s-m draw" pathLength="1" style="--d:.2s;stroke-width:2.6" d="M234 70 H326 A24 24 0 0 1 350 94 V186 A24 24 0 0 1 326 210 H234 A24 24 0 0 1 210 186 V94 A24 24 0 0 1 234 70 Z"/>
+          <!-- memory layers -->
+          <path class="s-chalk draw" pathLength="1" style="--d:2.4s" d="M156 286 H404 A6 6 0 0 1 410 292 V304 A6 6 0 0 1 404 310 H156 A6 6 0 0 1 150 304 V292 A6 6 0 0 1 156 286 Z"/>
+          <path class="s-dim draw" pathLength="1" style="--d:2.55s" d="M156 316 H404 A6 6 0 0 1 410 322 V334 A6 6 0 0 1 404 340 H156 A6 6 0 0 1 150 334 V322 A6 6 0 0 1 156 316 Z"/>
+          <path class="s-dim draw" pathLength="1" style="--d:2.7s" d="M156 346 H404 A6 6 0 0 1 410 352 V364 A6 6 0 0 1 404 370 H156 A6 6 0 0 1 150 364 V352 A6 6 0 0 1 156 346 Z"/>
+          <path class="s-dim draw" pathLength="1" style="--d:2.85s" d="M156 376 H404 A6 6 0 0 1 410 382 V394 A6 6 0 0 1 404 400 H156 A6 6 0 0 1 150 394 V382 A6 6 0 0 1 156 376 Z"/>
+          <!-- memory to agent -->
+          <path class="s-m draw" pathLength="1" style="--d:3.4s" d="M280 282 V216"/>
+          <path class="s-m draw" pathLength="1" style="--d:3.8s" d="M274 223 L280 215 L286 223"/>
+          <!-- dig -->
+          <path class="s-m draw" pathLength="1" style="--d:3.1s" d="M430 292 V394"/>
+          <path class="s-m draw" pathLength="1" style="--d:3.5s" d="M424 386 L430 394 L436 386"/>
+          <!-- dream -->
+          <path class="s-m draw" pathLength="1" style="--d:3.1s" d="M144 392 C98 380 98 306 144 294"/>
+          <path class="s-m draw" pathLength="1" style="--d:3.5s" d="M135 290 L144 294 L137 301"/>
+        </g>
+        <circle class="f-m pulse fade" style="--d:1s" cx="335" cy="85" r="5"/>
+        <text class="f-chalk fade" style="--d:.7s" x="280" y="145" text-anchor="middle" font-size="15">agent</text>
+        <text class="hand f-h fade" style="--d:.6s" x="22" y="149" font-size="24">a task</text>
+        <text class="hand f-m fade" style="--d:1.4s" x="468" y="149" font-size="24">act</text>
+        <text class="hand f-dim fade" style="--d:2.2s" x="280" y="30" text-anchor="middle" font-size="23">observe → think → act</text>
+        <g class="fade" style="--d:2.6s" font-size="12">
+          <text class="f-chalk" x="164" y="303">skill</text><text class="f-dim" x="398" y="303" text-anchor="end">the how-to</text>
+          <text class="f-chalk" x="164" y="333">facts</text><text class="f-dim" x="398" y="333" text-anchor="end">what's true here</text>
+          <text class="f-chalk" x="164" y="363">gists</text><text class="f-dim" x="398" y="363" text-anchor="end">one line per try</text>
+          <text class="f-chalk" x="164" y="393">raw log</text><text class="f-dim" x="398" y="393" text-anchor="end">every step, kept</text>
+        </g>
+        <text class="f-dim fade" style="--d:3.6s" x="292" y="254" font-size="11.5">only what this step needs</text>
+        <text class="hand f-m fade" style="--d:3.6s" x="442" y="338" font-size="21">dig when</text>
+        <text class="hand f-m fade" style="--d:3.7s" x="442" y="358" font-size="21">stuck</text>
+        <text class="hand f-m fade" style="--d:3.6s" x="44" y="350" font-size="21">dream</text>
+        <text class="hand f-h fade" style="--d:4.2s" x="280" y="440" text-anchor="middle" font-size="23">↑ my thesis: what goes into context, and when</text>
+      </svg>
+    </figure>
   </div>
+
+  <!-- WORK -->
+  <section id="work" aria-labelledby="work-h">
+    <p class="kicker">Work</p>
+    <h2 id="work-h">Where I've built things</h2>
+    <p class="sub">Six years of shipping AI into real products, most recently as the person who designs the agents, the evaluations that keep them honest, and the guardrails around them.</p>
+
+    <article class="role">
+      <div class="when"><b>Jul 2026 – now</b>Chennai, India</div>
+      <div>
+        <h3>Senior Software Engineer (GenAI)</h3>
+        <p class="org">EPAM Systems</p>
+        <ul class="points">
+          <li>Led the AI solution design for a <strong>multi-agent tax-rule authoring system</strong>, turning customer requirements into an agent architecture through stakeholder workshops and feasibility POCs.</li>
+          <li>Built custom agent evaluation and human-in-the-loop review, reaching <strong>98% analyst-confirmed correctness</strong> on generated tax rules.</li>
+          <li>Cut LLM costs by <strong>20%</strong> with model routing, progressive context disclosure and prompt optimisation, with no loss in accuracy.</li>
+        </ul>
+        <div class="chips"><span class="chip"><b>98%</b> analyst-confirmed</span><span class="chip"><b>−20%</b> LLM cost</span><span class="chip">co-leading <b>4</b> engineers</span></div>
+      </div>
+    </article>
+
+    <article class="role">
+      <div class="when"><b>Sep 2022 – Jun 2026</b>Remote, for Emeryville, CA</div>
+      <div>
+        <h3>Founding AI Engineer</h3>
+        <p class="org">Revnue <span>(strevAI)</span></p>
+        <p>Led six production AI features across conversational AI, enterprise RAG and self-hosted LoRA fine-tuned LLMs.</p>
+        <ul class="points">
+          <li><strong>AI data ingestion.</strong> Built the core onboarding feature behind Revnue's <strong>10+ successful customer data onboardings</strong>: a multi-agent LangGraph pipeline for tabular data, a pre-trained Azure Document Intelligence model for images, and a RAG pipeline for long documents.</li>
+          <li><strong>Anomaly Operations Center.</strong> A rule-based + LLM-as-judge pipeline (Celery, GPT-4o-mini) across <strong>48 detectors</strong>, flagging <strong>200+ anomalies a day</strong>; ops teams act on about 100 of them daily. Led 2 AI interns.</li>
+          <li><strong>Asset failure prediction.</strong> An XGBoost model on asset age, maintenance history, warranty and usage, with SHAP explanations in the asset dashboards.</li>
+          <li><strong>Platform and leadership.</strong> Led 5 engineers. Shipped Strev's public REST API v2 and an MCP server that exposes it as agent tools. Worked with the AWS and Microsoft AI teams, and owned observability (LangSmith + OpenTelemetry) and AI guardrails across every autonomous workflow.</li>
+        </ul>
+        <div class="chips"><span class="chip"><b>6</b> AI features shipped</span><span class="chip"><b>48</b> detectors</span><span class="chip"><b>200+</b> anomalies / day</span><span class="chip">led <b>5</b> engineers</span></div>
+      </div>
+    </article>
+
+    <article class="role">
+      <div class="when"><b>2020 – 2022</b>Chennai, India</div>
+      <div>
+        <h3>Software Engineer</h3>
+        <p class="org">Kaar Technologies</p>
+        <ul class="points">
+          <li>Deployed predictive-maintenance ML models (<strong>92% accuracy</strong>) into SAP Plant Maintenance on SAP Cloud Foundry.</li>
+          <li>Built conversational AI agents for a major tourism client in Saudi Arabia.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" aria-labelledby="proj-h">
+    <p class="kicker">Projects</p>
+    <h2 id="proj-h">Open source I've built</h2>
+    <p class="sub">Small, sharp tools, mostly for people who build with LLMs. Each one started as an annoyance in my own work.</p>
+
+    <div class="grid">
+      <article class="card">
+        <figure class="board" aria-label="Diagram: a plain-English question goes through intent, schema, SQL, a read-only check and execution, retrying on errors, and comes out as a table and chart">
+          <svg viewBox="0 0 520 210" aria-hidden="true">
+            <text class="hand f-h" x="24" y="40" font-size="23">"top 5 suppliers this quarter?"</text>
+            <g class="rough">
+              <path class="s-h" d="M60 50 V84"/><path class="s-h" d="M54 77 L60 85 L66 77"/>
+              <path class="s-chalk" d="M30 90 H90 A10 10 0 0 1 100 100 V120 A10 10 0 0 1 90 130 H30 A10 10 0 0 1 20 120 V100 A10 10 0 0 1 30 90 Z"/>
+              <path class="s-chalk" d="M130 90 H190 A10 10 0 0 1 200 100 V120 A10 10 0 0 1 190 130 H130 A10 10 0 0 1 120 120 V100 A10 10 0 0 1 130 90 Z"/>
+              <path class="s-m" d="M230 90 H290 A10 10 0 0 1 300 100 V120 A10 10 0 0 1 290 130 H230 A10 10 0 0 1 220 120 V100 A10 10 0 0 1 230 90 Z"/>
+              <path class="s-chalk" d="M330 90 H390 A10 10 0 0 1 400 100 V120 A10 10 0 0 1 390 130 H330 A10 10 0 0 1 320 120 V100 A10 10 0 0 1 330 90 Z"/>
+              <path class="s-chalk" d="M430 90 H490 A10 10 0 0 1 500 100 V120 A10 10 0 0 1 490 130 H430 A10 10 0 0 1 420 120 V100 A10 10 0 0 1 430 90 Z"/>
+              <path class="s-dim" d="M102 110 H117"/><path class="s-dim" d="M202 110 H217"/><path class="s-dim" d="M302 110 H317"/><path class="s-dim" d="M402 110 H417"/>
+              <path class="s-m" d="M360 86 C360 56 260 56 260 86"/><path class="s-m" d="M254 79 L260 87 L266 79"/>
+              <path class="s-m" d="M460 134 V160"/><path class="s-m" d="M454 153 L460 161 L466 153"/>
+            </g>
+            <g font-size="12.5" text-anchor="middle">
+              <text class="f-chalk" x="60" y="115">intent</text>
+              <text class="f-chalk" x="160" y="115">schema</text>
+              <text class="f-m" x="260" y="115">SQL</text>
+              <text class="f-chalk" x="360" y="115">validate</text>
+              <text class="f-chalk" x="460" y="115">run</text>
+            </g>
+            <text class="hand f-m" x="310" y="56" text-anchor="middle" font-size="20">fix &amp; retry</text>
+            <text class="f-m" x="500" y="186" text-anchor="end" font-size="12.5">table + chart + summary</text>
+          </svg>
+        </figure>
+        <p class="meta">Python library · on PyPI</p>
+        <h3>NL2BI</h3>
+        <p class="tagline">Ask your database a question in plain English.</p>
+        <p>Turns questions into validated, read-only SQL, runs it, and returns a table, a chart suggestion and a short summary. It classifies ten question types, pulls in only the relevant schema, checks every query's syntax tree before it runs, fixes its own SQL when a query fails, and ships evals for SQL correctness and hallucination rate.</p>
+        <div class="links"><a href="https://github.com/BalaMithran/nl2bi" target="_blank" rel="noopener">GitHub ↗</a><a href="https://pypi.org/project/nl2bi/" target="_blank" rel="noopener">pip install nl2bi ↗</a></div>
+      </article>
+
+      <article class="card">
+        <figure class="board" aria-label="Terminal showing ccwatch's live view of two jobs with elapsed time, time since last output and CPU, plus a stall warning posted in the chat">
+<div class="term" aria-hidden="true"><span class="p">&gt;</span> <span class="c">llm_exps: python3 -c "..."</span>
+  <span class="d">time</span> <span class="c" data-t="17">00:17</span> <span class="d">| last output</span> <span class="c">1s ago</span> <span class="d">| cpu</span> <span class="c">0%</span>
+  <span class="c">epoch 2/16</span>    <span class="m">60%|━━━━━      |</span> <span class="c">loss 2.156</span>
+
+<span class="p">&gt;</span> <span class="c">llm_exps: python3 -c "..."</span>
+  <span class="d">time</span> <span class="c" data-t="51">00:51</span> <span class="d">| last output</span> <span class="h" data-ago="51">51s ago</span> <span class="d">| cpu</span> <span class="c">100%</span>
+  <span class="c">Building wheel for demo-ext: started</span>
+
+<span class="stall"><span class="d">in the chat:</span>
+<span class="h">stalled: no output for 1m · cpu 100%</span></span></div>
+        </figure>
+        <p class="meta">Claude Code plugin</p>
+        <h3>ccwatch</h3>
+        <p class="tagline">Stop asking "is it done?"</p>
+        <p>Claude Code's VS Code panel shows a spinner for long commands and nothing else. ccwatch adds a live terminal beside the chat for every command Claude runs (output, elapsed time, CPU) and posts progress and stall warnings into the chat itself.</p>
+        <div class="links"><a href="https://github.com/BalaMithran/ccwatch" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <article class="card">
+        <figure class="board" aria-label="Before and after: a plain answer that names files, and the same answer where every file name is a link to the exact line">
+          <div class="ba" aria-hidden="true">
+            <div><p class="lbl">BEFORE</p><p class="say">Level is read in <code>cited-code-activate.sh</code>, switching happens in <code>cited-code-tracker.sh</code>.</p></div>
+            <div><p class="lbl" style="color:var(--machine)">WITH CITED-CODE</p><p class="say">Level is read in <span class="lnk">cited-code-activate.sh#L7</span>, switching happens in <span class="lnk">cited-code-tracker.sh</span>.</p></div>
+          </div>
+        </figure>
+        <p class="meta">Claude Code plugin</p>
+        <h3>cited-code</h3>
+        <p class="tagline">Every code reference becomes a real link.</p>
+        <p>Turns the files, functions and config keys Claude names in an answer into clickable links that jump to the exact line, checked against your repo in the same turn. Four levels, from yolo (off) to ocd (every mention linked), and a link is only made if its target was checked that turn.</p>
+        <div class="links"><a href="https://github.com/BalaMithran/cited-code" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <article class="card">
+        <figure class="board" aria-label="Diagram: OpenCode sends requests to CodeRouter, which routes simple edits to a cheap model, hard problems to a strong model, and anything touching secrets to a local model">
+          <svg viewBox="0 0 520 260" aria-hidden="true">
+            <g class="rough">
+              <path class="s-chalk" d="M36 108 H120 A10 10 0 0 1 130 118 V142 A10 10 0 0 1 120 152 H36 A10 10 0 0 1 26 142 V118 A10 10 0 0 1 36 108 Z"/>
+              <path class="s-m" style="stroke-width:2.6" d="M190 96 H262 A16 16 0 0 1 278 112 V148 A16 16 0 0 1 262 164 H190 A16 16 0 0 1 174 148 V112 A16 16 0 0 1 190 96 Z"/>
+              <path class="s-dim" d="M132 130 H168"/><path class="s-dim" d="M161 124 L169 130 L161 136"/>
+              <path class="s-m" d="M280 118 C320 118 320 56 356 56"/><path class="s-m" d="M280 130 H356"/><path class="s-h" d="M280 142 C320 142 320 204 356 204"/>
+            </g>
+            <circle class="f-m" cx="265" cy="108" r="4"/>
+            <text class="f-chalk" x="78" y="135" text-anchor="middle" font-size="13">OpenCode</text>
+            <text class="f-m" x="226" y="128" text-anchor="middle" font-size="13">Code</text>
+            <text class="f-m" x="226" y="145" text-anchor="middle" font-size="13">Router</text>
+            <text class="f-chalk" x="366" y="52" font-size="13">gpt-4.1-mini</text><text class="hand f-dim" x="366" y="74" font-size="19">simple edits</text>
+            <text class="f-chalk" x="366" y="126" font-size="13">gpt-4.1</text><text class="hand f-dim" x="366" y="148" font-size="19">hard problems</text>
+            <text class="f-h" x="366" y="200" font-size="13">llama3.1:8b, local</text><text class="hand f-h" x="366" y="222" font-size="19">secrets &amp; auth code</text>
+          </svg>
+        </figure>
+        <p class="meta">OpenAI-compatible gateway · Docker</p>
+        <h3>codeRouter</h3>
+        <p class="tagline">Picks the right model for every coding task.</p>
+        <p>A drop-in provider for the OpenCode agent. It sends simple edits to a cheap model, hard problems to a strong one, and anything that touches secrets or auth code to a model on your own machine. OpenCode's terminal, agent loop and tools stay exactly the same.</p>
+        <div class="links"><a href="https://github.com/BalaMithran/codeRouter" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <article class="card">
+        <figure class="board" aria-label="Chart: the right tool is in the top five candidates 100% of the time with 50 tools, and 96.9% with 500 or 5,000 tools">
+          <div class="boardpad bars" aria-hidden="true">
+            <h4>RIGHT TOOL IN THE TOP 5 (recall@5)</h4>
+            <div class="b"><span>50 tools</span><i style="--v:100"></i><b>1.000</b></div>
+            <div class="b"><span>500 tools</span><i style="--v:96.9"></i><b>0.969</b></div>
+            <div class="b m"><span>5,000 tools</span><i style="--v:96.9"></i><b>0.969</b></div>
+            <p class="cap">Lookalike decoy tools on purpose. Flat from 500 to 5,000: the planner never sees the catalog.</p>
+          </div>
+        </figure>
+        <p class="meta">FastAPI · LangGraph · pgvector · Redis</p>
+        <h3>Tool selection at scale</h3>
+        <p class="tagline">Choosing from 5,000 APIs without showing the model any of them.</p>
+        <p>Treats tool choice as a retrieval problem: hybrid search finds a handful of candidate tools, and one planner call builds a multi-step plan with runtime bindings. Irreversible actions like refunds pause for human confirmation. Each turn costs one embedding and one LLM call.</p>
+        <div class="links"><a href="https://github.com/BalaMithran/scalable-tool-selection-strategy" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <article class="card">
+        <figure class="board" aria-label="Diagram: a question is rewritten, then dense and BM25 retrieval run in parallel, are merged with RRF and re-ranked before the answer; every layer can be switched off">
+          <svg viewBox="0 0 520 260" aria-hidden="true">
+            <text class="hand f-h" x="14" y="128" font-size="24">ask</text>
+            <g class="rough">
+              <path class="s-h" d="M52 120 H76"/><path class="s-h" d="M69 114 L77 120 L69 126"/>
+              <path class="s-chalk" d="M82 96 H192 V144 H82 Z"/>
+              <path class="s-dim" d="M192 110 L214 92"/><path class="s-dim" d="M192 130 L214 148"/>
+              <path class="s-chalk" d="M214 70 H296 V110 H214 Z"/><path class="s-chalk" d="M214 130 H296 V170 H214 Z"/>
+              <path class="s-dim" d="M296 90 L318 112"/><path class="s-dim" d="M296 150 L318 128"/>
+              <path class="s-chalk" d="M318 100 H368 V140 H318 Z"/>
+              <path class="s-dim" d="M368 120 H386"/>
+              <path class="s-m" style="stroke-width:2.6" d="M386 100 H456 V140 H386 Z"/>
+              <path class="s-m" d="M456 120 H500"/><path class="s-m" d="M493 114 L501 120 L493 126"/>
+            </g>
+            <g font-size="11.5" text-anchor="middle">
+              <text class="f-chalk" x="137" y="116">rewrite</text><text class="f-dim" x="137" y="133">HyDE · expand</text>
+              <text class="f-chalk" x="255" y="94">dense</text><text class="f-dim" x="255" y="154">BM25</text>
+              <text class="f-chalk" x="343" y="124">RRF</text><text class="f-m" x="421" y="124">rerank</text>
+            </g>
+            <text class="hand f-m" x="462" y="104" font-size="19">answer</text>
+            <text class="hand f-h" x="24" y="214" font-size="24">every layer has an off switch</text>
+            <text class="hand f-dim" x="24" y="242" font-size="20">and RAGAS scores what each one adds</text>
+          </svg>
+        </figure>
+        <p class="meta">Notebook · FAISS · BM25 · Claude API · RAGAS</p>
+        <h3>The Over-Engineered RAG</h3>
+        <p class="tagline">Every retrieval trick in one pipeline, each with an off switch.</p>
+        <p>A runnable version of the architecture from my blog post: query rewriting, HyDE and expansion, hybrid FAISS + BM25 retrieval merged with RRF, cross-encoder re-ranking, and context ordered against the lost-in-the-middle effect. Every layer can be turned off, and RAGAS measures what each one adds.</p>
+        <div class="links"><a href="https://github.com/BalaMithran/RAG-architecture" target="_blank" rel="noopener">Notebook ↗</a><a href="https://medium.com/@mithranbala123/the-over-engineered-rag-architecture-d3ee5882441c" target="_blank" rel="noopener">Article ↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section id="research" aria-labelledby="res-h">
+    <p class="kicker">Research</p>
+    <h2 id="res-h">Questions I've tested</h2>
+    <p class="sub">I like questions with a number at the end. Sometimes the number says no, and that's worth writing down too.</p>
+
+    <article class="feature">
+      <div>
+        <p class="meta">IIT Madras · M.Tech thesis · in progress</p>
+        <h3>Kana: a memory harness for LLM agents <span class="note">my thesis!</span></h3>
+        <p class="quote">Storage is cheap; context is not.</p>
+        <p>Wrap your model client once, and Kana decides what goes into the context on every call. It records everything the agent does, keeps each experience at several levels of detail (from a one-line gist down to the raw trace), and digs deeper only when the agent gets stuck. A small model makes those calls from the side, so the main model spends no tokens managing memory.</p>
+        <p>Offline, Kana "dreams": it reads finished attempts, works out what went wrong and why, and rewrites a skill for each kind of task. The goal is memory that gets cheaper with experience while accuracy holds.</p>
+        <p class="meta" style="margin-top:16px">Thesis: Adaptive Memory Architectures for Autonomous LLM Agents · code is private for now</p>
+      </div>
+      <figure class="board" aria-label="Chart: success on 100 held-out ALFWorld games. No memory 47%, Kana with its first dreaming design 50%, Kana with current dreaming 59%, a hand-written rule 60%">
+        <div class="bars" aria-hidden="true">
+          <h4>SUCCESS ON 100 HELD-OUT ALFWORLD GAMES</h4>
+          <div class="b"><span>no memory</span><i style="--v:47"></i><b>47%</b></div>
+          <div class="b"><span>Kana, first dreams</span><i style="--v:50"></i><b>50%</b></div>
+          <div class="b m"><span>Kana, now</span><i style="--v:59"></i><b>59%</b></div>
+          <div class="b h"><span>hand-written rule</span><i style="--v:60"></i><b>60%</b></div>
+          <p class="cap">Kana's dreams now learn the same lesson as the hand-written rule, and use the fewest uncached tokens of any setup. Early result: not yet statistically significant (p ≈ 0.07).</p>
+        </div>
+      </figure>
+    </article>
+
+    <div class="grid">
+      <article class="card">
+        <figure class="board" aria-label="The hypothesis that confident tokens use one expert is crossed out; in reality the router chose two experts for 92.5% of tokens">
+          <div class="boardpad bars" aria-hidden="true">
+            <p style="font:600 22px/1.2 var(--hand);color:var(--human)"><s style="text-decoration-color:var(--reject);text-decoration-thickness:2px">confident token → 1 expert</s> <span style="color:var(--reject)">✗</span></p>
+            <h4 style="margin-top:8px">EXPERTS THE ADAPTIVE ROUTER PICKED</h4>
+            <div class="b m"><span>k = 2</span><i style="--v:92.5"></i><b>92.5%</b></div>
+            <div class="b"><span>k = 1</span><i style="--v:7.5"></i><b>7.5%</b></div>
+            <p class="cap">Fixed top-1 beat every MoE variant at half the compute, as the analysis predicted before training.</p>
+          </div>
+        </figure>
+        <p class="meta">PyTorch · from scratch · IIT Madras</p>
+        <h3>Adaptive-k routing in sparse MoE</h3>
+        <p class="tagline">Can router entropy tell how many experts a token needs?</p>
+        <p>I built a 4.93M-parameter Mixture-of-Experts Transformer from scratch to test entropy-based expert routing on WikiText-2. The hypothesis didn't hold, and the write-up explains exactly why.</p>
+        <div class="links"><a href="https://github.com/BalaMithran/adaptive-k-moe-transformer" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <article class="card">
+        <figure class="board" aria-label="A question full of typos still gets the right answer; accuracy is 96.5% clean, 97.3% with typos in 20% of words, and 95.0% with real-word swaps, all from not and now">
+          <div class="boardpad bars" aria-hidden="true">
+            <p style="font:600 22px/1.2 var(--hand);color:var(--human)">"hw mnay apples are lfet?" <span style="color:var(--machine)">→ 7 ✓</span></p>
+            <h4 style="margin-top:8px">GPT-4.1 ACCURACY, 400 QUESTIONS</h4>
+            <div class="b"><span>clean</span><i style="--v:96.5"></i><b>96.5%</b></div>
+            <div class="b m"><span>20% words typo'd</span><i style="--v:97.3"></i><b>97.3%</b></div>
+            <div class="b h"><span>real-word swaps</span><i style="--v:95"></i><b>95.0%</b></div>
+            <p class="cap">The whole drop came from one swap: not ↔ now. About one extra input token per typo. Example question is illustrative.</p>
+          </div>
+        </figure>
+        <p class="meta">Experiment · 4,000 graded answers</p>
+        <h3>Do typos make LLMs worse?</h3>
+        <p class="tagline">Mostly no. One tiny word swap is the exception.</p>
+        <p>I sent 400 GSM8K and ARC questions to gpt-4.1 and gpt-4.1-mini in five versions each. Even with typos in 20% of the words, there was no detectable accuracy drop, and the data rule out drops bigger than about 2 points. The only measurable damage came from swapping "not" and "now", which flips what a question means.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- MAKING -->
+  <section id="making" aria-labelledby="mk-h">
+    <p class="kicker">Making</p>
+    <h2 id="mk-h">Explaining, teaching, playing</h2>
+    <p class="sub">I write, animate and narrate chalkboard explainers in code, and sometimes build things just because they're fun.</p>
+
+    <div class="grid">
+      <article class="card vid">
+        <figure class="board"><video src="assets/clip-ai.mp4" poster="assets/clip-ai.jpg" muted loop playsinline preload="metadata" aria-label="Clip: a neural network drawn in chalk inside a green box, recognising a cat"></video></figure>
+        <p class="meta">YouTube · 3:16</p>
+        <h3>AI, ML, deep learning and GenAI on one chalkboard</h3>
+        <p>One running example (is it a cat?) carries you from hand-written rules to machine learning, deep learning and generative AI.</p>
+      </article>
+      <article class="card vid">
+        <figure class="board"><video src="assets/clip-gpt.mp4" poster="assets/clip-gpt.jpg" muted loop playsinline preload="metadata" aria-label="Clip: the model picks the next word of 'Once upon a time' from real probabilities"></video></figure>
+        <p class="meta">YouTube · 2:38</p>
+        <h3>How ChatGPT writes, one word at a time</h3>
+        <p>Next-word prediction told through a fairy tale, using real odds from a small open model (Qwen3-0.6B).</p>
+      </article>
+
+      <article class="card">
+        <figure class="board shot"><img src="assets/medguess.jpg" alt="medGuess home page: Name the diagnosis in six guesses, with an example case" loading="lazy" width="800" height="494"></figure>
+        <p class="meta">Web game · single HTML file</p>
+        <h3>medGuess</h3>
+        <p class="tagline">Name the diagnosis in six guesses.</p>
+        <p>A daily medical puzzle with 180 cases. Every wrong guess opens the next clue, from history and examination to labs and imaging.</p>
+        <div class="links"><a href="https://balamithran.github.io/medguess/" target="_blank" rel="noopener">Play today's case ↗</a><a href="https://github.com/BalaMithran/medguess" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+
+      <article class="card">
+        <p class="meta">Medium</p>
+        <h3 style="margin-bottom:16px">Writing</h3>
+        <ul class="writing">
+          <li><a href="https://medium.com/@mithranbala123/the-over-engineered-rag-architecture-d3ee5882441c" target="_blank" rel="noopener"><span class="t">The Over-Engineered RAG Architecture</span><span class="d">May 2026</span></a></li>
+          <li><a href="https://medium.com/@mithranbala123/why-ensemble-84b8a83990e5" target="_blank" rel="noopener"><span class="t">Why ensemble?</span><span class="d">Apr 2026</span></a></li>
+          <li><a href="https://medium.com/@mithranbala123/fuzzy-matching-in-python-finding-the-almost-right-match-8fc627a5255d" target="_blank" rel="noopener"><span class="t">Fuzzy Matching in Python: Finding the "Almost Right" Match</span><span class="d">Oct 2025</span></a></li>
+          <li><a href="https://medium.com/@mithranbala123/understanding-text-summarisation-c37ef5aed575" target="_blank" rel="noopener"><span class="t">Understanding Text Summarisation</span><span class="d">Jan 2025</span></a></li>
+          <li><a href="https://medium.com/@mithranbala123/structured-llm-responses-an-overview-b120f78df555" target="_blank" rel="noopener"><span class="t">Structured LLM Responses: An Overview</span><span class="d">Nov 2024</span></a></li>
+        </ul>
+        <div class="links"><a href="https://medium.com/@mithranbala123" target="_blank" rel="noopener">All posts ↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- TOOLBOX + CREDENTIALS -->
+  <section aria-labelledby="tb-h">
+    <p class="kicker">Toolbox</p>
+    <h2 id="tb-h">What I work with</h2>
+    <div class="two" style="margin-top:36px">
+      <dl class="tools">
+        <div><dt>Agents</dt><dd>Amazon Bedrock AgentCore, Claude API, LangGraph, LangChain, CrewAI, MCP, Claude Code plugins, Agent Skills, sub-agents, human-in-the-loop, context engineering</dd></div>
+        <div><dt>RAG &amp; evals</dt><dd>RAG pipelines, hybrid retrieval, reranking, pgvector, ChromaDB, FAISS, RAGAS, LLM-as-judge, LangSmith, OpenTelemetry, guardrails</dd></div>
+        <div><dt>Training &amp; inference</dt><dd>PyTorch, Hugging Face Transformers, PEFT (LoRA / QLoRA), SFT, custom NER, quantization, XGBoost, SHAP, model routing, inference cost optimization</dd></div>
+        <div><dt>Cloud &amp; backend</dt><dd>AWS Bedrock, Lambda, S3, Azure OpenAI, Azure AI Document Intelligence, Docker, Kubernetes, Python, FastAPI, Django, PostgreSQL, Redis, Celery</dd></div>
+      </dl>
+      <ul class="creds">
+        <li><span class="score">score 901</span><b>Claude Certified Architect – Foundations</b><span>Anthropic, 2026</span></li>
+        <li><span class="score">score 885</span><b>Claude Certified Associate – Foundations</b><span>Anthropic, 2026</span></li>
+        <li><b>DeepLearning.AI, 8 courses</b><span>Deep Learning and NLP Specializations, Multi-Agent Systems, Agentic RAG</span></li>
+        <li><b>M.Tech in Artificial Intelligence</b><span>IIT Madras (work-integrated), 2025 – ongoing</span></li>
+        <li><b>B.Tech in Electronics and Communication</b><span>Velammal Engineering College, 2017 – 2021</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ARCHIVE -->
+  <section aria-labelledby="ar-h">
+    <p class="kicker">Archive</p>
+    <h2 id="ar-h">Where it started</h2>
+    <p class="sub">Early projects from 2020 to 2022, kept for the record.</p>
+    <ul class="archive">
+      <li><a href="https://github.com/BalaMithran/Car-brand-recognition" target="_blank" rel="noopener"><span class="n">Car brand recognition</span><span class="x">ResNet-50 transfer learning behind a small Flask app</span><span class="y">2022</span></a></li>
+      <li><a href="https://github.com/BalaMithran/Pathfinding_visualizations" target="_blank" rel="noopener"><span class="n">Pathfinding visualizations</span><span class="x">Interactive search algorithms in Pygame</span><span class="y">2021</span></a></li>
+      <li><a href="https://github.com/BalaMithran/Stock-Price-Prediction-using-Keras-and-Recurrent-Neural-Networ" target="_blank" rel="noopener"><span class="n">Stock price prediction</span><span class="x">A recurrent neural network case study in Keras</span><span class="y">2020</span></a></li>
+      <li><a href="https://github.com/BalaMithran/RandomAI" target="_blank" rel="noopener"><span class="n">RandomAI</span><span class="x">A random number generator, checked for randomness by a regression model</span><span class="y">2020</span></a></li>
+      <li><a href="https://github.com/BalaMithran/chrome-extension-time-left-wallpaper" target="_blank" rel="noopener"><span class="n">Time-left wallpaper</span><span class="x">A Chrome extension whose wallpaper changes as the seconds pass</span><span class="y">2020</span></a></li>
+      <li><a href="https://github.com/BalaMithran/sorting-visualizer" target="_blank" rel="noopener"><span class="n">Sorting visualizer</span><span class="x">Selection sort and bubble sort, animated</span><span class="y">2020</span></a></li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact" aria-labelledby="ct-h">
+    <p class="kicker">Contact</p>
+    <h2 id="ct-h">Building agents that need to work? Let's talk.</h2>
+    <p class="sub" style="margin-bottom:0">Open to senior AI engineering roles and interesting agent problems. Happy to talk memory, evals or inference cost.</p>
+    <a class="mail" href="mailto:mithranbala123@gmail.com">mithranbala123@gmail.com</a>
+    <div class="actions">
+      <a class="btn solid" href="assets/MithranBala_Resume.pdf" target="_blank" rel="noopener">Résumé ↓</a>
+      <a class="btn" href="https://linkedin.com/in/mithran-bala123" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/BalaMithran" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn" href="https://medium.com/@mithranbala123" target="_blank" rel="noopener">Medium ↗</a>
+    </div>
+  </section>
+
 </div>
+</main>
 
-<hr class="divider">
-
-<div class="wrap">
-  <div class="section-label">06_ writing</div>
-  <div class="section-title">ON MEDIUM</div>
-  <div class="blog-grid">
-    <a href="https://medium.com/@mithranbala123/structured-llm-responses-an-overview-b120f78df555" target="_blank" class="blog-card">
-      <div class="blog-meta">Medium · 6 min read</div>
-      <div class="blog-title">Structured LLM Responses: An Overview</div>
-      <p class="blog-excerpt">Extracting reliable structured outputs from LLMs using JSON schemas, function calling, and validation for production systems.</p>
-      <div class="blog-tags"><span class="blog-tag">LLM</span><span class="blog-tag">OpenAI</span><span class="blog-tag">Production</span></div>
-    </a>
-    <a href="https://medium.com/@mithranbala123/fuzzy-matching-in-python-finding-the-almost-right-match-8fc627a5255d" target="_blank" class="blog-card">
-      <div class="blog-meta">Medium · 5 min read</div>
-      <div class="blog-title">Fuzzy Matching in Python: Finding the Almost-Right Match</div>
-      <p class="blog-excerpt">Approximate string matching using Levenshtein distance and practical applications for data cleaning and entity resolution.</p>
-      <div class="blog-tags"><span class="blog-tag">Python</span><span class="blog-tag">NLP</span><span class="blog-tag">Data</span></div>
-    </a>
-    <a href="https://medium.com/@mithranbala123/understanding-text-summarisation-c37ef5aed575" target="_blank" class="blog-card">
-      <div class="blog-meta">Medium · 7 min read</div>
-      <div class="blog-title">Understanding Text Summarisation</div>
-      <p class="blog-excerpt">Extractive and abstractive summarization techniques for processing large enterprise documents efficiently.</p>
-      <div class="blog-tags"><span class="blog-tag">NLP</span><span class="blog-tag">Summarization</span><span class="blog-tag">ML</span></div>
-    </a>
-  </div>
-</div>
-
-<hr class="divider">
-
-<div class="wrap" id="contact">
-  <div class="section-label">07_ contact</div>
-  <div class="section-title">LET'S TALK</div>
-  <p style="color:var(--muted);font-size:17px;max-width:500px">Open to senior AI engineering roles, consulting, and interesting problems. Based in Chennai, India.</p>
-  <div class="contact-grid">
-    <a href="mailto:mithranbala123@gmail.com" class="contact-card">
-      <span class="contact-label">email</span>
-      <span class="contact-val">mithranbala123@gmail.com</span>
-    </a>
-    <a href="https://linkedin.com/in/mithran-bala123" target="_blank" class="contact-card">
-      <span class="contact-label">linkedin</span>
-      <span class="contact-val">mithran-bala123</span>
-    </a>
-    <a href="https://github.com/BalaMithran" target="_blank" class="contact-card">
-      <span class="contact-label">github</span>
-      <span class="contact-val">BalaMithran</span>
-    </a>
-    <a href="https://medium.com/@mithranbala123" target="_blank" class="contact-card">
-      <span class="contact-label">medium</span>
-      <span class="contact-val">@mithranbala123</span>
-    </a>
-  </div>
-</div>
-
-<hr class="divider">
-
-<footer>
-  <span class="footer-text">© 2026 Mithran Bala — Founding AI Engineer · strevAI · IIT Madras</span>
-  <div class="footer-links">
-    <a href="https://github.com/BalaMithran" target="_blank">github</a>
-    <a href="https://linkedin.com/in/mithran-bala123" target="_blank">linkedin</a>
-    <a href="https://medium.com/@mithranbala123" target="_blank">medium</a>
-    <a href="https://developer.strev.ai" target="_blank">api</a>
-  </div>
-</footer>
+<div class="wrap"><footer><span>© 2026 Mithran Bala · Chennai, India</span><span>Updated November 2026</span></footer></div>
 
 <script>
-document.querySelectorAll('a[href^="#"]').forEach(a=>{
-  a.addEventListener('click',e=>{
-    e.preventDefault();
-    const t=document.querySelector(a.getAttribute('href'));
-    if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
+// header border once scrolled
+const hdr = document.querySelector('header');
+addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 8), { passive: true });
+// play preview clips only while on screen, and never if the visitor prefers less motion
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && !calm ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: .4 });
+document.querySelectorAll('video').forEach(v => io.observe(v));
+
+// highlight the nav link for the section in the middle of the screen
+const navLinks = new Map([...document.querySelectorAll('nav a')].map(a => [a.hash.slice(1), a]));
+const spy = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  navLinks.forEach(a => a.removeAttribute('aria-current'));
+  navLinks.get(e.target.id)?.setAttribute('aria-current', 'true');
+}), { rootMargin: '-45% 0px -50% 0px' });
+document.querySelectorAll('.hero, main section').forEach(s => spy.observe(s));
+
+// the ccwatch terminal counts up until the second job stalls, like the real thing
+const pad = n => String(n).padStart(2, '0');
+function liveTerm(term) {
+  const stall = term.querySelector('.stall'), ago = term.querySelector('[data-ago]');
+  stall.style.visibility = 'hidden';
+  const tick = setInterval(() => {
+    term.querySelectorAll('[data-t]').forEach(s => { const t = ++s.dataset.t; s.textContent = pad(t / 60 | 0) + ':' + pad(t % 60); });
+    const a = ++ago.dataset.ago;
+    ago.textContent = a < 60 ? a + 's ago' : '1m ago';
+    if (a >= 60) { stall.style.visibility = ''; clearInterval(tick); }
+  }, 1000);
+}
+
+// figures below the hero draw themselves once, when they scroll into view
+if (!calm) {
+  const show = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('on');
+    show.unobserve(e.target);
+    const term = e.target.querySelector('.term');
+    if (term) liveTerm(term);
+  }), { threshold: .35 });
+  document.querySelectorAll('.card .board, .feature .board').forEach(b => {
+    b.querySelectorAll('.rough path').forEach((p, i) => { p.setAttribute('pathLength', 1); p.classList.add('draw'); p.style.setProperty('--d', i * .07 + 's'); });
+    b.classList.add('reveal');
+    show.observe(b);
   });
-});
+}
 </script>
 </body>
 </html>
