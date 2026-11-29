@@ -6,185 +6,200 @@
 <title>Mithran Bala · Senior AI Engineer</title>
 <meta name="description" content="Senior AI Engineer building multi-agent systems that hold up in production. EPAM; previously founding AI engineer at Revnue. M.Tech in AI at IIT Madras, researching memory for LLM agents.">
 <link rel="canonical" href="https://balamithran.github.io/">
-<meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1C1F22" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://balamithran.github.io/">
 <meta property="og:title" content="Mithran Bala · Senior AI Engineer">
 <meta property="og:description" content="I build AI agents that hold up in production, and research how they remember.">
 <meta property="og:image" content="https://balamithran.github.io/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C1F22'/%3E%3Crect x='14' y='14' width='36' height='36' rx='9' fill='none' stroke='%233BE07A' stroke-width='4'/%3E%3Ccircle cx='42' cy='22' r='3.5' fill='%233BE07A'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23DDF6EA'/%3E%3Crect x='14' y='14' width='36' height='36' rx='9' fill='none' stroke='%23047857' stroke-width='4'/%3E%3Ccircle cx='42' cy='22' r='3.5' fill='%23047857'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Mithran Bala","jobTitle":"Senior AI Engineer","url":"https://balamithran.github.io/","email":"mailto:mithranbala123@gmail.com","worksFor":{"@type":"Organization","name":"EPAM Systems"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"IIT Madras"},{"@type":"CollegeOrUniversity","name":"Velammal Engineering College"}],"sameAs":["https://github.com/BalaMithran","https://linkedin.com/in/mithran-bala123","https://medium.com/@mithranbala123","https://pypi.org/project/nl2bi/"]}
 </script>
 <style>
 :root{
-  --paper:#F4F1EA; --card:#FBFAF6; --ink:#1C1F22; --muted:#585C63; --line:#DDD7CB;
-  --green:#0A7342; --amber:#9A5800;
-  /* chalkboard: fixed in both themes, like the videos */
-  --board:#1C1F22; --board-hi:#272B30; --chalk:#ECEBE4; --cdim:#8A9099; --cline:#3A4046;
-  --machine:#3BE07A; --human:#FFB547; --reject:#FF5D5D; --classB:#5AA9FF;
+  --bg:#FFFFFF; --band:#F3F7F5; --ink:#16202A; --muted:#55606B; --line:#E3E8EC;
+  --green:#047857; --green-soft:#E3F6EC; --amber:#B45309;
+  /* figures: soft & clean */
+  --f-ink:#22303C; --f-dim:#5F6B78; --f-m:#0E9F6E; --f-h:#D9730D; --mint:#DDF6EA;
+  --fig-bg:linear-gradient(160deg,#EEFAF3,#ECF2FE);
+  --shadow:0 1px 2px rgba(22,32,42,.05),0 8px 24px -10px rgba(22,32,42,.16);
   --serif:'Fraunces',Georgia,serif; --sans:'IBM Plex Sans',system-ui,sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,monospace; --hand:'Caveat',cursive;
-  --wrap:1120px; --radius:14px;
-}
-@media (prefers-color-scheme:dark){
-  :root{--paper:#1C1F22; --card:#22262A; --ink:#ECEBE4; --muted:#A2A8B0; --line:#33383D; --green:#3BE07A; --amber:#FFB547; --board:#22262A; --board-hi:#2B3035}
+  --mono:'JetBrains Mono',ui-monospace,monospace; --read:'Source Serif 4',Georgia,serif;
+  --wrap:1120px; --radius:16px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit}
 img,video,svg{display:block;max-width:100%}
 img{height:auto}
-::selection{background:var(--machine);color:#0d1a12}
+::selection{background:#BDF0D6}
 :focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 14px;border-radius:8px;z-index:99}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;z-index:99}
 .skip:focus{left:12px}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
-section{padding:96px 0 0;scroll-margin-top:64px}
+section{padding:100px 0;scroll-margin-top:64px}
+/* full-width tinted band behind a section, without leaving the centred column */
+.band{background:var(--band);box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
 
 /* header */
-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
 header.scrolled{border-bottom-color:var(--line)}
 .bar{display:flex;align-items:center;gap:28px;height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 16px/1 var(--sans);letter-spacing:-.01em}
 .mark{width:22px;height:22px;flex:none}
-nav{display:flex;gap:22px;margin-left:auto}
-nav a{font:500 14px/1 var(--sans);color:var(--muted);text-decoration:none;padding:6px 0}
+nav{display:flex;gap:24px;margin-left:auto}
+nav a{position:relative;font:500 14px/1 var(--sans);color:var(--muted);text-decoration:none;padding:6px 0}
 nav a:hover,nav a[aria-current]{color:var(--ink)}
-nav a{position:relative}
-nav a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:var(--green)}
-.btn{display:inline-flex;align-items:center;gap:8px;font:500 14px/1 var(--sans);text-decoration:none;padding:11px 18px;border-radius:999px;border:1px solid var(--line);transition:background .15s,border-color .15s,transform .15s}
-.btn:hover{border-color:var(--ink)}
-.btn.solid{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+nav a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:var(--f-m)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:500 14px/1 var(--sans);text-decoration:none;padding:12px 19px;border-radius:999px;border:1px solid var(--line);background:#fff;transition:border-color .15s,transform .15s,box-shadow .15s}
+.btn:hover{border-color:#B8C2CB}
+.btn.solid{background:var(--green);color:#fff;border-color:var(--green);box-shadow:0 6px 16px -8px rgba(4,120,87,.7)}
 .btn.solid:hover{transform:translateY(-1px)}
 .bar .btn{padding:9px 15px}
 
 /* hero */
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:72px 0 24px}
-.eyebrow{font:500 13px/1.4 var(--mono);color:var(--green);letter-spacing:.02em;margin-bottom:22px;display:flex;align-items:center;gap:10px}
-.eyebrow::before{content:"";width:12px;height:12px;border:1.5px solid currentColor;border-radius:3.5px;flex:none;background:radial-gradient(circle at 75% 25%,currentColor 1.6px,transparent 2px)}
-h1{font:500 clamp(2.4rem,4.7vw,4.15rem)/1.05 var(--serif);letter-spacing:-.016em;font-variation-settings:"opsz" 144}
+.hero{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:72px 0 100px}
+.hero::before{content:"";position:absolute;z-index:-1;inset:-64px calc(50% - 50vw) 0;background:radial-gradient(40% 55% at 82% 38%,#DDF6EA,transparent 70%),radial-gradient(38% 50% at 8% 85%,#E6EEFE,transparent 70%)}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font:500 13px/1 var(--mono);color:var(--green);background:var(--green-soft);padding:8px 12px;border-radius:99px;margin-bottom:24px}
+.eyebrow::before,.kicker::before{content:"";width:11px;height:11px;border:1.5px solid currentColor;border-radius:3.5px;flex:none;background:radial-gradient(circle at 75% 25%,currentColor 1.5px,transparent 1.9px)}
+h1{font:500 clamp(2.4rem,4.7vw,4.15rem)/1.05 var(--serif);letter-spacing:-.02em;font-variation-settings:"opsz" 144}
 h1 em{font-style:italic;color:var(--green)}
 .lede{font-size:18.5px;color:var(--muted);max-width:36em;margin:26px 0 32px}
 .lede strong{color:var(--ink);font-weight:500}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
 
-/* chalkboard panel */
-.board{position:relative;background:radial-gradient(ellipse 80% 70% at 50% 40%,var(--board-hi),var(--board) 75%);border-radius:var(--radius);color:var(--chalk);overflow:hidden;overflow:clip;box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 18px 40px -24px rgba(28,31,34,.55)}
-@media (prefers-color-scheme:dark){.board{box-shadow:0 0 0 1px var(--cline)}}
-.board svg text{font-family:var(--mono)}
-.board .hand{font-family:var(--hand)}
-.s-chalk{stroke:var(--chalk)} .s-dim{stroke:var(--cdim)} .s-m{stroke:var(--machine)} .s-h{stroke:var(--human)}
-.f-chalk{fill:var(--chalk)} .f-dim{fill:var(--cdim)} .f-m{fill:var(--machine)} .f-h{fill:var(--human)} .f-r{fill:var(--reject)}
-.board svg path,.board svg line{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.rough{filter:url(#rough)}
+/* section heads */
+.kicker{display:inline-flex;align-items:center;gap:9px;font:500 12.5px/1 var(--mono);color:var(--green);background:var(--green-soft);padding:7px 11px;border-radius:99px;margin-bottom:16px}
+.band .kicker{background:#fff;box-shadow:0 0 0 1px #D5EEE1}
+h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.1 var(--serif);letter-spacing:-.02em;margin-bottom:14px}
+.sub{color:var(--muted);max-width:40em;margin-bottom:44px}
+h3{font:500 1.45rem/1.22 var(--serif);letter-spacing:-.015em}
+.meta{font:400 12.5px/1.4 var(--mono);color:var(--muted);margin-bottom:8px}
+.badge{display:inline-block;vertical-align:4px;margin-left:8px;font:600 11px/1 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--amber);background:#FDF0E1;padding:5px 8px;border-radius:6px}
 
-/* hero drawing animation */
-.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .9s cubic-bezier(.6,.05,.3,1) forwards;animation-delay:var(--d,0s)}
+/* figures */
+.fig{position:relative;background:var(--fig-bg);border-radius:var(--radius);overflow:clip;color:var(--f-ink)}
+.fig svg text{font-family:var(--sans);font-weight:500}
+.fig svg path{fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.fig svg path[d$="Z"]{fill:#fff;filter:drop-shadow(0 3px 6px rgba(30,50,80,.10))}
+.fig svg path[d$="Z"].s-m{fill:var(--mint)}
+.s-ink{stroke:var(--f-ink)} .s-dim{stroke:#9AA5B1} .s-m{stroke:var(--f-m)} .s-h{stroke:var(--f-h)}
+.f-ink{fill:var(--f-ink)} .f-dim{fill:var(--f-dim)} .f-m{fill:var(--green)} .f-h{fill:var(--amber)}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .9s cubic-bezier(.6,.05,.3,1) both;animation-delay:var(--d,0s)}
 .fade{opacity:0;animation:fade .6s ease forwards;animation-delay:var(--d,0s)}
 .pulse{animation:pulse 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
-@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes draw{from{fill-opacity:0}to{stroke-dashoffset:0;fill-opacity:1}}
 @keyframes fade{to{opacity:1}}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-@media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}.fade{animation:none;opacity:1}.pulse{animation:none}html{scroll-behavior:auto}}
-/* figures further down draw themselves when scrolled into view (.reveal is added by JS, never for reduced motion) */
+/* figures below the hero draw themselves when scrolled into view (.reveal is added by JS, never for reduced motion) */
 .reveal .draw{animation-play-state:paused}
 .reveal.on .draw{animation-play-state:running}
-.reveal svg>text,.reveal svg>g:not(.rough),.reveal svg>circle{opacity:0;transition:opacity .7s .5s}
-.reveal.on svg>text,.reveal.on svg>g:not(.rough),.reveal.on svg>circle{opacity:1}
+.reveal svg text,.reveal svg circle{opacity:0;transition:opacity .6s .45s}
+.reveal.on svg text,.reveal.on svg circle{opacity:1}
 .reveal .b i{transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.7,.2,1) .2s}
 .reveal.on .b i{transform:none}
 .reveal .b:nth-of-type(2) i{transition-delay:.35s} .reveal .b:nth-of-type(3) i{transition-delay:.5s} .reveal .b:nth-of-type(4) i{transition-delay:.65s}
+@media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}.fade{animation:none;opacity:1}.pulse{animation:none}html{scroll-behavior:auto}}
 
-/* section heads */
-.kicker{font:500 13px/1.4 var(--mono);color:var(--green);display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.kicker::before{content:"";width:12px;height:12px;border:1.5px solid currentColor;border-radius:3.5px;flex:none;background:radial-gradient(circle at 75% 25%,currentColor 1.6px,transparent 2px)}
-h2{font:500 clamp(1.9rem,3.2vw,2.6rem)/1.1 var(--serif);letter-spacing:-.02em;margin-bottom:14px}
-.sub{color:var(--muted);max-width:40em;margin-bottom:44px}
-h3{font:500 1.5rem/1.2 var(--serif);letter-spacing:-.015em}
-.note{font:600 1.45rem/1 var(--hand);color:var(--amber);display:inline-block;transform:rotate(-4deg);margin-left:10px;white-space:nowrap}
+/* things inside figures */
+.card{background:#fff;border-radius:12px;box-shadow:0 1px 2px rgba(30,50,80,.06),0 6px 20px rgba(30,50,80,.08)}
+.term{position:relative;width:calc(100% - 48px);padding:40px 20px 18px;font:400 12.5px/1.75 var(--mono);white-space:pre;overflow:hidden;color:var(--f-ink)}
+.term::before{content:"";position:absolute;left:16px;top:15px;width:44px;height:10px;background:radial-gradient(circle 5px at 5px 5px,#FF6159 98%,#0000),radial-gradient(circle 5px at 22px 5px,#FFBD2E 98%,#0000),radial-gradient(circle 5px at 39px 5px,#28C840 98%,#0000)}
+.term .p,.term .d{color:var(--f-dim)} .term .m{color:var(--green)} .term .h{color:var(--amber);font-weight:500}
+.ba{width:100%;padding:24px;display:grid;gap:14px;font:400 14px/1.6 var(--sans)}
+.ba .lbl{font:500 11.5px/1 var(--mono);color:var(--f-dim);margin-bottom:7px;letter-spacing:.04em}
+.ba .say{padding:12px 14px;color:var(--f-ink)}
+.ba code{font:400 12.5px var(--mono);background:#F1F4F7;padding:1px 5px;border-radius:5px}
+.ba .lnk{color:var(--green);text-decoration:underline;text-underline-offset:3px;font:400 12.5px var(--mono)}
+.bars{display:grid;gap:12px;padding:24px 26px}
+.bars h4{font:500 11.5px/1.4 var(--mono);color:var(--f-dim);letter-spacing:.04em;margin-bottom:4px}
+.b{display:grid;grid-template-columns:150px 1fr 50px;gap:12px;align-items:center;font:400 13px/1.3 var(--mono);color:var(--f-ink)}
+.b i{display:block;height:10px;border-radius:99px;background:#CBD5E1;width:calc(var(--v)*1%)}
+.b.m i{background:linear-gradient(90deg,#34D399,var(--f-m))} .b.h i{background:linear-gradient(90deg,#FDBA74,var(--f-h))}
+.b b{font-weight:500;text-align:right} .b.m b{color:var(--green)} .b.h b{color:var(--amber)}
+.cap{font:400 11.5px/1.55 var(--mono);color:var(--f-dim);margin-top:4px}
+.quoteline{font:italic 400 15px/1.45 var(--sans);color:var(--f-ink)}
+.quoteline s{text-decoration-color:#E5484D;text-decoration-thickness:2px;color:var(--f-dim)}
+.quoteline .ok{font-style:normal;font-weight:600;color:var(--green)} .quoteline .no{font-style:normal;font-weight:600;color:#C62F35}
+.figpad{width:100%;padding:24px}
 
 /* experience */
-.role{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:34px 0;border-top:1px solid var(--line)}
-.role:last-child{border-bottom:1px solid var(--line)}
+.role{display:grid;grid-template-columns:190px 1fr;gap:32px;padding:32px 36px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.role+.role{margin-top:18px}
 .when{font:400 13.5px/1.6 var(--mono);color:var(--muted)}
 .when b{display:block;color:var(--ink);font-weight:500}
 .role h3{margin-bottom:4px}
-.role .org{font-weight:500;margin-bottom:14px;color:var(--ink)}
+.org{font-weight:500;margin-bottom:14px}
 .org span{color:var(--muted);font-weight:400}
 .role p{color:var(--muted);margin-bottom:14px;max-width:44em}
 ul.points{list-style:none;display:grid;gap:10px;max-width:46em}
 ul.points li{position:relative;padding-left:22px;color:var(--muted)}
-ul.points li::before{content:"";position:absolute;left:2px;top:.78em;width:10px;height:2px;border-radius:2px;background:var(--green)}
+ul.points li::before{content:"";position:absolute;left:2px;top:.75em;width:8px;height:8px;border-radius:3px;background:var(--mint);box-shadow:0 0 0 1.5px var(--f-m)}
 ul.points strong{color:var(--ink);font-weight:500}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.chip{font:500 12.5px/1 var(--mono);padding:7px 10px;border-radius:7px;background:var(--card);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{font:500 12.5px/1 var(--mono);padding:8px 11px;border-radius:8px;background:var(--band);border:1px solid var(--line)}
 .chip b{color:var(--green);font-weight:500}
 
 /* project cards */
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px 40px}
-.card .board{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;margin-bottom:22px}
-.card .board svg{width:100%;height:100%}
-.meta{font:400 12.5px/1.4 var(--mono);color:var(--muted);margin-bottom:8px}
-.card h3{margin-bottom:6px}
-.tagline{font:italic 400 1.08rem/1.4 var(--serif);margin-bottom:10px}
-.card>p{color:var(--muted);font-size:16px}
-.card>.meta,.feature .meta{font:400 12.5px/1.4 var(--mono);color:var(--muted)}
-.card>.tagline{font:italic 400 1.08rem/1.4 var(--serif);color:var(--ink)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.proj .fig,.post .fig{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center}
+.proj .fig{margin-bottom:22px}
+.fig>svg{width:100%;height:100%}
+.proj h3{margin-bottom:6px}
+.tagline{font:italic 500 1.08rem/1.4 var(--serif);margin-bottom:10px}
+.proj>p:not(.meta):not(.tagline){color:var(--muted);font-size:16px}
 .links{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px}
 .links a{font:500 13.5px/1 var(--mono);color:var(--green);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:3px}
 .links a:hover{border-bottom-color:currentColor}
-.feature{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-bottom:64px}
-.feature .board{aspect-ratio:auto;padding:30px 30px 26px;margin:0}
-.feature p{color:var(--muted)}
-.feature p+p{margin-top:12px}
-.feature .quote{font:italic 400 1.2rem/1.4 var(--serif);color:var(--ink);border-left:2px solid var(--green);padding-left:14px;margin:16px 0}
 
-/* things inside boards */
-.term{width:100%;padding:26px 24px;font:400 13px/1.75 var(--mono);white-space:pre;overflow:hidden}
-.term .p{color:var(--cdim)} .term .c{color:var(--chalk)} .term .m{color:var(--machine)} .term .h{color:var(--human)} .term .d{color:var(--cdim)}
-.ba{width:100%;padding:24px;display:grid;gap:14px;font:400 14px/1.6 var(--sans)}
-.ba .lbl{font:500 11.5px/1 var(--mono);color:var(--cdim);margin-bottom:6px;letter-spacing:.04em}
-.ba .say{background:rgba(255,255,255,.04);border:1px solid var(--cline);border-radius:10px;padding:12px 14px;color:var(--chalk)}
-.ba code{font:400 12.5px var(--mono)}
-.ba .lnk{color:var(--machine);text-decoration:underline;text-underline-offset:3px;font:400 12.5px var(--mono)}
-.bars{display:grid;gap:12px;width:100%}
-.bars h4{font:500 12px/1.4 var(--mono);color:var(--cdim);letter-spacing:.03em;margin-bottom:4px}
-.b{display:grid;grid-template-columns:150px 1fr 48px;gap:12px;align-items:center;font:400 13px/1.3 var(--mono);color:var(--chalk)}
-.b i{display:block;height:14px;border-radius:4px;background:repeating-linear-gradient(115deg,var(--cdim) 0 2px,transparent 2px 6px);border:1.5px solid var(--cdim);width:calc(var(--v)*1%)}
-.b.m i{border-color:var(--machine);background:repeating-linear-gradient(115deg,var(--machine) 0 2px,transparent 2px 6px)}
-.b.h i{border-color:var(--human);background:repeating-linear-gradient(115deg,var(--human) 0 2px,transparent 2px 6px)}
-.b.m b{color:var(--machine)} .b.h b{color:var(--human)}
-.b b{font-weight:500;text-align:right}
-.board .cap{font:400 11.5px/1.55 var(--mono);color:var(--cdim);margin-top:6px}
-.boardpad{width:100%;padding:26px 26px 22px}
+/* blog */
+.post{display:flex;flex-direction:column;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:clip;transition:transform .2s,box-shadow .2s}
+.post:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(22,32,42,.05),0 18px 36px -14px rgba(22,32,42,.24)}
+.post .fig{border-radius:0}
+.txt{padding:24px 28px 28px;display:flex;flex-direction:column;flex:1}
+.txt h3{margin-bottom:8px}
+.dek{color:var(--muted);font-size:16px;margin-bottom:16px}
+.more{margin-top:auto;font:500 14px/1 var(--sans);color:var(--green)}
+.post:hover .more{text-decoration:underline;text-underline-offset:4px}
+.post.lead{display:grid;grid-template-columns:1fr 1fr;margin-bottom:40px}
+.post.lead .txt{padding:40px 44px;justify-content:center}
+.post.lead h3{font-size:clamp(1.6rem,2.6vw,2.1rem)}
+.post.lead .fig{aspect-ratio:auto;padding:28px;border-left:1px solid var(--line)}
+.post.lead .fig .card{width:100%}
+.pull{font:italic 500 1.15rem/1.4 var(--serif);color:var(--ink);border-left:3px solid var(--f-m);padding-left:14px;margin:4px 0 16px}
+.subhead{font:500 1.25rem/1.3 var(--serif);margin:64px 0 6px}
+.mlist{list-style:none;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:6px 28px;margin-top:16px}
+.mlist li+li{border-top:1px solid var(--line)}
+.mlist a{display:grid;grid-template-columns:1fr auto;gap:4px 24px;padding:18px 0;text-decoration:none}
+.mlist .t{font:500 1.1rem/1.35 var(--serif);transition:color .15s}
+.mlist .s{grid-column:1;color:var(--muted);font-size:15px}
+.mlist .d{grid-column:2;grid-row:1/3;align-self:center;font:400 12.5px/1 var(--mono);color:var(--muted);white-space:nowrap}
+.mlist a:hover .t{color:var(--green)}
 
 /* making */
-.vid .board{aspect-ratio:16/9;margin-bottom:18px}
-.vid video{width:100%;height:100%;object-fit:cover}
-.shot{padding:28px 28px 0;align-items:flex-end!important}
-.shot img{border-radius:10px 10px 0 0;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.writing{list-style:none;border-top:1px solid var(--line)}
-.writing li{border-bottom:1px solid var(--line)}
-.writing a{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;padding:15px 0;text-decoration:none}
-.writing a:hover .t{color:var(--green)}
-.writing .t{font:500 1.05rem/1.35 var(--serif);transition:color .15s}
-.writing .d{font:400 12.5px/1 var(--mono);color:var(--muted);white-space:nowrap}
+.vid .fig,.shot{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;padding:20px;margin-bottom:20px}
+.vid video{width:100%;height:100%;object-fit:cover;border-radius:10px;box-shadow:0 8px 24px -8px rgba(22,32,42,.35)}
+.shot{align-items:flex-end;padding-bottom:0}
+.shot img{border-radius:10px 10px 0 0;box-shadow:0 8px 28px rgba(22,32,42,.18)}
 
 /* toolbox + credentials */
-.two{display:grid;grid-template-columns:1.2fr .8fr;gap:56px}
-.tools{display:grid;gap:18px}
-.tools div{display:grid;grid-template-columns:170px 1fr;gap:18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.two{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;margin-top:36px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:10px 32px}
+.tools div{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:20px 0}
+.tools div+div{border-top:1px solid var(--line)}
 .tools dt{font:500 13px/1.6 var(--mono);color:var(--green)}
 .tools dd{color:var(--muted);font-size:15.5px}
-.creds{list-style:none;display:grid;gap:18px}
+.creds{list-style:none;padding:28px 32px}
 .creds li{display:grid;gap:2px}
+.creds li+li{margin-top:18px}
 .creds b{font-weight:500}
 .creds span{color:var(--muted);font-size:15px}
 .creds .score{font:500 12.5px/1 var(--mono);color:var(--green)}
@@ -192,58 +207,111 @@ ul.points strong{color:var(--ink);font-weight:500}
 /* archive */
 .archive{list-style:none;border-top:1px solid var(--line)}
 .archive li{border-bottom:1px solid var(--line)}
-.archive a{display:grid;grid-template-columns:260px 1fr 60px;gap:20px;padding:13px 0;text-decoration:none;align-items:baseline}
+.archive a{display:grid;grid-template-columns:260px 1fr 60px;gap:20px;padding:14px 0;text-decoration:none;align-items:baseline}
 .archive a:hover .n{color:var(--green)}
 .archive .n{font-weight:500;transition:color .15s}
 .archive .x{color:var(--muted);font-size:15px}
 .archive .y{font:400 12.5px/1 var(--mono);color:var(--muted);text-align:right}
 
 /* contact */
-.contact{padding:120px 0 40px}
-.contact h2{font-size:clamp(2.2rem,5vw,3.6rem);max-width:14em}
-.mail{display:inline-block;font:500 clamp(1.25rem,2.6vw,1.9rem)/1.2 var(--serif);color:var(--green);text-decoration:none;border-bottom:2px solid currentColor;margin:22px 0 30px;word-break:break-all}
-footer{border-top:1px solid var(--line);padding:26px 0 40px;font:400 13px/1.6 var(--mono);color:var(--muted);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.contact{--band:#E8F6EE;text-align:center;padding:110px 0}
+.contact .kicker{margin-inline:auto}
+.contact h2{font-size:clamp(2.2rem,5vw,3.5rem);max-width:14em;margin-inline:auto}
+.contact .sub{margin:0 auto}
+.contact .actions{justify-content:center}
+.mail{display:inline-block;font:500 clamp(1.25rem,2.6vw,1.9rem)/1.2 var(--serif);color:var(--green);text-decoration:none;border-bottom:2px solid currentColor;margin:24px 0 32px;word-break:break-all}
+footer{padding:26px 0 40px;font:400 13px/1.6 var(--mono);color:var(--muted);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* reader: a blog post opened over the page */
+dialog.reader{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;background:#fff;color:#242424;overflow-y:auto;overscroll-behavior:contain}
+dialog.reader[open]{animation:rise .28s ease}
+dialog.reader::backdrop{background:rgba(22,32,42,.35)}
+html:has(dialog[open]){overflow:hidden}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@media (prefers-reduced-motion:reduce){dialog.reader[open]{animation:none}}
+.rbar{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px;padding:0 24px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.rbrand{display:flex;align-items:center;gap:10px;font:600 15px/1 var(--sans);color:var(--ink)}
+.rbrand::before{content:"";width:18px;height:18px;border:2px solid currentColor;border-radius:5px;background:radial-gradient(circle at 74% 26%,var(--green) 2.2px,transparent 2.6px)}
+.close{font:500 14px/1 var(--sans);color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:99px;padding:9px 15px;cursor:pointer}
+.close:hover{border-color:#B8C2CB}
+.prose{max-width:700px;margin:0 auto;padding:56px 24px 120px;font:400 20px/1.65 var(--read);color:#242424}
+.prose .rmeta{font:500 13px/1.4 var(--mono);color:var(--green);margin-bottom:14px}
+.prose h1{font:600 clamp(2rem,4.6vw,2.75rem)/1.15 var(--sans);letter-spacing:-.022em;color:var(--ink);font-variation-settings:normal}
+.prose .dek{font:400 22px/1.45 var(--sans);color:#6B6B6B;margin:14px 0 26px}
+.byline{display:flex;align-items:center;gap:12px;font:400 14px/1.4 var(--sans);color:var(--muted);padding:14px 0;margin-bottom:36px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.byline b{display:block;color:var(--ink);font-weight:500}
+.byline::before{content:"MB";display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--mint);color:var(--green);font:600 13px/1 var(--sans)}
+.prose p,.prose ul,.prose ol,.prose pre,.prose blockquote,.prose table,.prose figure{margin-bottom:28px}
+.prose h2{font:600 1.55rem/1.25 var(--sans);letter-spacing:-.015em;color:var(--ink);margin:48px 0 12px}
+.prose h3{font:600 1.2rem/1.3 var(--sans);color:var(--ink);margin:36px 0 10px}
+.prose ul,.prose ol{padding-left:28px}
+.prose li{margin-bottom:10px;padding-left:4px}
+.prose a{color:var(--green);text-underline-offset:3px}
+.prose strong{font-weight:600}
+.prose blockquote{border-left:3px solid var(--ink);padding-left:22px;font-style:italic}
+.prose blockquote.big{border:0;padding:0;text-align:center;font:italic 500 1.7rem/1.35 var(--serif);color:var(--ink);margin:40px 0}
+.prose code{font:400 .82em var(--mono);background:#F2F4F6;padding:2px 6px;border-radius:5px}
+.prose pre{font:400 14px/1.6 var(--mono);background:#F6F8FA;border:1px solid var(--line);border-radius:10px;padding:18px 20px;overflow-x:auto;white-space:pre}
+.prose pre code{background:none;padding:0;font-size:inherit}
+.prose img{margin:0 auto;border-radius:8px}
+.prose figcaption{font:400 14px/1.5 var(--sans);color:var(--muted);text-align:center;margin-top:10px}
+.prose table{width:100%;border-collapse:collapse;font:400 15px/1.45 var(--sans)}
+.prose th,.prose td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}
+.prose th{font-weight:600;color:var(--ink);border-bottom-color:#C9D1D8}
+.prose td.n,.prose th.n{text-align:right;font-family:var(--mono);font-size:14px}
+.prose tr.hi td{background:#F0FAF5;font-weight:500}
+.prose .fig{font-size:16px;line-height:1.5}
+.prose .fig .card{margin:24px}
+.prose .orig,.prose .rfoot{font:400 15px/1.6 var(--sans);color:var(--muted);border-top:1px solid var(--line);padding-top:22px;margin-top:48px}
 
 @media (max-width:960px){
-  .hero,.feature,.two{grid-template-columns:1fr;gap:40px}
+  .hero,.two{grid-template-columns:1fr;gap:40px}
   .hero{padding-top:40px}
   .grid{grid-template-columns:1fr;gap:56px}
+  .grid3{grid-template-columns:1fr 1fr}
+  .post.lead{grid-template-columns:1fr}
+  .post.lead .fig{border-left:0;border-top:1px solid var(--line)}
 }
 @media (max-width:720px){
   body{font-size:16.5px}
   .wrap{padding:0 20px}
-  .bar{flex-wrap:wrap;height:auto;padding:12px 0 0;gap:12px 20px}
+  section{padding:72px 0;scroll-margin-top:100px}
+  .bar{flex-wrap:wrap;height:auto;padding-top:12px;gap:12px 20px}
   nav{order:3;width:100%;margin:0;overflow-x:auto;padding-bottom:10px;gap:20px;scrollbar-width:none}
   .bar .btn{margin-left:auto}
-  section{padding-top:72px;scroll-margin-top:100px}
-  .role{grid-template-columns:1fr;gap:10px}
+  .hero{padding-bottom:72px}
+  .role{grid-template-columns:1fr;gap:10px;padding:24px 22px}
+  .grid3{grid-template-columns:1fr}
+  .panel,.creds{padding-inline:22px}
   .tools div{grid-template-columns:1fr;gap:4px}
   .archive a{grid-template-columns:1fr auto;gap:4px 16px}
   .archive .x{grid-column:1/-1;grid-row:2}
-  .b{grid-template-columns:110px 1fr 42px;font-size:12px}
-  .term{font-size:11px;padding:20px 16px}
-  .feature .board{padding:22px 18px}
+  .b{grid-template-columns:104px 1fr 44px;font-size:12px}
+  .bars{padding:20px 18px}
+  .term{font-size:10.5px;width:calc(100% - 28px);padding-inline:14px}
+  .post.lead .txt,.txt{padding:22px}
+  .mlist{padding:4px 20px}
+  .mlist a{grid-template-columns:1fr}
+  .mlist .d{grid-column:1;grid-row:auto;margin-top:6px}
+  .prose{font-size:18px;padding-top:36px}
+  .prose .dek{font-size:19px}
+  .prose blockquote.big{font-size:1.4rem}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- shared SVG filter: a slight wobble so lines look drawn in chalk -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter>
-</svg>
-
 <header id="top">
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="Mithran Bala, back to top">
-      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16.5" cy="7.5" r="1.8" fill="var(--green)"/></svg>
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16.5" cy="7.5" r="1.8" fill="#0E9F6E"/></svg>
       Mithran Bala
     </a>
     <nav aria-label="Sections">
       <a href="#work">Work</a>
       <a href="#projects">Projects</a>
-      <a href="#research">Research</a>
+      <a href="#blog">Blog</a>
       <a href="#making">Making</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -268,56 +336,47 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font:400 13px/1.6 va
       </div>
     </div>
 
-    <figure class="board" aria-label="Sketch: an agent loops through observe, think and act, while a layered memory below feeds it only what each step needs">
-      <svg viewBox="0 0 560 460" role="img" aria-hidden="true">
-        <g class="rough">
-          <!-- loop -->
-          <path class="s-dim draw" pathLength="1" style="--d:1.5s" d="M480 122 C480 22 80 22 80 122"/>
-          <path class="s-dim draw" pathLength="1" style="--d:2.3s" d="M74 114 L80 122 L86 114"/>
-          <!-- input / output -->
-          <path class="s-chalk draw" pathLength="1" style="--d:.8s" d="M100 140 H202"/>
-          <path class="s-chalk draw" pathLength="1" style="--d:1.1s" d="M194 134 L202 140 L194 146"/>
-          <path class="s-m draw" pathLength="1" style="--d:1.1s" d="M358 140 H458"/>
-          <path class="s-m draw" pathLength="1" style="--d:1.4s" d="M450 134 L458 140 L450 146"/>
-          <!-- the box -->
-          <path class="s-m draw" pathLength="1" style="--d:.2s;stroke-width:2.6" d="M234 70 H326 A24 24 0 0 1 350 94 V186 A24 24 0 0 1 326 210 H234 A24 24 0 0 1 210 186 V94 A24 24 0 0 1 234 70 Z"/>
-          <!-- memory layers -->
-          <path class="s-chalk draw" pathLength="1" style="--d:2.4s" d="M156 286 H404 A6 6 0 0 1 410 292 V304 A6 6 0 0 1 404 310 H156 A6 6 0 0 1 150 304 V292 A6 6 0 0 1 156 286 Z"/>
-          <path class="s-dim draw" pathLength="1" style="--d:2.55s" d="M156 316 H404 A6 6 0 0 1 410 322 V334 A6 6 0 0 1 404 340 H156 A6 6 0 0 1 150 334 V322 A6 6 0 0 1 156 316 Z"/>
-          <path class="s-dim draw" pathLength="1" style="--d:2.7s" d="M156 346 H404 A6 6 0 0 1 410 352 V364 A6 6 0 0 1 404 370 H156 A6 6 0 0 1 150 364 V352 A6 6 0 0 1 156 346 Z"/>
-          <path class="s-dim draw" pathLength="1" style="--d:2.85s" d="M156 376 H404 A6 6 0 0 1 410 382 V394 A6 6 0 0 1 404 400 H156 A6 6 0 0 1 150 394 V382 A6 6 0 0 1 156 376 Z"/>
-          <!-- memory to agent -->
-          <path class="s-m draw" pathLength="1" style="--d:3.4s" d="M280 282 V216"/>
-          <path class="s-m draw" pathLength="1" style="--d:3.8s" d="M274 223 L280 215 L286 223"/>
-          <!-- dig -->
-          <path class="s-m draw" pathLength="1" style="--d:3.1s" d="M430 292 V394"/>
-          <path class="s-m draw" pathLength="1" style="--d:3.5s" d="M424 386 L430 394 L436 386"/>
-          <!-- dream -->
-          <path class="s-m draw" pathLength="1" style="--d:3.1s" d="M144 392 C98 380 98 306 144 294"/>
-          <path class="s-m draw" pathLength="1" style="--d:3.5s" d="M135 290 L144 294 L137 301"/>
+    <figure class="fig hero-fig" aria-label="Sketch: an agent loops through observe, think and act, while a layered memory below feeds it only what each step needs">
+      <svg viewBox="0 0 560 460" aria-hidden="true">
+        <path class="s-dim draw" pathLength="1" style="--d:1.5s" d="M480 122 C480 22 80 22 80 122"/>
+        <path class="s-dim draw" pathLength="1" style="--d:2.3s" d="M74 114 L80 122 L86 114"/>
+        <path class="s-h draw" pathLength="1" style="--d:.8s" d="M100 140 H202"/>
+        <path class="s-h draw" pathLength="1" style="--d:1.1s" d="M194 134 L202 140 L194 146"/>
+        <path class="s-m draw" pathLength="1" style="--d:1.1s" d="M358 140 H458"/>
+        <path class="s-m draw" pathLength="1" style="--d:1.4s" d="M450 134 L458 140 L450 146"/>
+        <path class="s-m draw" pathLength="1" style="--d:.2s;stroke-width:2.2" d="M234 70 H326 A24 24 0 0 1 350 94 V186 A24 24 0 0 1 326 210 H234 A24 24 0 0 1 210 186 V94 A24 24 0 0 1 234 70 Z"/>
+        <path class="s-m draw" pathLength="1" style="--d:2.4s" d="M158 282 H402 A8 8 0 0 1 410 290 V304 A8 8 0 0 1 402 312 H158 A8 8 0 0 1 150 304 V290 A8 8 0 0 1 158 282 Z"/>
+        <path class="s-dim draw" pathLength="1" style="--d:2.55s" d="M158 316 H402 A8 8 0 0 1 410 324 V338 A8 8 0 0 1 402 346 H158 A8 8 0 0 1 150 338 V324 A8 8 0 0 1 158 316 Z"/>
+        <path class="s-dim draw" pathLength="1" style="--d:2.7s" d="M158 350 H402 A8 8 0 0 1 410 358 V372 A8 8 0 0 1 402 380 H158 A8 8 0 0 1 150 372 V358 A8 8 0 0 1 158 350 Z"/>
+        <path class="s-dim draw" pathLength="1" style="--d:2.85s" d="M158 384 H402 A8 8 0 0 1 410 392 V406 A8 8 0 0 1 402 414 H158 A8 8 0 0 1 150 406 V392 A8 8 0 0 1 158 384 Z"/>
+        <path class="s-m draw" pathLength="1" style="--d:3.4s" d="M280 278 V216"/>
+        <path class="s-m draw" pathLength="1" style="--d:3.8s" d="M274 223 L280 215 L286 223"/>
+        <path class="s-m draw" pathLength="1" style="--d:3.1s" d="M430 296 V400"/>
+        <path class="s-m draw" pathLength="1" style="--d:3.5s" d="M424 392 L430 400 L436 392"/>
+        <path class="s-m draw" pathLength="1" style="--d:3.1s" d="M144 398 C100 386 100 310 144 298"/>
+        <path class="s-m draw" pathLength="1" style="--d:3.5s" d="M135 294 L144 298 L137 305"/>
+        <circle class="f-m pulse fade" style="--d:1s" cx="334" cy="86" r="5"/>
+        <text class="f-ink fade" style="--d:.7s" x="280" y="146" text-anchor="middle" font-size="17">agent</text>
+        <text class="f-h fade" style="--d:.6s" x="30" y="146" font-size="15" font-weight="600">a task</text>
+        <text class="f-m fade" style="--d:1.4s" x="470" y="146" font-size="15" font-weight="600">act</text>
+        <text class="f-dim fade" style="--d:2.2s" x="280" y="34" text-anchor="middle" font-size="14">observe → think → act</text>
+        <g class="fade" style="--d:2.6s" font-size="12.5">
+          <text class="f-m" x="166" y="302">skill</text><text class="f-dim" x="396" y="302" text-anchor="end">the how-to</text>
+          <text class="f-ink" x="166" y="336">facts</text><text class="f-dim" x="396" y="336" text-anchor="end">what's true here</text>
+          <text class="f-ink" x="166" y="370">gists</text><text class="f-dim" x="396" y="370" text-anchor="end">one line per try</text>
+          <text class="f-ink" x="166" y="404">raw log</text><text class="f-dim" x="396" y="404" text-anchor="end">every step, kept</text>
         </g>
-        <circle class="f-m pulse fade" style="--d:1s" cx="335" cy="85" r="5"/>
-        <text class="f-chalk fade" style="--d:.7s" x="280" y="145" text-anchor="middle" font-size="15">agent</text>
-        <text class="hand f-h fade" style="--d:.6s" x="22" y="149" font-size="24">a task</text>
-        <text class="hand f-m fade" style="--d:1.4s" x="468" y="149" font-size="24">act</text>
-        <text class="hand f-dim fade" style="--d:2.2s" x="280" y="30" text-anchor="middle" font-size="23">observe → think → act</text>
-        <g class="fade" style="--d:2.6s" font-size="12">
-          <text class="f-chalk" x="164" y="303">skill</text><text class="f-dim" x="398" y="303" text-anchor="end">the how-to</text>
-          <text class="f-chalk" x="164" y="333">facts</text><text class="f-dim" x="398" y="333" text-anchor="end">what's true here</text>
-          <text class="f-chalk" x="164" y="363">gists</text><text class="f-dim" x="398" y="363" text-anchor="end">one line per try</text>
-          <text class="f-chalk" x="164" y="393">raw log</text><text class="f-dim" x="398" y="393" text-anchor="end">every step, kept</text>
-        </g>
-        <text class="f-dim fade" style="--d:3.6s" x="292" y="254" font-size="11.5">only what this step needs</text>
-        <text class="hand f-m fade" style="--d:3.6s" x="442" y="338" font-size="21">dig when</text>
-        <text class="hand f-m fade" style="--d:3.7s" x="442" y="358" font-size="21">stuck</text>
-        <text class="hand f-m fade" style="--d:3.6s" x="44" y="350" font-size="21">dream</text>
-        <text class="hand f-h fade" style="--d:4.2s" x="280" y="440" text-anchor="middle" font-size="23">↑ my thesis: what goes into context, and when</text>
+        <text class="f-dim fade" style="--d:3.6s" x="292" y="252" font-size="12.5">only what this step needs</text>
+        <text class="f-m fade" style="--d:3.6s" x="442" y="342" font-size="13.5">dig when</text>
+        <text class="f-m fade" style="--d:3.7s" x="442" y="360" font-size="13.5">stuck</text>
+        <text class="f-m fade" style="--d:3.6s" x="54" y="354" font-size="13.5">dream</text>
+        <text class="f-h fade" style="--d:4.2s" x="280" y="446" text-anchor="middle" font-size="14" font-weight="600">↑ my thesis: what goes into context, and when</text>
       </svg>
     </figure>
   </div>
 
   <!-- WORK -->
-  <section id="work" aria-labelledby="work-h">
+  <section id="work" class="band" aria-labelledby="work-h">
     <p class="kicker">Work</p>
     <h2 id="work-h">Where I've built things</h2>
     <p class="sub">Six years of shipping AI into real products, most recently as the person who designs the agents, the evaluations that keep them honest, and the guardrails around them.</p>
@@ -372,30 +431,24 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font:400 13px/1.6 va
     <p class="sub">Small, sharp tools, mostly for people who build with LLMs. Each one started as an annoyance in my own work.</p>
 
     <div class="grid">
-      <article class="card">
-        <figure class="board" aria-label="Diagram: a plain-English question goes through intent, schema, SQL, a read-only check and execution, retrying on errors, and comes out as a table and chart">
+      <article class="proj">
+        <figure class="fig" aria-label="Diagram: a plain-English question goes through intent, schema, SQL, validation and execution, retrying on errors, and comes out as a table and chart">
           <svg viewBox="0 0 520 210" aria-hidden="true">
-            <text class="hand f-h" x="24" y="40" font-size="23">"top 5 suppliers this quarter?"</text>
-            <g class="rough">
-              <path class="s-h" d="M60 50 V84"/><path class="s-h" d="M54 77 L60 85 L66 77"/>
-              <path class="s-chalk" d="M30 90 H90 A10 10 0 0 1 100 100 V120 A10 10 0 0 1 90 130 H30 A10 10 0 0 1 20 120 V100 A10 10 0 0 1 30 90 Z"/>
-              <path class="s-chalk" d="M130 90 H190 A10 10 0 0 1 200 100 V120 A10 10 0 0 1 190 130 H130 A10 10 0 0 1 120 120 V100 A10 10 0 0 1 130 90 Z"/>
-              <path class="s-m" d="M230 90 H290 A10 10 0 0 1 300 100 V120 A10 10 0 0 1 290 130 H230 A10 10 0 0 1 220 120 V100 A10 10 0 0 1 230 90 Z"/>
-              <path class="s-chalk" d="M330 90 H390 A10 10 0 0 1 400 100 V120 A10 10 0 0 1 390 130 H330 A10 10 0 0 1 320 120 V100 A10 10 0 0 1 330 90 Z"/>
-              <path class="s-chalk" d="M430 90 H490 A10 10 0 0 1 500 100 V120 A10 10 0 0 1 490 130 H430 A10 10 0 0 1 420 120 V100 A10 10 0 0 1 430 90 Z"/>
-              <path class="s-dim" d="M102 110 H117"/><path class="s-dim" d="M202 110 H217"/><path class="s-dim" d="M302 110 H317"/><path class="s-dim" d="M402 110 H417"/>
-              <path class="s-m" d="M360 86 C360 56 260 56 260 86"/><path class="s-m" d="M254 79 L260 87 L266 79"/>
-              <path class="s-m" d="M460 134 V160"/><path class="s-m" d="M454 153 L460 161 L466 153"/>
+            <text class="f-h" x="24" y="40" font-size="15" font-weight="600">"top 5 suppliers this quarter?"</text>
+            <path class="s-h" d="M60 50 V84"/><path class="s-h" d="M54 77 L60 85 L66 77"/>
+            <path class="s-ink" d="M30 90 H90 A10 10 0 0 1 100 100 V120 A10 10 0 0 1 90 130 H30 A10 10 0 0 1 20 120 V100 A10 10 0 0 1 30 90 Z"/>
+            <path class="s-ink" d="M130 90 H190 A10 10 0 0 1 200 100 V120 A10 10 0 0 1 190 130 H130 A10 10 0 0 1 120 120 V100 A10 10 0 0 1 130 90 Z"/>
+            <path class="s-m" d="M230 90 H290 A10 10 0 0 1 300 100 V120 A10 10 0 0 1 290 130 H230 A10 10 0 0 1 220 120 V100 A10 10 0 0 1 230 90 Z"/>
+            <path class="s-ink" d="M330 90 H390 A10 10 0 0 1 400 100 V120 A10 10 0 0 1 390 130 H330 A10 10 0 0 1 320 120 V100 A10 10 0 0 1 330 90 Z"/>
+            <path class="s-ink" d="M430 90 H490 A10 10 0 0 1 500 100 V120 A10 10 0 0 1 490 130 H430 A10 10 0 0 1 420 120 V100 A10 10 0 0 1 430 90 Z"/>
+            <path class="s-dim" d="M102 110 H117"/><path class="s-dim" d="M202 110 H217"/><path class="s-dim" d="M302 110 H317"/><path class="s-dim" d="M402 110 H417"/>
+            <path class="s-m" d="M360 86 C360 56 260 56 260 86"/><path class="s-m" d="M254 79 L260 87 L266 79"/>
+            <path class="s-m" d="M460 134 V160"/><path class="s-m" d="M454 153 L460 161 L466 153"/>
+            <g font-size="13" text-anchor="middle">
+              <text class="f-ink" x="60" y="115">intent</text><text class="f-ink" x="160" y="115">schema</text><text class="f-m" x="260" y="115">SQL</text><text class="f-ink" x="360" y="115">validate</text><text class="f-ink" x="460" y="115">run</text>
             </g>
-            <g font-size="12.5" text-anchor="middle">
-              <text class="f-chalk" x="60" y="115">intent</text>
-              <text class="f-chalk" x="160" y="115">schema</text>
-              <text class="f-m" x="260" y="115">SQL</text>
-              <text class="f-chalk" x="360" y="115">validate</text>
-              <text class="f-chalk" x="460" y="115">run</text>
-            </g>
-            <text class="hand f-m" x="310" y="56" text-anchor="middle" font-size="20">fix &amp; retry</text>
-            <text class="f-m" x="500" y="186" text-anchor="end" font-size="12.5">table + chart + summary</text>
+            <text class="f-m" x="310" y="56" text-anchor="middle" font-size="13">fix &amp; retry</text>
+            <text class="f-m" x="500" y="186" text-anchor="end" font-size="13">table + chart + summary</text>
           </svg>
         </figure>
         <p class="meta">Python library · on PyPI</p>
@@ -405,15 +458,15 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font:400 13px/1.6 va
         <div class="links"><a href="https://github.com/BalaMithran/nl2bi" target="_blank" rel="noopener">GitHub ↗</a><a href="https://pypi.org/project/nl2bi/" target="_blank" rel="noopener">pip install nl2bi ↗</a></div>
       </article>
 
-      <article class="card">
-        <figure class="board" aria-label="Terminal showing ccwatch's live view of two jobs with elapsed time, time since last output and CPU, plus a stall warning posted in the chat">
-<div class="term" aria-hidden="true"><span class="p">&gt;</span> <span class="c">llm_exps: python3 -c "..."</span>
-  <span class="d">time</span> <span class="c" data-t="17">00:17</span> <span class="d">| last output</span> <span class="c">1s ago</span> <span class="d">| cpu</span> <span class="c">0%</span>
-  <span class="c">epoch 2/16</span>    <span class="m">60%|━━━━━      |</span> <span class="c">loss 2.156</span>
+      <article class="proj">
+        <figure class="fig" aria-label="Terminal showing ccwatch's live view of two jobs with elapsed time, time since last output and CPU, plus a stall warning posted in the chat">
+<div class="term card" aria-hidden="true"><span class="p">&gt;</span> llm_exps: python3 -c "..."
+  <span class="d">time</span> <span data-t="17">00:17</span> <span class="d">| last output</span> 1s ago <span class="d">| cpu</span> 0%
+  epoch 2/16    <span class="m">60%|━━━━━      |</span> loss 2.156
 
-<span class="p">&gt;</span> <span class="c">llm_exps: python3 -c "..."</span>
-  <span class="d">time</span> <span class="c" data-t="51">00:51</span> <span class="d">| last output</span> <span class="h" data-ago="51">51s ago</span> <span class="d">| cpu</span> <span class="c">100%</span>
-  <span class="c">Building wheel for demo-ext: started</span>
+<span class="p">&gt;</span> llm_exps: python3 -c "..."
+  <span class="d">time</span> <span data-t="51">00:51</span> <span class="d">| last output</span> <span class="h" data-ago="51">51s ago</span> <span class="d">| cpu</span> 100%
+  Building wheel for demo-ext: started
 
 <span class="stall"><span class="d">in the chat:</span>
 <span class="h">stalled: no output for 1m · cpu 100%</span></span></div>
@@ -425,11 +478,11 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font:400 13px/1.6 va
         <div class="links"><a href="https://github.com/BalaMithran/ccwatch" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
 
-      <article class="card">
-        <figure class="board" aria-label="Before and after: a plain answer that names files, and the same answer where every file name is a link to the exact line">
+      <article class="proj">
+        <figure class="fig" aria-label="Before and after: a plain answer that names files, and the same answer where every file name is a link to the exact line">
           <div class="ba" aria-hidden="true">
-            <div><p class="lbl">BEFORE</p><p class="say">Level is read in <code>cited-code-activate.sh</code>, switching happens in <code>cited-code-tracker.sh</code>.</p></div>
-            <div><p class="lbl" style="color:var(--machine)">WITH CITED-CODE</p><p class="say">Level is read in <span class="lnk">cited-code-activate.sh#L7</span>, switching happens in <span class="lnk">cited-code-tracker.sh</span>.</p></div>
+            <div><p class="lbl">BEFORE</p><p class="say card">Level is read in <code>cited-code-activate.sh</code>, switching happens in <code>cited-code-tracker.sh</code>.</p></div>
+            <div><p class="lbl" style="color:var(--green)">WITH CITED-CODE</p><p class="say card">Level is read in <span class="lnk">cited-code-activate.sh#L7</span>, switching happens in <span class="lnk">cited-code-tracker.sh</span>.</p></div>
           </div>
         </figure>
         <p class="meta">Claude Code plugin</p>
@@ -439,22 +492,20 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font:400 13px/1.6 va
         <div class="links"><a href="https://github.com/BalaMithran/cited-code" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
 
-      <article class="card">
-        <figure class="board" aria-label="Diagram: OpenCode sends requests to CodeRouter, which routes simple edits to a cheap model, hard problems to a strong model, and anything touching secrets to a local model">
+      <article class="proj">
+        <figure class="fig" aria-label="Diagram: OpenCode sends requests to CodeRouter, which routes simple edits to a cheap model, hard problems to a strong model, and anything touching secrets to a local model">
           <svg viewBox="0 0 520 260" aria-hidden="true">
-            <g class="rough">
-              <path class="s-chalk" d="M36 108 H120 A10 10 0 0 1 130 118 V142 A10 10 0 0 1 120 152 H36 A10 10 0 0 1 26 142 V118 A10 10 0 0 1 36 108 Z"/>
-              <path class="s-m" style="stroke-width:2.6" d="M190 96 H262 A16 16 0 0 1 278 112 V148 A16 16 0 0 1 262 164 H190 A16 16 0 0 1 174 148 V112 A16 16 0 0 1 190 96 Z"/>
-              <path class="s-dim" d="M132 130 H168"/><path class="s-dim" d="M161 124 L169 130 L161 136"/>
-              <path class="s-m" d="M280 118 C320 118 320 56 356 56"/><path class="s-m" d="M280 130 H356"/><path class="s-h" d="M280 142 C320 142 320 204 356 204"/>
-            </g>
+            <path class="s-ink" d="M36 108 H120 A10 10 0 0 1 130 118 V142 A10 10 0 0 1 120 152 H36 A10 10 0 0 1 26 142 V118 A10 10 0 0 1 36 108 Z"/>
+            <path class="s-m" style="stroke-width:2.2" d="M190 96 H262 A16 16 0 0 1 278 112 V148 A16 16 0 0 1 262 164 H190 A16 16 0 0 1 174 148 V112 A16 16 0 0 1 190 96 Z"/>
+            <path class="s-dim" d="M132 130 H168"/><path class="s-dim" d="M161 124 L169 130 L161 136"/>
+            <path class="s-m" d="M280 118 C320 118 320 56 356 56"/><path class="s-m" d="M280 130 H356"/><path class="s-h" d="M280 142 C320 142 320 204 356 204"/>
             <circle class="f-m" cx="265" cy="108" r="4"/>
-            <text class="f-chalk" x="78" y="135" text-anchor="middle" font-size="13">OpenCode</text>
-            <text class="f-m" x="226" y="128" text-anchor="middle" font-size="13">Code</text>
-            <text class="f-m" x="226" y="145" text-anchor="middle" font-size="13">Router</text>
-            <text class="f-chalk" x="366" y="52" font-size="13">gpt-4.1-mini</text><text class="hand f-dim" x="366" y="74" font-size="19">simple edits</text>
-            <text class="f-chalk" x="366" y="126" font-size="13">gpt-4.1</text><text class="hand f-dim" x="366" y="148" font-size="19">hard problems</text>
-            <text class="f-h" x="366" y="200" font-size="13">llama3.1:8b, local</text><text class="hand f-h" x="366" y="222" font-size="19">secrets &amp; auth code</text>
+            <text class="f-ink" x="78" y="135" text-anchor="middle" font-size="13.5">OpenCode</text>
+            <text class="f-m" x="226" y="127" text-anchor="middle" font-size="13.5">Code</text>
+            <text class="f-m" x="226" y="144" text-anchor="middle" font-size="13.5">Router</text>
+            <text class="f-ink" x="366" y="52" font-size="13.5">gpt-4.1-mini</text><text class="f-dim" x="366" y="71" font-size="12.5">simple edits</text>
+            <text class="f-ink" x="366" y="126" font-size="13.5">gpt-4.1</text><text class="f-dim" x="366" y="145" font-size="12.5">hard problems</text>
+            <text class="f-h" x="366" y="200" font-size="13.5">llama3.1:8b, local</text><text class="f-dim" x="366" y="219" font-size="12.5">secrets &amp; auth code</text>
           </svg>
         </figure>
         <p class="meta">OpenAI-compatible gateway · Docker</p>
@@ -464,15 +515,15 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font:400 13px/1.6 va
         <div class="links"><a href="https://github.com/BalaMithran/codeRouter" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
 
-      <article class="card">
-        <figure class="board" aria-label="Chart: the right tool is in the top five candidates 100% of the time with 50 tools, and 96.9% with 500 or 5,000 tools">
-          <div class="boardpad bars" aria-hidden="true">
+      <article class="proj">
+        <figure class="fig" aria-label="Chart: the right tool is in the top five candidates 100% of the time with 50 tools, and 96.9% with 500 or 5,000 tools">
+          <div class="figpad" aria-hidden="true"><div class="bars card">
             <h4>RIGHT TOOL IN THE TOP 5 (recall@5)</h4>
             <div class="b"><span>50 tools</span><i style="--v:100"></i><b>1.000</b></div>
             <div class="b"><span>500 tools</span><i style="--v:96.9"></i><b>0.969</b></div>
             <div class="b m"><span>5,000 tools</span><i style="--v:96.9"></i><b>0.969</b></div>
             <p class="cap">Lookalike decoy tools on purpose. Flat from 500 to 5,000: the planner never sees the catalog.</p>
-          </div>
+          </div></div>
         </figure>
         <p class="meta">FastAPI · LangGraph · pgvector · Redis</p>
         <h3>Tool selection at scale</h3>
@@ -481,160 +532,154 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font:400 13px/1.6 va
         <div class="links"><a href="https://github.com/BalaMithran/scalable-tool-selection-strategy" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
 
-      <article class="card">
-        <figure class="board" aria-label="Diagram: a question is rewritten, then dense and BM25 retrieval run in parallel, are merged with RRF and re-ranked before the answer; every layer can be switched off">
+      <article class="proj">
+        <figure class="fig" aria-label="Diagram: a question is rewritten, then dense and BM25 retrieval run in parallel, are merged with RRF and re-ranked before the answer; every layer can be switched off">
           <svg viewBox="0 0 520 260" aria-hidden="true">
-            <text class="hand f-h" x="14" y="128" font-size="24">ask</text>
-            <g class="rough">
-              <path class="s-h" d="M52 120 H76"/><path class="s-h" d="M69 114 L77 120 L69 126"/>
-              <path class="s-chalk" d="M82 96 H192 V144 H82 Z"/>
-              <path class="s-dim" d="M192 110 L214 92"/><path class="s-dim" d="M192 130 L214 148"/>
-              <path class="s-chalk" d="M214 70 H296 V110 H214 Z"/><path class="s-chalk" d="M214 130 H296 V170 H214 Z"/>
-              <path class="s-dim" d="M296 90 L318 112"/><path class="s-dim" d="M296 150 L318 128"/>
-              <path class="s-chalk" d="M318 100 H368 V140 H318 Z"/>
-              <path class="s-dim" d="M368 120 H386"/>
-              <path class="s-m" style="stroke-width:2.6" d="M386 100 H456 V140 H386 Z"/>
-              <path class="s-m" d="M456 120 H500"/><path class="s-m" d="M493 114 L501 120 L493 126"/>
+            <text class="f-h" x="16" y="125" font-size="15" font-weight="600">ask</text>
+            <path class="s-h" d="M50 120 H76"/><path class="s-h" d="M69 114 L77 120 L69 126"/>
+            <path class="s-ink" d="M90 96 H184 A8 8 0 0 1 192 104 V136 A8 8 0 0 1 184 144 H90 A8 8 0 0 1 82 136 V104 A8 8 0 0 1 90 96 Z"/>
+            <path class="s-dim" d="M192 110 L214 92"/><path class="s-dim" d="M192 130 L214 148"/>
+            <path class="s-ink" d="M222 70 H288 A8 8 0 0 1 296 78 V102 A8 8 0 0 1 288 110 H222 A8 8 0 0 1 214 102 V78 A8 8 0 0 1 222 70 Z"/>
+            <path class="s-ink" d="M222 130 H288 A8 8 0 0 1 296 138 V162 A8 8 0 0 1 288 170 H222 A8 8 0 0 1 214 162 V138 A8 8 0 0 1 222 130 Z"/>
+            <path class="s-dim" d="M296 90 L318 112"/><path class="s-dim" d="M296 150 L318 128"/>
+            <path class="s-ink" d="M326 100 H360 A8 8 0 0 1 368 108 V132 A8 8 0 0 1 360 140 H326 A8 8 0 0 1 318 132 V108 A8 8 0 0 1 326 100 Z"/>
+            <path class="s-dim" d="M368 120 H386"/>
+            <path class="s-m" style="stroke-width:2.2" d="M394 100 H448 A8 8 0 0 1 456 108 V132 A8 8 0 0 1 448 140 H394 A8 8 0 0 1 386 132 V108 A8 8 0 0 1 394 100 Z"/>
+            <path class="s-m" d="M456 120 H500"/><path class="s-m" d="M493 114 L501 120 L493 126"/>
+            <g font-size="12" text-anchor="middle">
+              <text class="f-ink" x="137" y="117">rewrite</text><text class="f-dim" x="137" y="133" font-size="11">HyDE · expand</text>
+              <text class="f-ink" x="255" y="94">dense</text><text class="f-ink" x="255" y="154">BM25</text>
+              <text class="f-ink" x="343" y="124">RRF</text><text class="f-m" x="421" y="124">rerank</text>
             </g>
-            <g font-size="11.5" text-anchor="middle">
-              <text class="f-chalk" x="137" y="116">rewrite</text><text class="f-dim" x="137" y="133">HyDE · expand</text>
-              <text class="f-chalk" x="255" y="94">dense</text><text class="f-dim" x="255" y="154">BM25</text>
-              <text class="f-chalk" x="343" y="124">RRF</text><text class="f-m" x="421" y="124">rerank</text>
-            </g>
-            <text class="hand f-m" x="462" y="104" font-size="19">answer</text>
-            <text class="hand f-h" x="24" y="214" font-size="24">every layer has an off switch</text>
-            <text class="hand f-dim" x="24" y="242" font-size="20">and RAGAS scores what each one adds</text>
+            <text class="f-m" x="466" y="106" font-size="13">answer</text>
+            <text class="f-h" x="24" y="214" font-size="15" font-weight="600">every layer has an off switch</text>
+            <text class="f-dim" x="24" y="238" font-size="13">and RAGAS scores what each one adds</text>
           </svg>
         </figure>
         <p class="meta">Notebook · FAISS · BM25 · Claude API · RAGAS</p>
         <h3>The Over-Engineered RAG</h3>
         <p class="tagline">Every retrieval trick in one pipeline, each with an off switch.</p>
         <p>A runnable version of the architecture from my blog post: query rewriting, HyDE and expansion, hybrid FAISS + BM25 retrieval merged with RRF, cross-encoder re-ranking, and context ordered against the lost-in-the-middle effect. Every layer can be turned off, and RAGAS measures what each one adds.</p>
-        <div class="links"><a href="https://github.com/BalaMithran/RAG-architecture" target="_blank" rel="noopener">Notebook ↗</a><a href="https://medium.com/@mithranbala123/the-over-engineered-rag-architecture-d3ee5882441c" target="_blank" rel="noopener">Article ↗</a></div>
+        <div class="links"><a href="https://github.com/BalaMithran/RAG-architecture" target="_blank" rel="noopener">Notebook ↗</a><a href="#rag">Read the article →</a></div>
       </article>
     </div>
   </section>
 
-  <!-- RESEARCH -->
-  <section id="research" aria-labelledby="res-h">
-    <p class="kicker">Research</p>
-    <h2 id="res-h">Questions I've tested</h2>
-    <p class="sub">I like questions with a number at the end. Sometimes the number says no, and that's worth writing down too.</p>
+  <!-- BLOG -->
+  <section id="blog" class="band" aria-labelledby="blog-h">
+    <p class="kicker">Blog</p>
+    <h2 id="blog-h">Questions I've tested</h2>
+    <p class="sub">I like questions with a number at the end. Sometimes the number says no, and that's worth writing down too. Every post opens right here.</p>
 
-    <article class="feature">
-      <div>
-        <p class="meta">IIT Madras · M.Tech thesis · in progress</p>
-        <h3>Kana: a memory harness for LLM agents <span class="note">my thesis!</span></h3>
-        <p class="quote">Storage is cheap; context is not.</p>
-        <p>Wrap your model client once, and Kana decides what goes into the context on every call. It records everything the agent does, keeps each experience at several levels of detail (from a one-line gist down to the raw trace), and digs deeper only when the agent gets stuck. A small model makes those calls from the side, so the main model spends no tokens managing memory.</p>
-        <p>Offline, Kana "dreams": it reads finished attempts, works out what went wrong and why, and rewrites a skill for each kind of task. The goal is memory that gets cheaper with experience while accuracy holds.</p>
-        <p class="meta" style="margin-top:16px">Thesis: Adaptive Memory Architectures for Autonomous LLM Agents · code is private for now</p>
+    <a class="post lead" href="#kana">
+      <div class="txt">
+        <p class="meta">Research · M.Tech thesis · 4 min read</p>
+        <h3>Can an agent learn from its own mistakes while it sleeps?</h3>
+        <p class="pull">Storage is cheap; context is not.</p>
+        <p class="dek">Kana is a memory harness for LLM agents. Its first result was a flat no. The fix came from reading the agent's failures more carefully than the agent did.</p>
+        <span class="more">Read the post →</span>
       </div>
-      <figure class="board" aria-label="Chart: success on 100 held-out ALFWorld games. No memory 47%, Kana with its first dreaming design 50%, Kana with current dreaming 59%, a hand-written rule 60%">
-        <div class="bars" aria-hidden="true">
+      <figure class="fig" aria-label="Chart: success on 100 held-out ALFWorld put-two games. No memory 47%, Kana with its first dreaming design 50%, Kana with current dreaming 59%, a hand-written rule 60%">
+        <div class="bars card" aria-hidden="true">
           <h4>SUCCESS ON 100 HELD-OUT ALFWORLD GAMES</h4>
           <div class="b"><span>no memory</span><i style="--v:47"></i><b>47%</b></div>
           <div class="b"><span>Kana, first dreams</span><i style="--v:50"></i><b>50%</b></div>
           <div class="b m"><span>Kana, now</span><i style="--v:59"></i><b>59%</b></div>
           <div class="b h"><span>hand-written rule</span><i style="--v:60"></i><b>60%</b></div>
-          <p class="cap">Kana's dreams now learn the same lesson as the hand-written rule, and use the fewest uncached tokens of any setup. Early result: not yet statistically significant (p ≈ 0.07).</p>
+          <p class="cap">"Put two things somewhere" tasks. Early result: not yet statistically significant (p ≈ 0.07).</p>
         </div>
       </figure>
-    </article>
+    </a>
 
     <div class="grid">
-      <article class="card">
-        <figure class="board" aria-label="The hypothesis that confident tokens use one expert is crossed out; in reality the router chose two experts for 92.5% of tokens">
-          <div class="boardpad bars" aria-hidden="true">
-            <p style="font:600 22px/1.2 var(--hand);color:var(--human)"><s style="text-decoration-color:var(--reject);text-decoration-thickness:2px">confident token → 1 expert</s> <span style="color:var(--reject)">✗</span></p>
-            <h4 style="margin-top:8px">EXPERTS THE ADAPTIVE ROUTER PICKED</h4>
+      <a class="post" href="#moe">
+        <figure class="fig" aria-label="The hypothesis that confident tokens use one expert is crossed out; in reality the router chose two experts for 92.5% of tokens">
+          <div class="figpad" aria-hidden="true"><div class="bars card">
+            <p class="quoteline"><s>confident token → 1 expert</s> <span class="no">✗</span></p>
+            <h4 style="margin-top:6px">EXPERTS THE ADAPTIVE ROUTER PICKED</h4>
             <div class="b m"><span>k = 2</span><i style="--v:92.5"></i><b>92.5%</b></div>
             <div class="b"><span>k = 1</span><i style="--v:7.5"></i><b>7.5%</b></div>
-            <p class="cap">Fixed top-1 beat every MoE variant at half the compute, as the analysis predicted before training.</p>
-          </div>
+          </div></div>
         </figure>
-        <p class="meta">PyTorch · from scratch · IIT Madras</p>
-        <h3>Adaptive-k routing in sparse MoE</h3>
-        <p class="tagline">Can router entropy tell how many experts a token needs?</p>
-        <p>I built a 4.93M-parameter Mixture-of-Experts Transformer from scratch to test entropy-based expert routing on WikiText-2. The hypothesis didn't hold, and the write-up explains exactly why.</p>
-        <div class="links"><a href="https://github.com/BalaMithran/adaptive-k-moe-transformer" target="_blank" rel="noopener">GitHub ↗</a></div>
-      </article>
+        <div class="txt">
+          <p class="meta">Research · PyTorch, from scratch · 3 min read</p>
+          <h3>Can router entropy tell how many experts a token needs?</h3>
+          <p class="dek">I built a Mixture-of-Experts Transformer to find out. The answer was no, and I had predicted why before training started.</p>
+          <span class="more">Read the post →</span>
+        </div>
+      </a>
 
-      <article class="card">
-        <figure class="board" aria-label="A question full of typos still gets the right answer; accuracy is 96.5% clean, 97.3% with typos in 20% of words, and 95.0% with real-word swaps, all from not and now">
-          <div class="boardpad bars" aria-hidden="true">
-            <p style="font:600 22px/1.2 var(--hand);color:var(--human)">"hw mnay apples are lfet?" <span style="color:var(--machine)">→ 7 ✓</span></p>
-            <h4 style="margin-top:8px">GPT-4.1 ACCURACY, 400 QUESTIONS</h4>
+      <a class="post" href="#typos">
+        <figure class="fig" aria-label="A question full of typos still gets the right answer; GPT-4.1 accuracy is 96.5% clean, 97.3% with typos in 20% of words, and 95.0% with real-word swaps">
+          <div class="figpad" aria-hidden="true"><div class="bars card">
+            <p class="quoteline">"…how old wikl her broher be in 3 yeears?" <span class="ok">→ 21 ✓</span></p>
+            <h4 style="margin-top:6px">GPT-4.1 ACCURACY, 400 QUESTIONS</h4>
             <div class="b"><span>clean</span><i style="--v:96.5"></i><b>96.5%</b></div>
             <div class="b m"><span>20% words typo'd</span><i style="--v:97.3"></i><b>97.3%</b></div>
             <div class="b h"><span>real-word swaps</span><i style="--v:95"></i><b>95.0%</b></div>
-            <p class="cap">The whole drop came from one swap: not ↔ now. About one extra input token per typo. Example question is illustrative.</p>
-          </div>
+          </div></div>
         </figure>
-        <p class="meta">Experiment · 4,000 graded answers</p>
-        <h3>Do typos make LLMs worse?</h3>
-        <p class="tagline">Mostly no. One tiny word swap is the exception.</p>
-        <p>I sent 400 GSM8K and ARC questions to gpt-4.1 and gpt-4.1-mini in five versions each. Even with typos in 20% of the words, there was no detectable accuracy drop, and the data rule out drops bigger than about 2 points. The only measurable damage came from swapping "not" and "now", which flips what a question means.</p>
-      </article>
+        <div class="txt">
+          <p class="meta">Experiment · 4,000 graded answers · 4 min read</p>
+          <h3>Do typos make LLMs worse?</h3>
+          <p class="dek">Mostly no. Typos cost about one token each and no accuracy. One tiny word swap is the exception, because it changes the question.</p>
+          <span class="more">Read the post →</span>
+        </div>
+      </a>
     </div>
+
+    <h3 class="subhead">More writing, first published on Medium</h3>
+    <ul class="mlist">
+      <li><a href="#rag"><span class="t">The Over-Engineered RAG Architecture</span><span class="s">Everyone's first RAG looks the same. This is the one I'd build today, layer by layer, and what breaks without each layer.</span><span class="d">May 2026 · 7 min</span></a></li>
+      <li><a href="#ensemble"><span class="t">Why ensemble?</span><span class="s">How bagging, random forests and boosting each force their trees to disagree, and why that is the whole trick.</span><span class="d">Apr 2026 · 3 min</span></a></li>
+      <li><a href="#fuzzy"><span class="t">Fuzzy Matching in Python: Finding the "Almost Right" Match</span><span class="s">Your API expects "USA" and the user sends "US". Making a program a little more forgiving, step by step.</span><span class="d">Oct 2025 · 4 min</span></a></li>
+      <li><a href="#summarisation"><span class="t">Understanding Text Summarisation</span><span class="s">Extractive, abstractive and hybrid summarisation, with code for each and when to pick which.</span><span class="d">Jan 2025 · 3 min</span></a></li>
+      <li><a href="#structured"><span class="t">Structured LLM Responses: An Overview</span><span class="s">Few-shot prompts, function calling and fine-tuning: ways to get clean, parseable output from an LLM.</span><span class="d">Nov 2024 · 4 min</span></a></li>
+    </ul>
+    <div class="links"><a href="https://medium.com/@mithranbala123" target="_blank" rel="noopener">All posts on Medium ↗</a></div>
   </section>
 
   <!-- MAKING -->
   <section id="making" aria-labelledby="mk-h">
     <p class="kicker">Making</p>
-    <h2 id="mk-h">Explaining, teaching, playing</h2>
-    <p class="sub">I write, animate and narrate chalkboard explainers in code, and sometimes build things just because they're fun.</p>
+    <h2 id="mk-h">Explaining and playing</h2>
+    <p class="sub">I write, animate and narrate explainer videos in code, and sometimes build things just because they're fun.</p>
 
-    <div class="grid">
-      <article class="card vid">
-        <figure class="board"><video src="assets/clip-ai.mp4" poster="assets/clip-ai.jpg" muted loop playsinline preload="metadata" aria-label="Clip: a neural network drawn in chalk inside a green box, recognising a cat"></video></figure>
+    <div class="grid3">
+      <article class="proj vid">
+        <figure class="fig"><video src="assets/clip-ai.mp4" poster="assets/clip-ai.jpg" muted loop playsinline preload="metadata" aria-label="Clip: a neural network drawn in chalk inside a green box, recognising a cat"></video></figure>
         <p class="meta">YouTube · 3:16</p>
         <h3>AI, ML, deep learning and GenAI on one chalkboard</h3>
         <p>One running example (is it a cat?) carries you from hand-written rules to machine learning, deep learning and generative AI.</p>
       </article>
-      <article class="card vid">
-        <figure class="board"><video src="assets/clip-gpt.mp4" poster="assets/clip-gpt.jpg" muted loop playsinline preload="metadata" aria-label="Clip: the model picks the next word of 'Once upon a time' from real probabilities"></video></figure>
+      <article class="proj vid">
+        <figure class="fig"><video src="assets/clip-gpt.mp4" poster="assets/clip-gpt.jpg" muted loop playsinline preload="metadata" aria-label="Clip: the model picks the next word of 'Once upon a time' from real probabilities"></video></figure>
         <p class="meta">YouTube · 2:38</p>
         <h3>How ChatGPT writes, one word at a time</h3>
         <p>Next-word prediction told through a fairy tale, using real odds from a small open model (Qwen3-0.6B).</p>
       </article>
-
-      <article class="card">
-        <figure class="board shot"><img src="assets/medguess.jpg" alt="medGuess home page: Name the diagnosis in six guesses, with an example case" loading="lazy" width="800" height="494"></figure>
+      <article class="proj">
+        <figure class="fig shot"><img src="assets/medguess.jpg" alt="medGuess home page: Name the diagnosis in six guesses, with an example case" loading="lazy" width="800" height="494"></figure>
         <p class="meta">Web game · single HTML file</p>
         <h3>medGuess</h3>
-        <p class="tagline">Name the diagnosis in six guesses.</p>
-        <p>A daily medical puzzle with 180 cases. Every wrong guess opens the next clue, from history and examination to labs and imaging.</p>
+        <p>A daily medical puzzle with 180 cases: name the diagnosis in six guesses. Every wrong guess opens the next clue, from history to labs and imaging.</p>
         <div class="links"><a href="https://balamithran.github.io/medguess/" target="_blank" rel="noopener">Play today's case ↗</a><a href="https://github.com/BalaMithran/medguess" target="_blank" rel="noopener">GitHub ↗</a></div>
-      </article>
-
-      <article class="card">
-        <p class="meta">Medium</p>
-        <h3 style="margin-bottom:16px">Writing</h3>
-        <ul class="writing">
-          <li><a href="https://medium.com/@mithranbala123/the-over-engineered-rag-architecture-d3ee5882441c" target="_blank" rel="noopener"><span class="t">The Over-Engineered RAG Architecture</span><span class="d">May 2026</span></a></li>
-          <li><a href="https://medium.com/@mithranbala123/why-ensemble-84b8a83990e5" target="_blank" rel="noopener"><span class="t">Why ensemble?</span><span class="d">Apr 2026</span></a></li>
-          <li><a href="https://medium.com/@mithranbala123/fuzzy-matching-in-python-finding-the-almost-right-match-8fc627a5255d" target="_blank" rel="noopener"><span class="t">Fuzzy Matching in Python: Finding the "Almost Right" Match</span><span class="d">Oct 2025</span></a></li>
-          <li><a href="https://medium.com/@mithranbala123/understanding-text-summarisation-c37ef5aed575" target="_blank" rel="noopener"><span class="t">Understanding Text Summarisation</span><span class="d">Jan 2025</span></a></li>
-          <li><a href="https://medium.com/@mithranbala123/structured-llm-responses-an-overview-b120f78df555" target="_blank" rel="noopener"><span class="t">Structured LLM Responses: An Overview</span><span class="d">Nov 2024</span></a></li>
-        </ul>
-        <div class="links"><a href="https://medium.com/@mithranbala123" target="_blank" rel="noopener">All posts ↗</a></div>
       </article>
     </div>
   </section>
 
   <!-- TOOLBOX + CREDENTIALS -->
-  <section aria-labelledby="tb-h">
+  <section class="band" aria-labelledby="tb-h">
     <p class="kicker">Toolbox</p>
     <h2 id="tb-h">What I work with</h2>
-    <div class="two" style="margin-top:36px">
-      <dl class="tools">
+    <div class="two">
+      <dl class="tools panel">
         <div><dt>Agents</dt><dd>Amazon Bedrock AgentCore, Claude API, LangGraph, LangChain, CrewAI, MCP, Claude Code plugins, Agent Skills, sub-agents, human-in-the-loop, context engineering</dd></div>
         <div><dt>RAG &amp; evals</dt><dd>RAG pipelines, hybrid retrieval, reranking, pgvector, ChromaDB, FAISS, RAGAS, LLM-as-judge, LangSmith, OpenTelemetry, guardrails</dd></div>
         <div><dt>Training &amp; inference</dt><dd>PyTorch, Hugging Face Transformers, PEFT (LoRA / QLoRA), SFT, custom NER, quantization, XGBoost, SHAP, model routing, inference cost optimization</dd></div>
         <div><dt>Cloud &amp; backend</dt><dd>AWS Bedrock, Lambda, S3, Azure OpenAI, Azure AI Document Intelligence, Docker, Kubernetes, Python, FastAPI, Django, PostgreSQL, Redis, Celery</dd></div>
       </dl>
-      <ul class="creds">
+      <ul class="creds panel">
         <li><span class="score">score 901</span><b>Claude Certified Architect – Foundations</b><span>Anthropic, 2026</span></li>
         <li><span class="score">score 885</span><b>Claude Certified Associate – Foundations</b><span>Anthropic, 2026</span></li>
         <li><b>DeepLearning.AI, 8 courses</b><span>Deep Learning and NLP Specializations, Multi-Agent Systems, Agentic RAG</span></li>
@@ -660,10 +705,10 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font:400 13px/1.6 va
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="contact" aria-labelledby="ct-h">
+  <section id="contact" class="contact band" aria-labelledby="ct-h">
     <p class="kicker">Contact</p>
     <h2 id="ct-h">Building agents that need to work? Let's talk.</h2>
-    <p class="sub" style="margin-bottom:0">Open to senior AI engineering roles and interesting agent problems. Happy to talk memory, evals or inference cost.</p>
+    <p class="sub">Open to senior AI engineering roles and interesting agent problems. Happy to talk memory, evals or inference cost.</p>
     <a class="mail" href="mailto:mithranbala123@gmail.com">mithranbala123@gmail.com</a>
     <div class="actions">
       <a class="btn solid" href="assets/MithranBala_Resume.pdf" target="_blank" rel="noopener">Résumé ↓</a>
@@ -678,10 +723,264 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font:400 13px/1.6 va
 
 <div class="wrap"><footer><span>© 2026 Mithran Bala · Chennai, India</span><span>Updated November 2026</span></footer></div>
 
+<dialog class="reader" id="kana" aria-labelledby="kana-t">
+  <div class="rbar"><span class="rbrand">Mithran Bala</span><form method="dialog"><button class="close">Close ✕</button></form></div>
+  <article class="prose">
+    <p class="rmeta">Research · M.Tech thesis · Nov 2026</p>
+    <h1 id="kana-t">Can an agent learn from its own mistakes while it sleeps?</h1>
+    <p class="dek">Notes from my thesis on Kana, a memory harness for LLM agents: what it does, the first result that said no, and the fix that turned it around.</p>
+    <div class="byline"><span><b>Mithran Bala</b>4 min read</span></div>
+
+    <p>Every time an LLM agent starts a task, it starts from zero. It doesn't remember the drawer it searched yesterday, the trick that finally worked, or the mistake it made forty times last week. The obvious fix is to give it memory. The less obvious problem is that memory competes for the one thing an agent can't get more of: room in its context window.</p>
+    <p>My M.Tech thesis at IIT Madras starts from one sentence.</p>
+    <blockquote class="big">Storage is cheap; context is not.</blockquote>
+
+    <h2>What Kana does</h2>
+    <p>Kana is a memory harness. You wrap your model client once, and from then on Kana decides what goes into the context on every call. Your agent loop doesn't change, and the model never spends a token managing its own memory.</p>
+    <ul>
+      <li><strong>It records everything.</strong> Every step, tool call and result is stored. Nothing is ever deleted.</li>
+      <li><strong>It keeps several resolutions.</strong> Each experience is kept from coarse to fine: a skill for that kind of task, facts about the world, a one-line gist of each attempt, and the raw log underneath.</li>
+      <li><strong>It starts with the gist.</strong> When a task begins, the agent sees the skill for that kind of task, not the whole history.</li>
+      <li><strong>It digs when stuck.</strong> A small model watches the agent from the side. When the agent stops making progress, Kana walks down the memory tree and brings back the detail that matters now.</li>
+      <li><strong>It dreams.</strong> Offline, a model reads finished attempts, works out what went wrong and why, and rewrites the skill.</li>
+    </ul>
+    <p>That last step is the interesting one. Can an agent get better at a kind of task just by reflecting on how its attempts went?</p>
+
+    <h2>The test</h2>
+    <p>I used ALFWorld, a text game where an agent does household chores by typing actions like <code>go to drawer 1</code> or <code>move cd 2 to safe 1</code>. I focused on one of the hardest task families, "put two things somewhere": <em>put two CDs in the safe</em>, <em>put two keychains in a drawer</em>. The agent was a small, cheap model (gpt-5.4-nano), and every setup played the same 100 games, none of which its memory had seen before.</p>
+    <p>With no memory at all, the agent won <strong>47%</strong> of them.</p>
+
+    <h2>First result: nothing</h2>
+    <p>After a round of practice games and a dream, Kana scored <strong>50%</strong>. That's a tie. The skill it had written was reasonable but generic: find the first object, put it in place, find the second. Mostly what the agent's examples already showed it.</p>
+    <p>So was memory useless, or was it the wrong memory?</p>
+
+    <h2>A hand-written clue</h2>
+    <p>I read the failed games myself, and a pattern jumped out. The agent would put the first CD in the safe, go looking for the second, and then take the first one back out. It was undoing its own progress.</p>
+    <p>So I pinned one rule by hand, the kind of thing you'd tell a new colleague: <em>"Never take an item back out of its destination."</em> With that rule in memory, the agent won <strong>60%</strong>.</p>
+    <p>That told me two things. Delivery works: the right lesson, shown at the right moment, is worth about ten points. And the bottleneck was the dream. It had seen the same failures I had, and it hadn't learned the lesson.</p>
+
+    <h2>Why the dream missed it</h2>
+    <p>A dream starts by reading each failed attempt and writing down what went wrong. Those readings turned out to be vague: "nothing happened", "repeated failed move", "no effect". Only <strong>15%</strong> of them named the take-back, even though it showed up in <strong>45%</strong> of the failed traces.</p>
+    <p>Two smaller problems made it worse. When I asked the writer to edit a full list of pitfalls, it never removed anything. And when I kept running counts for each pitfall, the early ones built up such a lead that new lessons could never overtake them. The list froze.</p>
+
+    <h2>The fix</h2>
+    <ol>
+      <li><strong>Read failures for damage, not noise.</strong> For each failed attempt, the reader now names the mistake that hurt the goal the most. Undoing progress, or never doing what the goal needs, counts for more than wasted steps.</li>
+      <li><strong>Recount every time.</strong> At every dream, the writer sorts every failure under the mistake behind it, and the most common mistakes become the pitfalls. Nothing stays on the list just because it got there first.</li>
+    </ol>
+    <p>Now <strong>39%</strong> of the readings named the take-back, close to the true 45%. And the dream wrote, on its own: <em>"do not take X back out of Z after placing it."</em></p>
+
+    <h2>The result</h2>
+    <figure class="fig" aria-label="Chart: success on 100 held-out games. No memory 47%, Kana with its first dreams 50%, Kana now 59%, hand-written rule 60%">
+      <div class="bars card" aria-hidden="true">
+        <h4>SUCCESS ON 100 HELD-OUT "PUT TWO THINGS" GAMES</h4>
+        <div class="b"><span>no memory</span><i style="--v:47"></i><b>47%</b></div>
+        <div class="b"><span>Kana, first dreams</span><i style="--v:50"></i><b>50%</b></div>
+        <div class="b m"><span>Kana, now</span><i style="--v:59"></i><b>59%</b></div>
+        <div class="b h"><span>hand-written rule</span><i style="--v:60"></i><b>60%</b></div>
+      </div>
+    </figure>
+    <p>On the same 100 games, Kana with its own dreams won <strong>59%</strong>, level with the hand-written rule. It also sent the fewest uncached tokens of any setup, about 46k per game against 57k with no memory, because the agent wasted fewer steps.</p>
+
+    <h2>What this doesn't show yet</h2>
+    <p>I want to be careful here. The gain over no memory is not yet statistically significant (a paired test gives p ≈ 0.07 over 100 games). It's one task family in one environment. And on a separate set of 17 unseen games, earlier versions of Kana showed no gain at all. The next step is unglamorous: more games, more task types, and the same honest comparison.</p>
+
+    <h2>What I learned</h2>
+    <p>I went in thinking memory was a retrieval problem: find the right memory and show it. That part worked early. The hard part was upstream, turning a pile of failures into one sentence that's actually true. A memory system is only as good as its worst reader.</p>
+
+    <p class="rfoot">The code stays private until the thesis is submitted. If you're working on agent memory, I'd love to compare notes: <a href="mailto:mithranbala123@gmail.com">mithranbala123@gmail.com</a>.</p>
+  </article>
+</dialog>
+
+<dialog class="reader" id="moe" aria-labelledby="moe-t">
+  <div class="rbar"><span class="rbrand">Mithran Bala</span><form method="dialog"><button class="close">Close ✕</button></form></div>
+  <article class="prose">
+    <p class="rmeta">Research · IIT Madras · May 2026</p>
+    <h1 id="moe-t">Can router entropy tell how many experts a token needs?</h1>
+    <p class="dek">I built a Mixture-of-Experts Transformer from scratch to find out. The answer was no, and I had predicted why before training started.</p>
+    <div class="byline"><span><b>Mithran Bala</b>3 min read</span></div>
+
+    <p>A normal Transformer spends the same compute on every token: "the" gets as much work as "photosynthesis". Mixture-of-Experts (MoE) models split the feed-forward layer into several experts and send each token to only a few of them. But they still use a fixed number of experts, <em>k</em>, for every token.</p>
+    <p>So I asked: can <em>k</em> depend on the token?</p>
+
+    <h2>The idea</h2>
+    <p>The router gives each token a probability over the experts. If it's confident (low entropy), maybe the token is easy and one expert is enough. If it's unsure (high entropy), maybe the token is hard and deserves two. A single threshold could save compute on easy tokens and spend it on hard ones.</p>
+
+    <h2>What I built</h2>
+    <p>A 4.93M-parameter decoder-only Transformer, written from scratch in PyTorch:</p>
+    <ul>
+      <li>4 experts per MoE layer, each a small two-layer MLP</li>
+      <li>a router whose normalised entropy decides <em>k</em>: below 0.5, one expert; otherwise two</li>
+      <li>a Switch-style load-balancing loss, so no expert gets starved</li>
+    </ul>
+    <p>I trained four variants on WikiText-2 with identical settings (AdamW, 1,500 steps, CPU only, about 45 minutes each):</p>
+    <table>
+      <thead><tr><th>Model</th><th>Experts per token</th><th class="n">FLOPs / token</th><th class="n">Test perplexity</th></tr></thead>
+      <tbody>
+        <tr class="hi"><td>Dense</td><td>–</td><td class="n">262,144</td><td class="n">3248.56</td></tr>
+        <tr><td>Fixed top-1</td><td>1</td><td class="n">263,168</td><td class="n">3269.25</td></tr>
+        <tr><td>Fixed top-2</td><td>2</td><td class="n">525,312</td><td class="n">3362.03</td></tr>
+        <tr><td>Adaptive-k</td><td>1 or 2</td><td class="n">505,665</td><td class="n">3362.19</td></tr>
+      </tbody>
+    </table>
+
+    <h2>What happened</h2>
+    <p>The adaptive router chose two experts for <strong>92.5%</strong> of tokens. Within the first 250 training steps, the average <em>k</em> climbed to about 1.93 and stayed there. It became fixed top-2 in everything but name, and it scored the same.</p>
+    <figure class="fig" aria-label="Chart: the adaptive router picked two experts for 92.5% of tokens and one expert for 7.5%">
+      <div class="bars card" aria-hidden="true">
+        <h4>EXPERTS THE ADAPTIVE ROUTER PICKED</h4>
+        <div class="b m"><span>k = 2</span><i style="--v:92.5"></i><b>92.5%</b></div>
+        <div class="b"><span>k = 1</span><i style="--v:7.5"></i><b>7.5%</b></div>
+      </div>
+    </figure>
+
+    <h2>Why it failed</h2>
+    <p>Before running anything, I had written down two ways this could fail. Both happened.</p>
+    <ol>
+      <li><strong>Compute collapse.</strong> Nothing in the loss charges for using more experts, so the router never has a reason to pick one. <em>k</em> drifts to the maximum.</li>
+      <li><strong>Entropy isn't difficulty.</strong> The average <em>k</em> was flat, about 1.92, across every token-frequency band. Rare words and stopwords got the same compute.</li>
+    </ol>
+    <p>And one I hadn't predicted:</p>
+    <ol start="3">
+      <li><strong>The second expert is worse.</strong> Two experts were picked about 35% of the time each, the other two only 12 to 18%. So the "extra" expert is often an under-trained one, which may be why fixed top-2 did worse than top-1 despite twice the compute.</li>
+    </ol>
+    <p>At this scale the trade-off runs backwards: more MoE compute gave worse perplexity. The dense model won, and fixed top-1 was the best of the MoE variants at about half their compute.</p>
+
+    <h2>What I'd change</h2>
+    <ul>
+      <li>Add a compute penalty to the loss, so picking one expert is actually rewarded.</li>
+      <li>Test at a scale where experts specialise. At 5M parameters they barely do, so entropy has nothing to read.</li>
+    </ul>
+    <p>A negative result with a clear reason is still a result. And fixed top-1 turned out to be a surprisingly hard baseline to beat: cheap, simple and good.</p>
+
+    <p class="rfoot">The notebook reproduces everything on a CPU in about three hours: <a href="https://github.com/BalaMithran/adaptive-k-moe-transformer" target="_blank" rel="noopener">adaptive-k-moe-transformer on GitHub ↗</a>. Further reading: Shazeer et al., <em>Outrageously Large Neural Networks</em> (2017); Fedus et al., <em>Switch Transformers</em> (2022); Zhou et al., <em>Expert Choice Routing</em> (2022); Raposo et al., <em>Mixture-of-Depths</em> (2024); Graves, <em>Adaptive Computation Time</em> (2016).</p>
+  </article>
+</dialog>
+
+<dialog class="reader" id="typos" aria-labelledby="typos-t">
+  <div class="rbar"><span class="rbrand">Mithran Bala</span><form method="dialog"><button class="close">Close ✕</button></form></div>
+  <article class="prose">
+    <p class="rmeta">Experiment · Nov 2026</p>
+    <h1 id="typos-t">Do typos make LLMs worse?</h1>
+    <p class="dek">I sent 4,000 questions to GPT-4.1, many of them full of typos. Spelling barely mattered. One tiny word swap did.</p>
+    <div class="byline"><span><b>Mithran Bala</b>4 min read</span></div>
+
+    <p>I type fast and fix little, so plenty of my prompts have a typo somewhere. I wanted two numbers: how much does a typo cost in tokens, and does it cost any accuracy?</p>
+
+    <h2>The setup</h2>
+    <p>I took 200 grade-school maths questions (GSM8K) and 200 multiple-choice science questions (ARC-Challenge), and made five versions of each:</p>
+    <table>
+      <thead><tr><th>Version</th><th>What changed</th></tr></thead>
+      <tbody>
+        <tr><td>clean</td><td>nothing</td></tr>
+        <tr><td>light typos</td><td>about 5% of words get one typo</td></tr>
+        <tr><td>heavy typos</td><td>about 20% of words get one typo</td></tr>
+        <tr><td>real-word swaps</td><td>every word from a list of 46 confusable pairs is swapped: than → then, from → form, not → now…</td></tr>
+        <tr><td>some swaps</td><td>each of those words is swapped with 20% probability</td></tr>
+      </tbody>
+    </table>
+    <p>The typos were mechanical: a neighbouring key, a dropped letter, a doubled letter or two letters swapped. Numbers and answer options were never touched. Every version went to gpt-4.1 and gpt-4.1-mini at temperature 0. That's 4,000 graded answers, for about $1.62.</p>
+    <p>Here's a real heavy-typo question from the set:</p>
+    <blockquote>If Ann is 9 yeasr old and her brother is twice her age, how old wikl her broher be in 3 yeears?</blockquote>
+    <p>Both models answered 21, which is correct.</p>
+
+    <h2>A typo costs about one token</h2>
+    <p>A misspelled word usually splits into one extra token. With typos in 20% of the words, questions got about 18% longer in tokens, and the whole prompt about 7.5% longer. On gpt-4.1 the bill barely moved (+1.7%), because the answer, not the question, makes up most of the cost. gpt-4.1-mini wrote slightly longer answers to messy questions, which pushed its bill up about 10%.</p>
+
+    <h2>Accuracy didn't move</h2>
+    <table>
+      <thead><tr><th>Version</th><th class="n">gpt-4.1</th><th class="n">gpt-4.1-mini</th></tr></thead>
+      <tbody>
+        <tr><td>clean</td><td class="n">96.5%</td><td class="n">96.3%</td></tr>
+        <tr><td>light typos</td><td class="n">96.8%</td><td class="n">96.3%</td></tr>
+        <tr><td>heavy typos</td><td class="n">97.3%</td><td class="n">96.0%</td></tr>
+        <tr class="hi"><td>real-word swaps</td><td class="n">95.0%</td><td class="n">94.8%</td></tr>
+        <tr><td>some swaps</td><td class="n">96.8%</td><td class="n">96.0%</td></tr>
+      </tbody>
+    </table>
+    <p>Even with typos in a fifth of the words, neither model showed a detectable drop. gpt-4.1 even scored a little higher, which is noise. The data rule out drops bigger than about two points.</p>
+
+    <h2>Except for one word</h2>
+    <p>Real-word swaps cost about 1.5 points, which still isn't statistically significant on its own (p = 0.07 for gpt-4.1, 0.11 for mini). But when I split the results by swap, the whole drop came from a single pair: not ↔ now.</p>
+    <blockquote>Joey has 214 points before his turn in Scrabble. He scores 26 points. Than Marcy, who has 225 points, scores 10 points. By how many points is Joey <strong>not</strong> winning?</blockquote>
+    <p>The original asked how many points Joey is <em>now</em> winning by (5). Both models answered 0, which is a fair answer to the question as written. On the 21 questions with a not ↔ now swap, both models went from 100% to 67%. On the other 193 swapped questions, nothing measurable changed: the models read straight through then/than, from/form and their/there.</p>
+    <p>So this isn't really "models are bad at real-word typos". It's that some typos quietly change what you asked.</p>
+
+    <h2>Nobody fixes your typos for you</h2>
+    <p>Does the API clean up spelling before the model sees it? No. For all 4,000 calls, the token count the API billed matched my local count of the typo'd text exactly, plus the fixed 11 tokens of chat formatting. And when I asked both models to repeat ten messy questions character for character, they returned all 62 typos unchanged. The model reads what you typed, and you pay for it.</p>
+
+    <h2>Where the evidence is thin</h2>
+    <ul>
+      <li>Both models already get about 96% right, so there are only about 14 wrong answers per version to move. Effects under about two points could hide.</li>
+      <li>I planned to compare a strong and a weak model, but gpt-4.1-nano wasn't available, and mini turned out nearly as accurate as gpt-4.1.</li>
+      <li>One run with one seed, synthetic typos, and the not ↔ now finding rests on 21 questions that I only spotted after the fact.</li>
+    </ul>
+
+    <h2>The practical version</h2>
+    <p>For strong models, an ordinary typo costs about one input token and no measurable accuracy. Watch out for the typo that turns into another real word and flips the logic, especially around negation. Neither the API nor the model will warn you.</p>
+  </article>
+</dialog>
+
+<dialog class="reader" id="rag" aria-labelledby="rag-t">
+  <div class="rbar"><span class="rbrand">Mithran Bala</span><form method="dialog"><button class="close">Close ✕</button></form></div>
+  <article class="prose">
+    <p class="rmeta">From Medium · May 2026</p>
+    <h1 id="rag-t">The Over-Engineered RAG Architecture</h1>
+    <p class="dek">Everyone's first RAG looks the same. This is the one I'd build today, layer by layer, and what breaks without each layer.</p>
+    <div class="byline"><span><b>Mithran Bala</b>7 min read</span></div>
+    <p>Everyone’s first RAG looks the same. You chunk your documents, embed them, throw them into a vector store, retrieve the top-k at query time, and stuff them into a prompt. It works well enough to demo. Then you ship it, and within a week you’re staring at a retrieval failure you can’t explain.</p><p>This post isn’t for people building their first RAG. It’s for people who’ve already built , released and hit by the shortcomings one.</p><p>What follows is the architecture I’d build if I were architecting a scalable RAG today and knew what I know now — every layer, why it’s there, and what breaks without it. Some people will call it overengineered. I’d call it the ideal RAG for a production grade system .</p><h2>The problem starts at ingestion</h2><p>Most people treat ingestion as a preprocessing step. It’s not — it’s the most consequential part of the whole pipeline, and it’s where the majority of retrieval quality problems originate.</p><p>Fixed-size chunking is the default and it’s almost always wrong. Splitting every 512 tokens with a 50-token overlap is fast to implement but it’s semantically oblivious. A chunk boundary that falls mid-argument means you’ve split the context that makes a sentence meaningful from the sentence itself. You retrieve one but not the other. The LLM gets partial information and either hallucinates or hedges.</p><p>The better move is semantic chunking — breaking on natural boundaries like paragraphs, sections, or topic shifts rather than token counts. For structured documents, you can do even better: parse the structure explicitly and use it. A legal contract, a product manual, and a research paper all have different internal logic. Respecting it pays off.</p><p>More importantly: chunk with retrieval in mind, not storage. Ask yourself, “if I retrieve exactly this chunk and nothing else, does it contain enough context to answer a question about it?” If the answer is no for most of your chunks, your chunking strategy is wrong.</p><p>The other thing people skip at ingestion is metadata. Every chunk should carry enough metadata to tell you where it came from, when it was created, and what it’s about at a coarse level. This isn’t just for filtering — it’s for debugging. When retrieval fails, metadata is how you reconstruct what happened.</p><h2>Retrieval is a two-model problem</h2><p>Dense retrieval — embedding your query and doing nearest-neighbor search in vector space — is good at semantic similarity. It handles paraphrasing well. It’s terrible at exact match, rare terms, and anything where the specific wording matters (product codes, names, technical jargon).</p><p>Sparse retrieval — BM25 and its variants — is the opposite. It’s keyword-driven, fast, and extremely reliable for exact match. It falls apart when the user phrases their query differently from how the document phrases the answer.</p><p>Neither one is sufficient on its own. The production answer is to run both and merge the results. Reciprocal Rank Fusion (RRF) is the standard approach here — it’s simple, it doesn’t require training, and it consistently outperforms either signal alone. You take the ranked lists from both retrievers, compute a score for each document based on its rank in each list, and re-sort. That’s it.</p><p>Hybrid retrieval isn’t exotic anymore. It’s table stakes. If you’re shipping a RAG system with only dense retrieval, you’re leaving a lot on the table, especially for any domain with specialized vocabulary.</p><h2>Your user’s query is almost never the best retrieval signal</h2><p>This one takes people a while to internalize. The user types a question in natural language. That question, verbatim, is often a poor retrieval signal — not because it’s wrong, but because documents don’t phrase their content as answers to questions.</p><p>Query rewriting is the fix. Before you retrieve anything, you run the raw query through a lightweight LLM call that reformulates it into a form that’s more likely to match document language. “How do I cancel my subscription?” becomes something like “subscription cancellation process refund policy.” The semantics are the same but the retrieval signal is better.</p><p>A more aggressive version of this is HyDE — Hypothetical Document Embeddings. Instead of embedding the query directly, you ask an LLM to generate a short hypothetical document that would answer the query, and then embed that. The intuition is that a document-shaped embedding lives closer to real documents in vector space than a question-shaped one. It works surprisingly well in practice, though it adds latency and a hallucination risk (you’re embedding a made-up document, so make sure it never surfaces as a result).</p><p>Multi-query expansion is another lever: generate three to five variants of the query, retrieve for each, and deduplicate. This increases recall at the cost of more retrieval calls. Worth it for high-stakes queries, probably not worth the overhead for a high-volume chat product.</p><p>The underlying principle across all of these is the same: treat the raw query as a starting point, not a final retrieval signal.</p><h2>Retrieve more than you need, then cut it down</h2><p>The intuition behind re-ranking is simple: retrieval is fast but imprecise, and re-ranking is slower but more accurate. Use retrieval to get a candidate set, then use a better model to sort that set before you pass it to the LLM.</p><p>In practice this means retrieving the top 20 or 30 chunks, then running a cross-encoder or an LLM-based reranker over them to pick the top 4 or 5. Cross-encoders are the traditional choice — they look at the query and each document together rather than independently, which means they can model their interaction directly. They’re slower than bi-encoders but much more precise.</p><p>The other thing to think about at this stage is diversity. Pure relevance ranking can surface five chunks that say essentially the same thing. Maximal Marginal Relevance (MMR) is a simple way to balance relevance and diversity in your final selection — you’re penalizing chunks that are too similar to ones you’ve already picked. Useful for broad queries where you want coverage, less critical for narrow factual lookups.</p><h2>How you assemble context matters as much as what you retrieve</h2><p>There’s a well-documented phenomenon called “lost in the middle” — LLMs are significantly better at using information at the beginning and end of their context window than in the middle. If you have five retrieved chunks and the most relevant one ends up in the middle of your prompt, you’re systematically hurting your own quality.</p><p>The fix is to put the most important chunks first and last. It sounds trivial but most pipelines don’t do it.</p><p>The other thing worth doing is context compression. Not every sentence in every retrieved chunk is relevant to the query. Compressing chunks down to the most relevant portions before passing them to the LLM means you can fit more useful information in the same context budget. The tradeoff is an extra inference call — whether it’s worth it depends on your token costs and context window constraints.</p><p>What you should absolutely not do is just concatenate your top-k results in retrieval order and call it a day. That’s the default and it’s probably the lowest-quality context assembly strategy you could pick.</p><h2>RAG without evaluation is guesswork</h2><p>This is the part that gets deprioritized most often and causes the most long-term pain.</p><p>The retrieval system will drift. Your document corpus changes. User query patterns shift. A prompt change that improves generation quality for one type of query quietly breaks another. Without evaluation, you won’t know any of this until a user tells you.</p><p>RAGAS is the standard framework here — it gives you metrics for retrieval precision, answer faithfulness, and answer relevance, all without needing human-labeled ground truth for every query. You can run it offline over a set of test cases, and it gives you a quantitative signal on whether a change made things better or worse.</p><p>The more important thing is the infrastructure around it: a way to log real queries and their retrieved chunks, a way to sample and review them, and a loop where that review feeds back into chunking strategy, retrieval parameters, and prompt design. Metrics without a feedback loop are just diagnostics. You want a system that gets smarter over time.</p><h2>Putting it together</h2><p>If I had to sequence this for a team shipping incrementally, I’d do it in this order: get ingestion right first, then add hybrid retrieval, then add a reranker, then layer on query rewriting, then build evaluation. Each step meaningfully improves quality on its own. None of them require the others to be in place first.</p><p>The architecture looks like a lot when you draw it out. But every piece is solving a specific failure mode you’ve probably already hit — you just might not have known what to call it. That’s the thing about “overengineered” systems: they’re usually just systems built by people who got burned by the simpler version.</p><p><em>Thanks for reading — if you’re building something in this space and want to compare notes, my DMs are open.</em></p>
+    <p class="orig">First published on <a href="https://medium.com/@mithranbala123/the-over-engineered-rag-architecture-d3ee5882441c" target="_blank" rel="noopener">Medium ↗</a></p>
+  </article>
+</dialog>
+<dialog class="reader" id="ensemble" aria-labelledby="ensemble-t">
+  <div class="rbar"><span class="rbrand">Mithran Bala</span><form method="dialog"><button class="close">Close ✕</button></form></div>
+  <article class="prose">
+    <p class="rmeta">From Medium · Apr 2026</p>
+    <h1 id="ensemble-t">Why ensemble?</h1>
+    <p class="dek">How bagging, random forests and boosting each force their trees to disagree, and why that is the whole trick.</p>
+    <div class="byline"><span><b>Mithran Bala</b>3 min read</span></div>
+    <p>WHY ensemble ?</p><p><strong>Multiple diverse trees</strong> → errors point in different directions → averaging cancels them out → <strong>variance drops</strong></p><p><strong>Each tree is deep/complex</strong> → each tree can fit complex patterns → even after averaging, the ensemble retains that complexity → <strong>bias stays low</strong></p><p>The magic of ensembles is that you get <strong>both</strong> simultaneously — something a single tree can never give you. A single tree forces you to choose between deep (low bias, high variance) or shallow (high bias, low variance). An ensemble of deep trees escapes that tradeoff entirely.</p><p>One thing to also lock in — <strong>diversity doesn’t happen by accident</strong>. If you just train 100 deep trees on the exact same dataset, they’ll all learn the same thing — perfectly correlated, ρ = 1, no variance reduction at all. So the entire engineering challenge of Bagging, Random Forest, and Boosting is just answering one question:</p><blockquote><strong><em>How do you force the trees to be diverse?</em></strong></blockquote><ul><li>Bagging answers: give each tree a different random sample of the data</li><li>Random Forest answers: give each tree a different random sample of data AND features</li><li>Boosting answers: make each tree focus on what the previous ones got wrong</li></ul><p>HOW ?</p><p>Bagging</p><p>if you train 100 trees on the <strong>exact same dataset</strong>, they’re all identical. Averaging identical predictions gives you the same prediction — zero benefit.</p><p>You need different trees. But you only have one dataset. So what do you do?</p><p><strong>You fake having multiple datasets by resampling the one you have.</strong> This is the entire idea of bagging.</p><p>Single Tree → high variance, low bias<br> ↓ average many trees<br>Bagging → lower variance, but ρ still high (dominant features)<br> ↓ also randomize features per node<br>Random Forest → much lower ρ, much lower variance, same low bias</p><p>BOOSTING :</p><p>Imagine you’re learning to play a piano piece. First attempt — you play the whole thing. You make mistakes on bars 4, 7, and 12.</p><p>Now, a naive approach (like Bagging) would say: play the whole piece 100 times randomly and average your performance. But if bars 4, 7, and 12 are genuinely difficult for you, playing them 100 times carelessly doesn’t fix them. You just average your confusion.</p><p>Boosting says something smarter: <strong>on your next attempt, deliberately focus your practice on bars 4, 7, and 12. Ignore the bars you already play well.</strong> Then on the attempt after that, focus on whatever still remains difficult. Each attempt is specifically targeted at the residual mistakes of all previous attempts combined.</p><p>Over many targeted attempts, even the hardest parts get corrected one by one. The final performance is the sum of all your incremental improvements.</p><p>The ensemble accumulates complexity <strong>selectively and incrementally</strong> — exactly where it’s needed, not uniformly everywhere.</p><p>This is actually what makes boosting more efficient than just using one deep tree. A single deep tree adds complexity everywhere — including in regions where the data is already well-explained, leading to overfitting. Boosting adds complexity <strong>only where the current model is still wrong</strong>. It’s surgical rather than brute-force.</p>
+    <p class="orig">First published on <a href="https://medium.com/@mithranbala123/why-ensemble-84b8a83990e5" target="_blank" rel="noopener">Medium ↗</a></p>
+  </article>
+</dialog>
+<dialog class="reader" id="fuzzy" aria-labelledby="fuzzy-t">
+  <div class="rbar"><span class="rbrand">Mithran Bala</span><form method="dialog"><button class="close">Close ✕</button></form></div>
+  <article class="prose">
+    <p class="rmeta">From Medium · Oct 2025</p>
+    <h1 id="fuzzy-t">Fuzzy Matching in Python: Finding the “Almost Right” Match</h1>
+    <p class="dek">Your API expects "USA" and the user sends "US". Making a program a little more forgiving, step by step.</p>
+    <div class="byline"><span><b>Mithran Bala</b>4 min read</span></div>
+    <p>Have you ever built an API or data pipeline where the input wasn’t <em>exactly</em> what you expected — but still <em>kind of</em> right?</p><p>Let’s say your API expects a field like this:</p><pre>{<br>  &quot;country&quot;: &quot;USA&quot;<br>}</pre><p>But the user sends:</p><pre>{<br>  &quot;country&quot;: &quot;US&quot;<br>}</pre><p>Or &quot;United States&quot;, or maybe &quot;U.S.A&quot; — you get the idea.<br> Now your clean backend validation goes: <strong>“Invalid country”</strong>.</p><p>That’s annoying, right?<br> We <em>know</em> what the user means — it’s “USA” — but the computer doesn’t.</p><p>So how do we make our program a little smarter, a little more human?<br>Let’s figure that out step by step.</p><h2>Step 1: Understand how we humans think :</h2><p>When you read “US”, your brain immediately goes,</p><blockquote><em>“Yeah, that’s short for USA.”</em></blockquote><p>You didn’t <em>exactly</em> match the letters — but you <em>felt</em> they were close.</p><p>Let’s try to make a computer do the same.<br> Say we have this list of countries:</p><pre>countries = [&quot;USA&quot;, &quot;India&quot;, &quot;Germany&quot;, &quot;France&quot;, &quot;Brazil&quot;]<br>user_input = &quot;US&quot;</pre><p>We want to find <strong>which country name looks closest</strong> to &quot;US&quot;. How do we humans measure “closeness”?</p><blockquote>we measure similarity, not equality</blockquote><p>We basically see how close each word in the list is to the user input. That means , in our mind we try to find the word with the least number of different characters to the user input. Let’s see how we can quanitfy closeness and compute it through code</p><h2>Step 2: Measuring String Similarity :</h2><p>Let’s look at how many changes we need to make &quot;US&quot; become &quot;USA&quot;</p><pre>US → USA</pre><p>We just had to <strong>add one character</strong> (A). That’s one edit.</p><p>What about &quot;US&quot; vs &quot;India&quot;?</p><pre>US → India</pre><p>That would take a lot more edits — almost every letter.</p><p>So the fewer edits required, the <em>closer</em> the words are.<br> This concept of counting the number of character edits required between words to find closeness is called <strong>Levenshtein Distance</strong>. Let’s see more about how <strong>Levenshtein Distance </strong>help with finding our match from the list of words.</p><h2>Step 3: Levenshtein Distance — The Math Behind Fuzzy matching</h2><p>The <strong>Levenshtein Distance</strong> measures the minimum number of edits<br> (insertions, deletions, or substitutions) needed to turn one string into another.</p><p>Let’s see it in action.</p><pre>import Levenshtein     <br>print(Levenshtein.distance(&quot;US&quot;, &quot;India&quot;))    # 5                      <br>print(Levenshtein.distance(&quot;US&quot;, &quot;USA&quot;))      # 1<br>print(Levenshtein.distance(&quot;US&quot;, &quot;France&quot;))   # 6</pre><p>We now have the answer actually. we just pick the option with the <strong>smallest Levenshtein distance</strong> to the user input. That’s the core idea behind fuzzy matching .</p><p>Sometimes, we prefer a <strong>similarity score</strong> (0 to 100) instead of a raw distance. Let’s quickly get to know a python library that makes finding the fuzzy matching score. It’s called rapidfuzz.</p><pre>from rapidfuzz import fuzz, process<br><br>query = &quot;US&quot;<br>choices = [&quot;USA&quot;, &quot;India&quot;, &quot;Germany&quot;, &quot;France&quot;, &quot;Brazil&quot;]<br><br>best_match = process.extractOne(query, choices, scorer=fuzz.ratio)<br>print(best_match)</pre><p>Output:</p><pre>(&#39;USA&#39;, 85.0, 0)</pre><p>It tells us &quot;USA&quot; is the best match with a similarity score of 85%.</p><h2>Step 4: When Word Order Changes — Token-Based Matching</h2><p>Sometimes, it’s not about typos — it’s about <strong>different word orders</strong>. Imagine your dataset has locations like:</p><pre>[&quot;New York City&quot;, &quot;Los Angeles&quot;, &quot;Paris&quot;, &quot;Tokyo&quot;]</pre><p>and the user types:</p><pre>&quot;City of New York&quot;</pre><p>A normal string comparison will say these are different. But as humans, we know — it’s the same place.</p><p>To handle situations like this , we use <strong>token-based matching</strong>, which compares the sets of words instead of just the characters , ignoring the ordering of words.</p><pre>from rapidfuzz import fuzz<br><br>a = &quot;New York City&quot;<br>b = &quot;City of New York&quot;<br><br>print(fuzz.ratio(a, b))            # 67<br>print(fuzz.token_sort_ratio(a, b)) # 100</pre><p>By sorting or comparing tokens (words) instead of raw text, the model figures out that both refer to the same place.</p><h2>Final Thoughts :</h2><p>Fuzzy matching is one of those concepts that <em>feels</em> simple once you get it.<br> You start with a messy problem → “user inputs don’t match exactly”<br> and naturally arrive at this elegant idea:</p><blockquote>measure similarity, not equality.</blockquote><p>So next time you find yourself handling imperfect data, remember : you don’t always need an exact match.</p><p>Sometimes, <em>close enough</em> is exactly what you need. And Fuzzy matching will get you there .</p>
+    <p class="orig">First published on <a href="https://medium.com/@mithranbala123/fuzzy-matching-in-python-finding-the-almost-right-match-8fc627a5255d" target="_blank" rel="noopener">Medium ↗</a></p>
+  </article>
+</dialog>
+<dialog class="reader" id="summarisation" aria-labelledby="summarisation-t">
+  <div class="rbar"><span class="rbrand">Mithran Bala</span><form method="dialog"><button class="close">Close ✕</button></form></div>
+  <article class="prose">
+    <p class="rmeta">From Medium · Jan 2025</p>
+    <h1 id="summarisation-t">Understanding Text Summarisation</h1>
+    <p class="dek">Extractive, abstractive and hybrid summarisation, with code for each and when to pick which.</p>
+    <div class="byline"><span><b>Mithran Bala</b>3 min read</span></div>
+    <figure><img src="assets/blog/summarisation.png" alt="A long original text condensed into a short summary: identify key information, remove redundancy, generate concise output" loading="lazy"></figure><p>Text summarisation is used to summarise a large piece of text into a shorter, concise version that retains the key information. In this article, we explore the two primary types of text summarisation techniques — <strong>extractive</strong> and <strong>abstractive</strong> summarisation — and provide practical code examples for each.</p><h2>1. Extractive Summarisation</h2><p>Extractive summarisation involves selecting important sentences or phrases directly from the original text. The generated summary is a subset of the original content, making it inherently faithful to the source.</p><p>This can be used when the summary must be free from hallucinations and errors. Extractive summarisation is mainly used to summarise legal documents , research papers etc..</p><h2>Techniques :</h2><ul><li><strong>Statistical Methods</strong>: Use metrics like term frequency-inverse document frequency (TF-IDF) or word frequency to rank sentences.</li><li><strong>Graph-Based Methods</strong>: Algorithms like TextRank rank sentences based on their relationships within a graph.</li><li><strong>Supervised Learning</strong>: Train models on labeled datasets to identify important parts of the text.</li></ul><pre>import nltk.data<br><br># Now you can use NLTK without issues<br>from sumy.parsers.plaintext import PlaintextParser<br>from sumy.nlp.tokenizers import Tokenizer<br>from sumy.summarizers.lex_rank import LexRankSummarizer<br><br># Parse the text<br>parser = PlaintextParser.from_string(text, Tokenizer(&quot;english&quot;))<br><br># Initialize LexRank summarizer<br>summarizer = LexRankSummarizer()<br><br># Generate summary (number of sentences)<br>summary = summarizer(parser.document, sentences_count=2)<br><br># Display summary<br>for sentence in summary:<br>    print(sentence)</pre><h2>2. Abstractive Summarisation</h2><p>Abstractive summarisation generates new sentences that convey the essence of the original text. It involves rephrasing or paraphrasing content, offering a more human-like summary.</p><h2>Techniques :</h2><ul><li><strong>Neural Networks</strong>: Sequence-to-sequence (Seq2Seq) architectures with attention mechanisms.</li><li><strong>Transformers</strong>: Pre-trained models like T5 and BERT fine-tuned for summarization tasks.</li></ul><pre>from transformers import pipeline<br># Load the summarization pipeline<br>summarizer = pipeline(&quot;summarization&quot;, model=&quot;t5-small&quot;)<br><br># Generate summary<br>summary = summarizer(text, max_length=50, min_length=25, do_sample=False)<br><br># Display summary<br>print(summary[0][&#39;summary_text&#39;])</pre><h2>3. Hybrid Summarization</h2><p>Hybrid summarization combines extractive and abstractive techniques. It first identifies the most critical parts of the text using extractive methods and then refines the output with abstractive models.</p><pre>from sumy.parsers.plaintext import PlaintextParser<br>from sumy.nlp.tokenizers import Tokenizer<br>from sumy.summarizers.lsa import LsaSummarizer<br>from transformers import pipeline<br><br><br># Step 1: Extractive summarization using LSA<br>parser = PlaintextParser.from_string(text, Tokenizer(&quot;english&quot;))<br>extractive_summarizer = LsaSummarizer()<br>extractive_summary = &quot; &quot;.join(str(sentence) for sentence in extractive_summarizer(parser.document, sentences_count=2))<br><br># Step 2: Abstractive summarization using Hugging Face&#39;s pipeline<br>abstractive_summarizer = pipeline(&quot;summarization&quot;, model=&quot;t5-small&quot;)<br>final_summary = abstractive_summarizer(extractive_summary, max_length=50, min_length=25, do_sample=False)<br><br># Display final summary<br>print(final_summary[0][&#39;summary_text&#39;])</pre><h2>Choosing the Right Method</h2><p>Each summarization technique has its strengths and weaknesses:</p><ul><li><strong>Extractive methods</strong> are straightforward and preserve the original text’s fidelity but may lack coherence.</li><li><strong>Abstractive methods</strong> produce more natural summaries but may introduce inaccuracies and requires more computation.</li><li><strong>Hybrid methods</strong> leverage the strengths of both approaches for improved results.</li></ul>
+    <p class="orig">First published on <a href="https://medium.com/@mithranbala123/understanding-text-summarisation-c37ef5aed575" target="_blank" rel="noopener">Medium ↗</a></p>
+  </article>
+</dialog>
+<dialog class="reader" id="structured" aria-labelledby="structured-t">
+  <div class="rbar"><span class="rbrand">Mithran Bala</span><form method="dialog"><button class="close">Close ✕</button></form></div>
+  <article class="prose">
+    <p class="rmeta">From Medium · Nov 2024</p>
+    <h1 id="structured-t">Structured LLM Responses: An Overview</h1>
+    <p class="dek">Few-shot prompts, function calling and fine-tuning: ways to get clean, parseable output from an LLM.</p>
+    <div class="byline"><span><b>Mithran Bala</b>4 min read</span></div>
+    <p>In this article, we explore various methods for leveraging Large Language Models (LLMs) to generate structured responses. These techniques optimize LLM outputs for clarity, precision, and utility in different applications.</p><figure><img src="assets/blog/structured.png" alt="Unstructured text data goes through an LLM and comes out as a structured JSON response" loading="lazy"></figure><h2>Why Structured Responses are Essential</h2><p>Structured responses are essential for ensuring clarity, consistency, and efficiency in communication. They provide a predictable format that makes it easier for humans to interpret and for machines to process, enabling seamless integration with downstream systems like APIs, automation tools, or data analytics platforms. Structured outputs reduce ambiguity, minimise errors, and improve the reliability of workflows, especially in scenarios where precision and standardisation are critical, such as reporting, customer service, and software development.</p><h2>Structured LLM Responses: A Medium Overview</h2><p>In this article, we explore various methods for leveraging Large Language Models (LLMs) to generate structured responses. These techniques optimize LLM outputs for clarity, precision, and utility in different applications.</p><h2>Few-Shot Learning</h2><p>Few-shot learning involves showing the LLM a handful of examples to guide its understanding of the expected structure and content. By priming the model with relevant examples, we provide a contextual framework that it mimics when generating its response. This approach is particularly effective when dealing with models that lack specialized fine-tuning but are still capable of recognizing patterns in input-output mappings.</p><p><em>Key Benefits:</em></p><ul><li>Flexible and adaptable to new use cases.</li><li>Requires minimal upfront customization.</li><li>Easily implemented with standard prompting techniques.</li></ul><pre>examples = &#39;&#39;&#39;<br>            [<br>            {&quot;content&quot;:&quot;Emma Carter, a 20-year-old student at Stanford University, is currently in her third semester pursuing a bachelor&#39;s degree in Computer Science.&quot;,<br>            &quot;data&quot;:{<br>                    &quot;name&quot;: &quot;Emma Carter&quot;,<br>                    &quot;age&quot;: 20,<br>                    &quot;college&quot;: &quot;Stanford University&quot;,<br>                    &quot;course&quot;: &quot;Bachelor&#39;s Degree in Computer Science&quot;,<br>                    &quot;semester&quot;: 3<br>                    }<br>                },<br>            {&quot;content&quot;:&quot;Ryan Mitchell, a 22-year-old student at the University of Michigan, is in his fifth semester studying Mechanical Engineering.&quot;,<br>            &quot;data&quot;:{<br>                    &quot;name&quot;: &quot;Ryan Mitchell&quot;,<br>                    &quot;age&quot;: 22,<br>                    &quot;college&quot;: &quot;University of Michigan&quot;,<br>                    &quot;course&quot;: &quot;Mechanical Engineering&quot;,<br>                    &quot;semester&quot;: 5<br>                    }<br>                }<br>            ]<br>            &#39;&#39;&#39;<br><br>query = &quot;Sophia Martinez, a 19-year-old freshman at New York University, has just begun her first semester in a Psychology program.&quot;<br>from openai import OpenAI<br>client = OpenAI(<br>        api_key=OPENAI_API_KEY,<br>        )<br>chat = client.chat.completions.create( <br>        model=&quot;gpt-4&quot;, messages=[<br>    {<br>    &quot;role&quot;: &quot;system&quot;,<br>    &quot;content&quot;: &quot;Extract the data from the content as shown in the examples in JSON format.{}&quot;.format(examples)<br>    },<br>    {<br>    &quot;role&quot;: &quot;user&quot;,<br>    &quot;content&quot;: query<br>    }<br>]<br>    ) <br>reply = chat.choices[0].message.content<br>print(reply)</pre><pre>{&quot;content&quot;:&quot;Sophia Martinez, a 19-year-old freshman at New York University, has just begun her first semester in a Psychology program.&quot;,<br> &quot;data&quot;:{<br>         &quot;name&quot;: &quot;Sophia Martinez&quot;,<br>         &quot;age&quot;: 19,<br>         &quot;college&quot;: &quot;New York University&quot;,<br>         &quot;course&quot;: &quot;Psychology&quot;,<br>         &quot;semester&quot;: 1<br>         }<br>}</pre><h2>Continuous Prompting</h2><p>Continuous prompting is an iterative approach where the user provides feedback or additional clarifications to refine the model’s responses. If the LLM fails to adhere to the desired structure initially, subsequent prompts correct the course by explicitly asking for adjustments. This method combines human oversight with the model’s generative capabilities to converge on a satisfactory output.</p><p><em>Key Benefits:</em></p><ul><li>Enables dynamic improvement of responses.</li><li>Suitable for tasks where precise structure is critical.</li><li>Reduces the need for comprehensive initial prompt engineering.</li></ul><h2>Function Calling</h2><p>Function calling is a structured approach where the LLM is tasked with producing outputs in a predefined JSON format or other structured schema. The user describes the function’s purpose and provides details about expected parameters. This approach is particularly useful when integrating LLMs with software systems that require specific data formatting for automation or downstream processing.</p><p><em>Key Benefits:</em></p><ul><li>Ensures high precision and consistency in output.</li><li>Simplifies integration with APIs and automated workflows.</li><li>Minimizes ambiguity in model-generated results.</li></ul><pre>student_custom_functions = [<br>    {<br>        &#39;name&#39;: &#39;extract_student_info&#39;,<br>        &#39;description&#39;: &#39;Get the student information from the body of the input text&#39;,<br>        &#39;parameters&#39;: {<br>            &#39;type&#39;: &#39;object&#39;,<br>            &#39;properties&#39;: <br>                {<br>                    &quot;name&quot;: {<br>                        &quot;type&quot;: &quot;string&quot;,<br>                        &quot;description&quot;: &quot;Name of the person.&quot;<br>                    },<br>                    &quot;age&quot;: {<br>                        &quot;type&quot;: &quot;integer&quot;,<br>                        &quot;description&quot;: &quot;Age of the person.&quot;<br>                    },<br>                    &quot;college&quot;: {<br>                        &quot;type&quot;: &quot;string&quot;,<br>                        &quot;description&quot;: &quot;The name of the university or college.&quot;<br>                    },<br>                    &quot;course&quot;: {<br>                        &quot;type&quot;: &quot;string&quot;,<br>                        &quot;description&quot;: &quot;The name or title of the course the student is enrolled in.&quot;<br>                    },<br>                    &quot;semester&quot;: {<br>                        &quot;type&quot;: &quot;integer&quot;,<br>                        &quot;description&quot;: &quot;The current semester number the student is in.&quot;<br>                    }<br>                }<br>        }<br>    }<br>]<br><br>from openai import OpenAI<br>client = OpenAI(<br>                api_key=OPENAI_API_KEY,<br>                )<br>completion = client.chat.completions.create(<br>    model=&quot;gpt-4o-mini&quot;,<br>    messages=[<br>        {&quot;role&quot;: &quot;system&quot;, &quot;content&quot;: &quot;asistant&quot;},<br>        {&quot;role&quot;: &quot;user&quot;,&quot;content&quot;: &quot;Sophia Martinez, a 19-year-old freshman at New York University, has just begun her first semester in a Psychology program.&quot;}<br>    ],<br>    functions = student_custom_functions,<br>    function_call = &#39;auto&#39;<br>    <br>)<br><br>import json<br>print(json.loads(completion.choices[0].message.function_call.arguments))</pre><pre>{&#39;name&#39;: &#39;Sophia Martinez&#39;,<br> &#39;age&#39;: 19, <br> &#39;college&#39;: &#39;New York University&#39;,<br> &#39;course&#39;: &#39;Psychology&#39;,<br> &#39;semester&#39;: 1}</pre><h2>Fine-Tuned LLMs for Structured Response</h2><p>Fine-tuned LLMs are trained on domain-specific datasets to produce highly structured and task-oriented responses. While this method offers significant benefits in performance and reliability, it requires substantial resources, including high-quality training data and computational power. However, as this topic is beyond the scope of this article, we’ll leave the detailed exploration of fine-tuning for another time.</p><p>These techniques collectively offer a robust toolkit for optimising LLM outputs in structured response scenarios. Depending on the use case, they can be applied individually or in combination to enhance the efficiency and accuracy of interactions with LLMs.</p>
+    <p class="orig">First published on <a href="https://medium.com/@mithranbala123/structured-llm-responses-an-overview-b120f78df555" target="_blank" rel="noopener">Medium ↗</a></p>
+  </article>
+</dialog>
 <script>
 // header border once scrolled
 const hdr = document.querySelector('header');
 addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 8), { passive: true });
+
 // play preview clips only while on screen, and never if the visitor prefers less motion
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && !calm ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: .4 });
@@ -718,12 +1017,36 @@ if (!calm) {
     const term = e.target.querySelector('.term');
     if (term) liveTerm(term);
   }), { threshold: .35 });
-  document.querySelectorAll('.card .board, .feature .board').forEach(b => {
-    b.querySelectorAll('.rough path').forEach((p, i) => { p.setAttribute('pathLength', 1); p.classList.add('draw'); p.style.setProperty('--d', i * .07 + 's'); });
-    b.classList.add('reveal');
-    show.observe(b);
+  document.querySelectorAll('main .fig:not(.hero-fig)').forEach(f => {
+    f.querySelectorAll('svg path').forEach((p, i) => { p.setAttribute('pathLength', 1); p.classList.add('draw'); p.style.setProperty('--d', i * .07 + 's'); });
+    f.classList.add('reveal');
+    show.observe(f);
   });
 }
+
+// blog posts open in a reader over the page; the URL (#kana, #typos…) is shareable and Back closes it
+const readers = document.querySelectorAll('dialog.reader');
+function route() {
+  const d = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  readers.forEach(r => r !== d && r.open && r.close());
+  if (d?.matches('dialog.reader') && !d.open) { d.showModal(); d.scrollTop = 0; }
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]');
+  const d = a && document.getElementById(a.hash.slice(1));
+  if (!d?.matches('dialog.reader')) return;
+  e.preventDefault();
+  history.pushState({ reader: true }, '', a.hash);
+  route();
+});
+readers.forEach(r => r.addEventListener('close', () => {
+  if (location.hash !== '#' + r.id) return;
+  if (history.state?.reader) history.back();
+  else history.replaceState(null, '', location.pathname);
+}));
+addEventListener('popstate', route);
+addEventListener('hashchange', route);
+route();
 </script>
 </body>
 </html>
