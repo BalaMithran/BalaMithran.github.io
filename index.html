@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Mithran Bala","jobTitle":"Senior AI Engineer","url":"https://balamithran.github.io/","email":"mailto:mithranbala123@gmail.com","worksFor":{"@type":"Organization","name":"EPAM Systems"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"IIT Madras"},{"@type":"CollegeOrUniversity","name":"Velammal Engineering College"}],"sameAs":["https://github.com/BalaMithran","https://linkedin.com/in/mithran-bala123","https://medium.com/@mithranbala123","https://pypi.org/project/nl2bi/"]}
+{"@context":"https://schema.org","@type":"Person","name":"Mithran Bala","jobTitle":"Senior AI Engineer","url":"https://balamithran.github.io/","email":"mailto:mithranbala123@gmail.com","worksFor":{"@type":"Organization","name":"EPAM Systems"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"IIT Madras"},{"@type":"CollegeOrUniversity","name":"Velammal Engineering College"}],"sameAs":["https://github.com/BalaMithran","https://linkedin.com/in/mithran-bala123","https://medium.com/@mithranbala123","https://pypi.org/project/nl2bi/","https://www.youtube.com/@mithranbala9259"]}
 </script>
 <style>
 :root{
@@ -186,7 +186,10 @@ ul.points strong{color:var(--ink);font-weight:500}
 
 /* making */
 .vid .fig,.shot{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;padding:20px;margin-bottom:20px}
-.vid video{width:100%;height:100%;object-fit:cover;border-radius:10px;box-shadow:0 8px 24px -8px rgba(22,32,42,.35)}
+.vid video,.vid img{width:100%;height:100%;object-fit:cover;border-radius:10px;box-shadow:0 8px 24px -8px rgba(22,32,42,.35)}
+.play{position:absolute;right:34px;bottom:34px;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.94);box-shadow:0 6px 18px rgba(0,0,0,.3);transition:transform .2s}
+.play::before{content:"";position:absolute;left:18px;top:14px;border-left:14px solid var(--green);border-top:9px solid transparent;border-bottom:9px solid transparent}
+.vid .fig:hover .play{transform:scale(1.08)}
 .shot{align-items:flex-end;padding-bottom:0}
 .shot img{border-radius:10px 10px 0 0;box-shadow:0 8px 28px rgba(22,32,42,.18)}
 
@@ -647,16 +650,18 @@ html:has(dialog[open]){overflow:hidden}
 
     <div class="grid3">
       <article class="proj vid">
-        <figure class="fig"><video src="assets/clip-ai.mp4" poster="assets/clip-ai.jpg" muted loop playsinline preload="metadata" aria-label="Clip: a neural network drawn in chalk inside a green box, recognising a cat"></video></figure>
-        <p class="meta">YouTube · 3:16</p>
+        <a class="fig" href="https://youtu.be/vklVDUvFnUQ" target="_blank" rel="noopener" aria-label="Watch on YouTube: AI, Machine Learning, Deep Learning and GenAI, explained simply"><video src="assets/clip-ai.mp4" poster="assets/clip-ai.jpg" muted loop playsinline preload="metadata"></video><span class="play" aria-hidden="true"></span></a>
+        <p class="meta">YouTube · 3:16 · chalkboard explainer</p>
         <h3>AI, ML, deep learning and GenAI on one chalkboard</h3>
         <p>One running example (is it a cat?) carries you from hand-written rules to machine learning, deep learning and generative AI.</p>
+        <div class="links"><a href="https://youtu.be/vklVDUvFnUQ" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
       </article>
       <article class="proj vid">
-        <figure class="fig"><video src="assets/clip-gpt.mp4" poster="assets/clip-gpt.jpg" muted loop playsinline preload="metadata" aria-label="Clip: the model picks the next word of 'Once upon a time' from real probabilities"></video></figure>
-        <p class="meta">YouTube · 2:38</p>
-        <h3>How ChatGPT writes, one word at a time</h3>
-        <p>Next-word prediction told through a fairy tale, using real odds from a small open model (Qwen3-0.6B).</p>
+        <a class="fig" href="https://youtu.be/zyk4Sx6hOiA" target="_blank" rel="noopener" aria-label="Watch on YouTube: RAG explained in 100 seconds"><img src="assets/rag-thumb.jpg" alt="" width="800" height="450" loading="lazy"><span class="play" aria-hidden="true"></span></a>
+        <p class="meta">YouTube · 1:31 · 100 Days of GenAI</p>
+        <h3>RAG, explained in 100 seconds</h3>
+        <p>Day one of my 100 Days of GenAI series: how retrieval-augmented generation lets a model answer from your own documents.</p>
+        <div class="links"><a href="https://youtu.be/zyk4Sx6hOiA" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
       </article>
       <article class="proj">
         <figure class="fig shot"><img src="assets/medguess.jpg" alt="medGuess home page: Name the diagnosis in six guesses, with an example case" loading="lazy" width="800" height="494"></figure>
@@ -715,6 +720,7 @@ html:has(dialog[open]){overflow:hidden}
       <a class="btn" href="https://linkedin.com/in/mithran-bala123" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a class="btn" href="https://github.com/BalaMithran" target="_blank" rel="noopener">GitHub ↗</a>
       <a class="btn" href="https://medium.com/@mithranbala123" target="_blank" rel="noopener">Medium ↗</a>
+      <a class="btn" href="https://www.youtube.com/@mithranbala9259" target="_blank" rel="noopener">YouTube ↗</a>
     </div>
   </section>
 
